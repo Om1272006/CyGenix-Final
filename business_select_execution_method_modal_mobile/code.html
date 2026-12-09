@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05b. Select Execution Method Modal (Mobile) — CyGenix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image: radial-gradient(circle at 20% 10%, rgba(167, 123, 80, 0.05) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 90%, rgba(125, 86, 47, 0.04) 0%, transparent 50%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body text-deep-espresso antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile App Bar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5">
+      <a href="../biz-02-ai-analysis-mobile/AIProblemAnalysisMobile.html" aria-label="Back to AI Analysis" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path></svg>
+      </a>
+      <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-md bg-deep-espresso text-warm-ivory flex items-center justify-center font-display font-bold text-lg">C</span>
+        <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight">CyGenix</span>
+      </a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="../biz-08-credits-billing-mobile/CreditsBillingMobile.html" class="h-9 px-2.5 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-xs font-semibold flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span>240 Cr</span>
+      </a>
+      <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" aria-label="Account" class="w-9 h-9 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold flex items-center justify-center">T</a>
+    </div>
+  </header>
+
+  <!-- Dimmed Scrim + Mobile Modal Sheet -->
+  <main class="flex-1 bg-deep-espresso/45 px-3.5 py-5 flex flex-col justify-center">
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-title" class="w-full bg-warm-ivory border border-antique-bronze rounded-2xl shadow-xl overflow-hidden">
+
+      <!-- Modal Header -->
+      <div class="bg-card-surface border-b border-border-beige px-5 py-4 flex items-start justify-between gap-3">
+        <div class="space-y-1">
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container text-[11px] font-semibold">Execution Step</span>
+          <h1 id="modal-title" class="font-display font-bold text-2xl text-deep-espresso leading-tight">Select Execution Method</h1>
+          <p class="text-xs text-deep-espresso/80 leading-relaxed">Choose how you want to engage verified CyGenix talent for your project.</p>
+        </div>
+        <a href="../biz-02-ai-analysis-mobile/AIProblemAnalysisMobile.html" aria-label="Close modal" class="w-9 h-9 rounded-full bg-warm-ivory border border-border-beige flex items-center justify-center text-deep-espresso shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </a>
+      </div>
+
+      <!-- Stacked Execution Options -->
+      <div class="p-4 space-y-3.5">
+
+        <!-- Option 1: Direct Connect -->
+        <button type="button" id="opt-direct" onclick="chooseMethod(&#39;direct&#39;)" aria-pressed="true" class="w-full text-left rounded-2xl bg-card-surface border-2 border-primary p-4 space-y-3 shadow-sm transition-colors">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne flex items-center justify-center text-primary shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+              </span>
+              <div>
+                <span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container text-[11px] font-semibold">Priority Match</span>
+                <h2 class="font-display font-bold text-xl text-deep-espresso mt-0.5">Direct Connect</h2>
+              </div>
+            </div>
+            <span id="radio-direct" class="w-5 h-5 rounded-full border-2 border-primary bg-primary flex items-center justify-center shrink-0 mt-1">
+              <span class="w-2 h-2 rounded-full bg-on-primary"></span>
+            </span>
+          </div>
+
+          <div class="rounded-xl bg-warm-ivory border border-antique-bronze/50 px-3.5 py-2.5 flex items-center justify-between">
+            <span class="text-xs font-medium text-deep-espresso/75">Execution Cost</span>
+            <span class="text-sm font-bold text-deep-espresso tabular-nums">10 Credits</span>
+          </div>
+
+          <p class="text-xs text-deep-espresso/90 leading-relaxed">Connect immediately with a pre-vetted specialist for 1-on-1 kickoff and rapid execution without waiting for bids.</p>
+
+          <ul class="space-y-1.5 text-xs text-deep-espresso/90">
+            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span>Instant 1-on-1 workspace &amp; chat</span></li>
+            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span>Guaranteed response under 15 mins</span></li>
+            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span>Escrow-protected milestone start</span></li>
+          </ul>
+
+          <div class="pt-2.5 border-t border-border-beige flex items-center justify-between text-[11px]">
+            <span id="label-direct" class="font-semibold text-primary">Selected Method</span>
+            <span class="text-deep-espresso/75">Fastest turnaround</span>
+          </div>
+        </button>
+
+        <!-- Option 2: Post a Requirement -->
+        <button type="button" id="opt-post" onclick="chooseMethod(&#39;post&#39;)" aria-pressed="false" class="w-full text-left rounded-2xl bg-card-surface border border-border-beige p-4 space-y-3 shadow-sm transition-colors">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="w-10 h-10 rounded-xl bg-soft-beige border border-border-beige flex items-center justify-center text-deep-espresso shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path></svg>
+              </span>
+              <div>
+                <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso text-[11px] font-semibold">Open Proposals</span>
+                <h2 class="font-display font-bold text-xl text-deep-espresso mt-0.5">Post a Requirement</h2>
+              </div>
+            </div>
+            <span id="radio-post" class="w-5 h-5 rounded-full border-2 border-border-beige bg-warm-ivory flex items-center justify-center shrink-0 mt-1"></span>
+          </div>
+
+          <div class="rounded-xl bg-warm-ivory border border-border-beige px-3.5 py-2.5 flex items-center justify-between">
+            <span class="text-xs font-medium text-deep-espresso/75">Listing Cost</span>
+            <span class="text-sm font-bold text-deep-espresso tabular-nums">4 Credits</span>
+          </div>
+
+          <p class="text-xs text-deep-espresso/90 leading-relaxed">Publish your requirement brief to invite structured proposals, timelines, and fixed quotes from multiple contributors.</p>
+
+          <ul class="space-y-1.5 text-xs text-deep-espresso/90">
+            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span>Receive 3–6 tailored proposals</span></li>
+            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span>Compare timelines &amp; milestone pricing</span></li>
+            <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-success shrink-0"></span><span>Lower upfront credit commitment</span></li>
+          </ul>
+
+          <div class="pt-2.5 border-t border-border-beige flex items-center justify-between text-[11px]">
+            <span id="label-post" class="font-medium text-deep-espresso/75">Tap to select</span>
+            <span class="text-deep-espresso/75">Save 6 Credits</span>
+          </div>
+        </button>
+
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-card-surface border-t border-border-beige p-4 space-y-3">
+        <div class="flex items-center justify-between text-xs">
+          <span class="text-deep-espresso/80">Remaining after selection:</span>
+          <strong id="remaining-credits" class="font-bold text-deep-espresso tabular-nums">230 Credits</strong>
+        </div>
+        <div class="space-y-2">
+          <a id="cta-continue" href="../biz-05-instant-connect-mobile/InstantConnectMobile.html" class="w-full min-h-11 px-4 rounded-xl bg-primary hover:bg-primary-hover text-on-primary text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+            <span>Continue with Direct Connect (10 Credits)</span>
+          </a>
+          <a href="../biz-02-ai-analysis-mobile/AIProblemAnalysisMobile.html" class="w-full min-h-10 px-4 rounded-xl bg-warm-ivory border border-border-beige text-deep-espresso text-xs font-semibold flex items-center justify-center">Cancel</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar -->
+  <nav aria-label="Primary Mobile Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"></path></svg>
+      <span class="text-[11px] font-medium">Dashboard</span>
+    </a>
+    <a href="../biz-09-my-requirements-mobile/MyRequirementsMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+      <span class="text-[11px] font-medium">Projects</span>
+    </a>
+    <a href="../biz-13-messages/BusinessMessagingCentre.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <span class="text-[11px] font-medium">Messages</span>
+    </a>
+    <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+      <span class="text-[11px] font-medium">Settings</span>
+    </a>
+  </nav>
+
+  <script>
+    function chooseMethod(method) {
+      const directBtn = document.getElementById('opt-direct');
+      const postBtn = document.getElementById('opt-post');
+      const radioDirect = document.getElementById('radio-direct');
+      const radioPost = document.getElementById('radio-post');
+      const labelDirect = document.getElementById('label-direct');
+      const labelPost = document.getElementById('label-post');
+      const remaining = document.getElementById('remaining-credits');
+      const cta = document.getElementById('cta-continue');
+
+      if (method === 'direct') {
+        directBtn.className = 'w-full text-left rounded-2xl bg-card-surface border-2 border-primary p-4 space-y-3 shadow-sm transition-colors';
+        postBtn.className = 'w-full text-left rounded-2xl bg-card-surface border border-border-beige p-4 space-y-3 shadow-sm transition-colors';
+        directBtn.setAttribute('aria-pressed', 'true');
+        postBtn.setAttribute('aria-pressed', 'false');
+        radioDirect.className = 'w-5 h-5 rounded-full border-2 border-primary bg-primary flex items-center justify-center shrink-0 mt-1';
+        radioDirect.innerHTML = '<span class="w-2 h-2 rounded-full bg-on-primary"></span>';
+        radioPost.className = 'w-5 h-5 rounded-full border-2 border-border-beige bg-warm-ivory flex items-center justify-center shrink-0 mt-1';
+        radioPost.innerHTML = '';
+        labelDirect.className = 'font-semibold text-primary';
+        labelDirect.textContent = 'Selected Method';
+        labelPost.className = 'font-medium text-deep-espresso/75';
+        labelPost.textContent = 'Tap to select';
+        remaining.textContent = '230 Credits';
+        cta.href = '../biz-05-instant-connect-mobile/InstantConnectMobile.html';
+        cta.querySelector('span').textContent = 'Continue with Direct Connect (10 Credits)';
+      } else {
+        postBtn.className = 'w-full text-left rounded-2xl bg-card-surface border-2 border-primary p-4 space-y-3 shadow-sm transition-colors';
+        directBtn.className = 'w-full text-left rounded-2xl bg-card-surface border border-border-beige p-4 space-y-3 shadow-sm transition-colors';
+        postBtn.setAttribute('aria-pressed', 'true');
+        directBtn.setAttribute('aria-pressed', 'false');
+        radioPost.className = 'w-5 h-5 rounded-full border-2 border-primary bg-primary flex items-center justify-center shrink-0 mt-1';
+        radioPost.innerHTML = '<span class="w-2 h-2 rounded-full bg-on-primary"></span>';
+        radioDirect.className = 'w-5 h-5 rounded-full border-2 border-border-beige bg-warm-ivory flex items-center justify-center shrink-0 mt-1';
+        radioDirect.innerHTML = '';
+        labelPost.className = 'font-semibold text-primary';
+        labelPost.textContent = 'Selected Method';
+        labelDirect.className = 'font-medium text-deep-espresso/75';
+        labelDirect.textContent = 'Tap to select';
+        remaining.textContent = '236 Credits';
+        cta.href = '../biz-06-post-requirement-mobile/PostRequirementMobile.html';
+        cta.querySelector('span').textContent = 'Continue with Post a Requirement (4 Credits)';
+      }
+    }
+  </script>
+
+
+</body></html>

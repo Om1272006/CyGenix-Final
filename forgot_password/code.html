@@ -1,0 +1,184 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01.07 Forgot Password — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="w-full px-8 py-5 border-b border-border-beige bg-card-surface/90 flex items-center justify-between">
+      <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../01-04-login/Login.html" class="font-label text-label-md text-primary hover:underline">Back to Login</a>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-6 py-12">
+      <div class="w-full max-w-md bg-card-surface border border-border-beige rounded-md p-8 flex flex-col gap-6">
+        <div class="flex items-center gap-3 border-b border-border-beige pb-4">
+          <span class="w-11 h-11 rounded bg-soft-beige text-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]">lock_reset</span>
+          </span>
+          <div>
+            <span class="font-label text-label-sm text-primary">01.07 · Account Recovery</span>
+            <h1 class="font-headline text-headline-md text-deep-espresso">Forgot Password</h1>
+          </div>
+        </div>
+
+        <form id="fp-form" onsubmit="sendRecovery(event)" class="flex flex-col gap-4">
+          <p class="font-body text-body-sm text-deep-espresso">Enter your registered email or mobile number. We will send a secure reset link and verification code.</p>
+          <div class="flex flex-col gap-1.5">
+            <label for="fp-email" class="font-label text-label-sm text-deep-espresso">Registered Email or Mobile <span class="text-error">*</span></label>
+            <input id="fp-email" type="text" required value="ananya@kavericoldchain.in" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2.5 text-body-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+          <div class="flex items-center justify-between gap-3 pt-2">
+            <a href="../01-04-login/Login.html" class="px-4 py-2.5 rounded bg-warm-ivory border border-border-beige font-label text-label-md text-deep-espresso">Cancel</a>
+            <button type="submit" class="flex-1 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-md transition-colors">Send Reset Link</button>
+          </div>
+        </form>
+
+        <div id="fp-sent" class="hidden flex flex-col gap-4 p-4 rounded bg-warm-ivory border border-border-beige">
+          <div class="flex items-center gap-2 text-success font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]">mark_email_read</span>
+            <span>Recovery Instructions Sent</span>
+          </div>
+          <p class="font-body text-body-sm text-deep-espresso">Check <strong>ananya@kavericoldchain.in</strong> for your password reset link.</p>
+          <a href="../01-08-reset-password/ResetPassword.html" class="w-full py-2.5 rounded bg-primary text-on-primary font-label text-label-md text-center">Proceed to 01.08 Reset Password</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function sendRecovery(e) {
+      e.preventDefault();
+      document.getElementById('fp-form').classList.add('hidden');
+      document.getElementById('fp-sent').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

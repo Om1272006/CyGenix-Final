@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Explore Categories (Mobile) — CyGenix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image: radial-gradient(circle at 20% 10%, rgba(167, 123, 80, 0.05) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 90%, rgba(125, 86, 47, 0.04) 0%, transparent 50%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body text-deep-espresso antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile App Bar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5">
+      <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" aria-label="Back to Dashboard" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path></svg>
+      </a>
+      <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-md bg-deep-espresso text-warm-ivory flex items-center justify-center font-display font-bold text-lg">C</span>
+        <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight">CyGenix</span>
+      </a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="../biz-11-credits/CreditsOverview.html" class="h-9 px-2.5 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-xs font-semibold flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span>240 Cr</span>
+      </a>
+      <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"></path></svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-warm-ivory text-[10px] font-bold flex items-center justify-center">3</span>
+      </button>
+      <div class="w-9 h-9 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold flex items-center justify-center">T</div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 px-4 pt-5 pb-8 space-y-6">
+
+    <!-- Editorial Header -->
+    <section class="space-y-2">
+      <span class="text-[11px] font-semibold uppercase tracking-widest text-primary">Solutions Catalogue</span>
+      <h1 class="font-display font-bold text-3xl text-deep-espresso leading-tight">Explore Categories</h1>
+      <p class="text-sm text-deep-espresso/85 leading-relaxed">Select a business domain to browse vetted automation templates and specialists.</p>
+    </section>
+
+    <!-- Search + AI Advisor Shortcut -->
+    <section class="space-y-3">
+      <div class="relative">
+        <svg class="w-4 h-4 text-deep-espresso/60 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 105.64 5.64a7.5 7.5 0 0011.01 11.01z"></path></svg>
+        <input id="cat-search" type="search" oninput="filterCategories(this.value)" placeholder="Search categories (e.g., Finance, Sales)..." class="w-full min-h-11 bg-card-surface border border-border-beige rounded-xl pl-10 pr-4 text-sm text-deep-espresso placeholder:text-deep-espresso/55 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+      </div>
+
+      <a href="../biz-02-ai-analysis-mobile/AIProblemAnalysisMobile.html" class="w-full min-h-[44px] rounded-xl bg-primary-container border border-soft-champagne px-4 flex items-center justify-between text-on-primary-container">
+        <span class="text-xs font-semibold">Not sure where to start? Ask AI Advisor</span>
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+      </a>
+    </section>
+
+    <!-- 2-Column Compact Category Grid -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display font-bold text-xl text-deep-espresso">7 Business Domains</h2>
+        <span id="cat-count" class="text-xs font-medium text-deep-espresso/75">112 templates</span>
+      </div>
+
+      <div id="category-grid" class="grid grid-cols-2 gap-3">
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="sales revenue crm pipeline" class="cat-card bg-card-surface border border-border-beige rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-primary transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8"></path><path stroke-linecap="round" stroke-linejoin="round" d="M17 7h4v4"></path></svg>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">Sales</h3>
+            <p class="text-xs text-deep-espresso/80">6 areas · 18 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="marketing leads campaigns seo" class="cat-card bg-card-surface border border-border-beige rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-primary transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">Marketing</h3>
+            <p class="text-xs text-deep-espresso/80">5 areas · 15 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="finance gst tally accounting upi" class="cat-card bg-card-surface border border-border-beige rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-primary transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33"></path></svg>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">Finance</h3>
+            <p class="text-xs text-deep-espresso/80">6 areas · 21 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="development tech api web portals" class="cat-card bg-card-surface border border-border-beige rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-primary transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">Development</h3>
+            <p class="text-xs text-deep-espresso/80">5 areas · 16 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="management strategy kpi governance" class="cat-card bg-card-surface border border-border-beige rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-primary transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">Management</h3>
+            <p class="text-xs text-deep-espresso/80">4 areas · 12 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="hr payroll hiring onboarding" class="cat-card bg-card-surface border border-border-beige rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-primary transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+          </div>
+          <div class="space-y-1">
+            <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">HR</h3>
+            <p class="text-xs text-deep-espresso/80">4 areas · 11 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-04-solution-detail/SolutionDetail.html" data-name="operations logistics dispatch cold chain" class="cat-card col-span-2 bg-card-surface border border-border-beige rounded-2xl p-4 flex items-center justify-between gap-3 hover:border-primary transition-colors">
+          <div class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-xl bg-primary-container border border-soft-champagne text-on-primary-container flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+            </div>
+            <div class="space-y-0.5">
+              <h3 class="font-display font-bold text-lg text-deep-espresso leading-snug">Operations</h3>
+              <p class="text-xs text-deep-espresso/80">6 areas · 19 templates · Supply chain &amp; dispatch</p>
+            </div>
+          </div>
+          <svg class="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar -->
+  <nav aria-label="Primary Mobile Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"></path></svg>
+      <span class="text-[11px] font-medium">Dashboard</span>
+    </a>
+    <a href="../biz-09-my-requirements-mobile/MyRequirementsMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+      <span class="text-[11px] font-medium">Projects</span>
+    </a>
+    <a href="../biz-13-messages/BusinessMessagingCentre.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <span class="text-[11px] font-medium">Messages</span>
+    </a>
+    <a href="../biz-12-settings-support/SettingsSupport.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+      <span class="text-[11px] font-medium">Settings</span>
+    </a>
+  </nav>
+
+  <script>
+    function filterCategories(query) {
+      const q = query.trim().toLowerCase();
+      const cards = document.querySelectorAll('.cat-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const text = (card.dataset.name || '') + ' ' + card.textContent.toLowerCase();
+        const match = !q || text.includes(q);
+        card.classList.toggle('hidden', !match);
+        if (match) visible++;
+      });
+      document.getElementById('cat-count').textContent = visible + ' domain' + (visible === 1 ? '' : 's');
+    }
+  </script>
+
+
+</body></html>

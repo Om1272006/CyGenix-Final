@@ -1,0 +1,573 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>08a. Manage Template — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper { background-color: #F5F0E7; background-image: linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+    .archival-paper-beige { background-color: #E9DFD0; background-image: linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2"><span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span><span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span></a>
+      <button type="button" onclick="document.getElementById(&#39;sb&#39;).classList.toggle(&#39;hidden&#39;)" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Menu</button>
+    </header>
+
+    <aside id="sb" class="hidden lg:flex w-64 shrink-0 min-h-[1024px] lg:sticky lg:top-0 lg:self-start bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div><span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span><span class="font-label text-label-sm text-deep-espresso">Talent Portal</span></div>
+        </a>
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">home</span><span>Home</span></a>
+          <a href="../user-03-analytics/FreelancerAnalyticsDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">analytics</span><span>Dashboard</span></a>
+          <a href="../user-04-explore-opportunities/ExploreOpportunities.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">explore</span><span>Explore Opportunities</span></a>
+          <a href="../user-05-my-applications/MyApplications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">fact_check</span><span>My Applications</span></a>
+          <a href="../user-06-my-work/MyWork.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">work_outline</span><span>My Work</span></a>
+          <a href="../user-07-my-portfolio/MyPortfolio.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">collections_bookmark</span><span>My Portfolio</span></a>
+          <a href="../user-08-my-templates/MyTemplates.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm"><span class="material-symbols-outlined text-[17px] text-primary">layers</span><span>My Templates</span></a>
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">account_balance_wallet</span><span>Earnings &amp; Wallet</span></a>
+          <a href="../user-10-my-profile/MyProfile.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">person</span><span>My Profile</span></a>
+          <a href="../user-11-notifications/UserNotifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">notifications</span><span>Notifications</span></a>
+          <a href="../user-12-settings-support/UserSettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">settings</span><span>Settings &amp; Support</span></a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-2.5">
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1"><p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p><p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p></div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Contextual Header -->
+      <header class="px-4 sm:px-8 py-5 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <a href="../user-08-my-templates/MyTemplates.html" class="inline-flex items-center gap-1 font-label text-label-sm text-primary hover:underline w-fit">
+            <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+            <span>Back to My Templates</span>
+          </a>
+          <h1 class="font-headline text-headline-lg text-deep-espresso">Manage Template</h1>
+          <p class="font-body text-body-sm text-deep-espresso">Edit listing details, adjust credit pricing, and track activation performance.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card-surface border border-antique-bronze text-deep-espresso shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">account_balance_wallet</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">260 Credits</span>
+          </a>
+          <button type="button" onclick="saveTemplateChanges()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Save Changes</button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-8 py-6 max-w-7xl mx-auto w-full flex flex-col gap-6">
+        <!-- Template Switcher Bar -->
+        <section aria-label="Select Template to Manage" class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+          <div class="flex items-center gap-3 min-w-0">
+            <img id="tpl-thumb" src="https://lh3.googleusercontent.com/aida/ALJJyrD8wdVxbxI_Z0UXVn863CEDDqy6iReqaiWKIqZEZ1tcY0n20rPa1LrmVvGkEGjApwbYZK98s6SJkkWfPELUzWiiA4bbvhyp0GA5ZUibhUvmFaiHBsX_gfB1zzJ563hUccGqJKnjlbs33__QC1t-65UcPT6K8zvECr6qZ2j8QVbMSbs741NE6uaHySPFNjlM1gNkHOmRzZ161RHUd_LOuQyD70szjNrUe0-TlK4bjPu_mqJctKehBd7gKA" alt="Template preview" class="w-14 h-10 rounded object-cover border border-border-beige shrink-0">
+            <div class="min-w-0">
+              <p id="tpl-header-name" class="font-headline text-headline-sm text-deep-espresso truncate">B2B Ordering Portal UI Kit</p>
+              <p id="tpl-header-meta" class="font-body text-label-sm text-muted-brown truncate">Published · Last updated 03 Dec 2026</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <label for="tpl-selector" class="font-label text-label-sm text-deep-espresso">Active Template:</label>
+            <select id="tpl-selector" onchange="switchTemplate(this.value)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">
+              <option value="b2b">B2B Ordering Portal UI Kit</option>
+              <option value="upi">UPI &amp; Credit Checkout Flow</option>
+              <option value="whatsapp">WhatsApp Order Alert Flows</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Save Confirmation Banner -->
+        <div id="save-banner" class="hidden px-4 py-3 rounded bg-success-container text-on-success-container font-label text-label-sm flex items-center justify-between gap-2">
+          <span>Template description, pricing, and availability updated on the CyGenix marketplace.</span>
+          <button type="button" onclick="document.getElementById(&#39;save-banner&#39;).classList.add(&#39;hidden&#39;)" class="underline">Dismiss</button>
+        </div>
+
+        <!-- Performance Metrics Strip -->
+        <section aria-labelledby="perf-heading" class="flex flex-col gap-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-2">
+            <h2 id="perf-heading" class="font-headline text-headline-md text-deep-espresso">Performance &amp; Earnings</h2>
+            <span class="font-label text-label-sm text-deep-espresso">Last 30 Days &amp; Lifetime</span>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col gap-1 shadow-sm">
+              <span class="font-label text-label-sm text-muted-brown">Total Earnings</span>
+              <span id="metric-earnings" class="font-headline text-headline-md text-deep-espresso tabular-nums">432 Cr</span>
+              <span id="metric-earnings-sub" class="font-body text-label-sm text-success tabular-nums">+108 Cr this month</span>
+            </div>
+            <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col gap-1 shadow-sm">
+              <span class="font-label text-label-sm text-muted-brown">Total Activations</span>
+              <span id="metric-activations" class="font-headline text-headline-md text-deep-espresso tabular-nums">24 Uses</span>
+              <span id="metric-activations-sub" class="font-body text-label-sm text-deep-espresso tabular-nums">18 active businesses</span>
+            </div>
+            <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col gap-1 shadow-sm">
+              <span class="font-label text-label-sm text-muted-brown">Preview Conversion</span>
+              <span id="metric-conversion" class="font-headline text-headline-md text-deep-espresso tabular-nums">14.8%</span>
+              <span id="metric-conversion-sub" class="font-body text-label-sm text-muted-brown tabular-nums">162 preview views</span>
+            </div>
+            <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col gap-1 shadow-sm">
+              <span class="font-label text-label-sm text-muted-brown">Buyer Rating</span>
+              <span id="metric-rating" class="font-headline text-headline-md text-deep-espresso tabular-nums">4.9 ★</span>
+              <span id="metric-rating-sub" class="font-body text-label-sm text-primary tabular-nums">19 verified reviews</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Two-Column Workspace: Editor (Left) + Usage Stats (Right) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Left Column: Edit Description & Adjust Price -->
+          <section aria-labelledby="editor-heading" class="lg:col-span-7 bg-card-surface border border-antique-bronze rounded-md p-5 sm:p-6 flex flex-col gap-5 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-3">
+              <div>
+                <h2 id="editor-heading" class="font-headline text-headline-md text-deep-espresso">Listing Details &amp; Pricing</h2>
+                <p class="font-body text-body-sm text-muted-brown">Update how businesses discover and license this template.</p>
+              </div>
+              <span id="status-pill" class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Published</span>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="edit-title" class="font-label text-label-sm text-deep-espresso">Template Title</label>
+                <input id="edit-title" type="text" value="B2B Ordering Portal UI Kit" class="w-full px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label for="edit-category" class="font-label text-label-sm text-deep-espresso">Category</label>
+                  <select id="edit-category" class="w-full px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">
+                    <option selected>B2B Commerce &amp; Portals</option>
+                    <option>Payments &amp; Checkout</option>
+                    <option>Logistics &amp; Operations</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="edit-visibility" class="font-label text-label-sm text-deep-espresso">Marketplace Status</label>
+                  <select id="edit-visibility" onchange="updateStatusPill(this.value)" class="w-full px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">
+                    <option value="published" selected>Published (Visible)</option>
+                    <option value="paused">Paused (Hidden from Search)</option>
+                    <option value="draft">Draft</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="edit-description" class="font-label text-label-sm text-deep-espresso">Template Description</label>
+                <textarea id="edit-description" rows="4" class="w-full px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">Editorial Tailwind + Figma kit built for wholesale distributors and B2B suppliers. Includes multi-tier GST invoice tables, bulk SKU order pads, credit checkout drawers, and responsive mobile states.</textarea>
+              </div>
+
+              <!-- Pricing & Royalty Controls -->
+              <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-3.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3 class="font-label text-label-md text-deep-espresso">Pricing &amp; Royalty Adjustment</h3>
+                  <span class="font-label text-label-sm text-primary">10% Platform Fee</span>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="flex flex-col gap-1.5">
+                    <label for="edit-price" class="font-label text-label-sm text-deep-espresso">Price per Activation (Credits)</label>
+                    <input id="edit-price" type="number" min="5" max="250" value="18" oninput="recalcPayout()" class="w-full px-3.5 py-2 rounded bg-card-surface border border-antique-bronze font-metric text-label-md text-deep-espresso tabular-nums">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <label for="edit-license" class="font-label text-label-sm text-deep-espresso">License Scope</label>
+                    <select id="edit-license" class="w-full px-3.5 py-2 rounded bg-card-surface border border-border-beige font-body text-body-sm text-deep-espresso">
+                      <option selected>Single-Company Use</option>
+                      <option>Multi-Branch Enterprise (+2x)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige font-label text-label-sm">
+                  <span class="text-muted-brown">Estimated Net Payout per Activation</span>
+                  <span id="net-payout" class="font-metric text-label-md text-success tabular-nums">16.2 Credits</span>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-end gap-2.5 pt-2">
+                <a href="../user-08-my-templates/MyTemplates.html" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso hover:bg-soft-beige">Cancel</a>
+                <button type="button" onclick="saveTemplateChanges()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Save Template Updates</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Right Column: Usage Statistics & Recent Activations -->
+          <section aria-labelledby="usage-heading" class="lg:col-span-5 flex flex-col gap-5">
+            <!-- Usage Trend Card -->
+            <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-4 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <h2 id="usage-heading" class="font-headline text-headline-sm text-deep-espresso">Monthly Usage Trend</h2>
+                  <p class="font-body text-label-sm text-muted-brown">Activations across the last 6 months</p>
+                </div>
+                <span class="font-metric text-label-sm text-primary tabular-nums">+33% MoM</span>
+              </div>
+
+              <div class="grid grid-cols-6 gap-2 items-end h-32 pt-4 border-b border-border-beige pb-2">
+                <div class="flex flex-col items-center gap-1.5 h-full justify-end">
+                  <span class="font-metric text-label-sm text-muted-brown tabular-nums">2</span>
+                  <div class="w-full max-w-[28px] rounded-t bg-soft-beige" style="height: 24%;"></div>
+                  <span class="font-label text-label-sm text-muted-brown">Jul</span>
+                </div>
+                <div class="flex flex-col items-center gap-1.5 h-full justify-end">
+                  <span class="font-metric text-label-sm text-muted-brown tabular-nums">3</span>
+                  <div class="w-full max-w-[28px] rounded-t bg-soft-beige" style="height: 36%;"></div>
+                  <span class="font-label text-label-sm text-muted-brown">Aug</span>
+                </div>
+                <div class="flex flex-col items-center gap-1.5 h-full justify-end">
+                  <span class="font-metric text-label-sm text-muted-brown tabular-nums">4</span>
+                  <div class="w-full max-w-[28px] rounded-t bg-primary-container" style="height: 48%;"></div>
+                  <span class="font-label text-label-sm text-muted-brown">Sep</span>
+                </div>
+                <div class="flex flex-col items-center gap-1.5 h-full justify-end">
+                  <span class="font-metric text-label-sm text-muted-brown tabular-nums">4</span>
+                  <div class="w-full max-w-[28px] rounded-t bg-primary-container" style="height: 48%;"></div>
+                  <span class="font-label text-label-sm text-muted-brown">Oct</span>
+                </div>
+                <div class="flex flex-col items-center gap-1.5 h-full justify-end">
+                  <span class="font-metric text-label-sm text-deep-espresso tabular-nums">5</span>
+                  <div class="w-full max-w-[28px] rounded-t bg-antique-bronze" style="height: 62%;"></div>
+                  <span class="font-label text-label-sm text-deep-espresso">Nov</span>
+                </div>
+                <div class="flex flex-col items-center gap-1.5 h-full justify-end">
+                  <span class="font-metric text-label-sm text-primary tabular-nums">6</span>
+                  <div class="w-full max-w-[28px] rounded-t bg-primary" style="height: 78%;"></div>
+                  <span class="font-label text-label-sm text-deep-espresso">Dec</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Recent Business Activations -->
+            <article class="bg-card-surface border border-border-beige rounded-md overflow-hidden shadow-sm">
+              <div class="px-5 py-4 border-b border-border-beige flex items-center justify-between gap-2">
+                <h3 class="font-headline text-headline-sm text-deep-espresso">Recent Activations</h3>
+                <span class="font-label text-label-sm text-muted-brown">4 Latest</span>
+              </div>
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-soft-beige/70 border-b border-border-beige font-label text-label-sm text-deep-espresso">
+                    <th class="py-2.5 px-4">Business</th>
+                    <th class="py-2.5 px-4 hidden sm:table-cell">Date</th>
+                    <th class="py-2.5 px-4 text-right whitespace-nowrap">Earned</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border-beige font-body text-body-sm text-deep-espresso">
+                  <tr class="hover:bg-warm-ivory/60">
+                    <td class="py-3 px-4">
+                      <p class="font-label text-label-sm text-deep-espresso">Kaveri Retail</p>
+                      <p class="font-body text-label-sm text-muted-brown sm:hidden">04 Dec 2026</p>
+                    </td>
+                    <td class="py-3 px-4 hidden sm:table-cell text-muted-brown whitespace-nowrap">04 Dec 2026</td>
+                    <td class="py-3 px-4 text-right whitespace-nowrap font-metric text-label-sm text-success tabular-nums">+16.2 Cr</td>
+                  </tr>
+                  <tr class="hover:bg-warm-ivory/60">
+                    <td class="py-3 px-4">
+                      <p class="font-label text-label-sm text-deep-espresso">Apex Freight</p>
+                      <p class="font-body text-label-sm text-muted-brown sm:hidden">01 Dec 2026</p>
+                    </td>
+                    <td class="py-3 px-4 hidden sm:table-cell text-muted-brown whitespace-nowrap">01 Dec 2026</td>
+                    <td class="py-3 px-4 text-right whitespace-nowrap font-metric text-label-sm text-success tabular-nums">+16.2 Cr</td>
+                  </tr>
+                  <tr class="hover:bg-warm-ivory/60">
+                    <td class="py-3 px-4">
+                      <p class="font-label text-label-sm text-deep-espresso">Vardhan Cold Chain</p>
+                      <p class="font-body text-label-sm text-muted-brown sm:hidden">27 Nov 2026</p>
+                    </td>
+                    <td class="py-3 px-4 hidden sm:table-cell text-muted-brown whitespace-nowrap">27 Nov 2026</td>
+                    <td class="py-3 px-4 text-right whitespace-nowrap font-metric text-label-sm text-success tabular-nums">+16.2 Cr</td>
+                  </tr>
+                  <tr class="hover:bg-warm-ivory/60">
+                    <td class="py-3 px-4">
+                      <p class="font-label text-label-sm text-deep-espresso">TechNova Solutions</p>
+                      <p class="font-body text-label-sm text-muted-brown sm:hidden">19 Nov 2026</p>
+                    </td>
+                    <td class="py-3 px-4 hidden sm:table-cell text-muted-brown whitespace-nowrap">19 Nov 2026</td>
+                    <td class="py-3 px-4 text-right whitespace-nowrap font-metric text-label-sm text-success tabular-nums">+16.2 Cr</td>
+                  </tr>
+                </tbody>
+              </table>
+            </article>
+          </section>
+        </div>
+
+        <!-- Upload New Design Section -->
+        <section aria-labelledby="upload-design-heading" class="bg-card-surface border border-antique-bronze rounded-md p-5 sm:p-6 flex flex-col gap-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-3">
+            <div>
+              <h2 id="upload-design-heading" class="font-headline text-headline-md text-deep-espresso">Upload New Design</h2>
+              <p class="font-body text-body-sm text-muted-brown">Push a new design version, updated Figma file, or production code bundle to existing and new buyers.</p>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm tabular-nums">Current: v2.3</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+            <!-- Dropzone -->
+            <label for="design-file-input" class="lg:col-span-7 border-2 border-dashed border-antique-bronze rounded-md bg-warm-ivory hover:bg-soft-beige/50 p-6 flex flex-col items-center justify-center text-center gap-2.5 cursor-pointer">
+              <span class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]">cloud_upload</span>
+              </span>
+              <div>
+                <p class="font-label text-label-md text-deep-espresso">Drop new template files here or click to browse</p>
+                <p class="font-body text-label-sm text-muted-brown text-balance">Supports .fig, .zip, .html, and .pdf design specs (max 50 MB)</p>
+              </div>
+              <input id="design-file-input" type="file" class="sr-only" onchange="handleDesignFile(this)">
+              <span id="selected-file-label" class="hidden px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm"></span>
+            </label>
+
+            <!-- Version & Release Notes -->
+            <div class="lg:col-span-5 flex flex-col justify-between gap-3.5">
+              <div class="flex flex-col gap-3">
+                <div class="flex flex-col gap-1.5">
+                  <label for="upload-version" class="font-label text-label-sm text-deep-espresso">New Version Tag</label>
+                  <input id="upload-version" type="text" value="v2.4" class="w-full px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-metric text-label-md text-deep-espresso">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="upload-notes" class="font-label text-label-sm text-deep-espresso">Release Notes</label>
+                  <textarea id="upload-notes" rows="2" placeholder="Summarize updated screens, token fixes, or new responsive states..." class="w-full px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso"></textarea>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                <span class="font-body text-label-sm text-muted-brown">Active: b2b-portal-v2.3.zip</span>
+                <button type="button" onclick="queueDesignUpload()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Upload New Version</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="upload-confirm-banner" class="hidden px-4 py-2.5 rounded bg-success-container text-on-success-container font-label text-label-sm">New design package queued for AI QA verification before publishing to buyers.</div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="b35300bb3b7602fd===../../images/tpl_b2b_portal.jpg|||79264c28e891d13e===../../images/tpl_upi_checkout.jpg|||bdb3a940b65c08a2===../../images/tpl_whatsapp_bot.jpg">
+    const TEMPLATES = {
+      b2b: {
+        title: 'B2B Ordering Portal UI Kit',
+        thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrD8wdVxbxI_Z0UXVn863CEDDqy6iReqaiWKIqZEZ1tcY0n20rPa1LrmVvGkEGjApwbYZK98s6SJkkWfPELUzWiiA4bbvhyp0GA5ZUibhUvmFaiHBsX_gfB1zzJ563hUccGqJKnjlbs33__QC1t-65UcPT6K8zvECr6qZ2j8QVbMSbs741NE6uaHySPFNjlM1gNkHOmRzZ161RHUd_LOuQyD70szjNrUe0-TlK4bjPu_mqJctKehBd7gKA',
+        meta: 'Published · Last updated 03 Dec 2026',
+        earnings: '432 Cr',
+        earningsSub: '+108 Cr this month',
+        activations: '24 Uses',
+        activationsSub: '18 active businesses',
+        conversion: '14.8%',
+        conversionSub: '162 preview views',
+        rating: '4.9 ★',
+        ratingSub: '19 verified reviews',
+        price: 18,
+        status: 'published',
+        desc: 'Editorial Tailwind + Figma kit built for wholesale distributors and B2B suppliers. Includes multi-tier GST invoice tables, bulk SKU order pads, credit checkout drawers, and responsive mobile states.'
+      },
+      upi: {
+        title: 'UPI & Credit Checkout Flow',
+        thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrBLOTTeuc6U8KXCrcVwr5Cr7CQZtcTIdpg8uVEuoJdhMG_VPAI03zKMOuCQn8WR0dptoDXZ1bUOgvZGBtA9MEm0mgG9bHFdnmUnUpgDNpVDO20BSQfYtIoDqjuFvaKbdRvHa4iL_grTZU2TsmWjrsmAP0fPQRwTS39IcvsfOhT_MgDKy_3-LiAIOJKHy27xdShfT3wD7K_dVERjAKZUpA6YMPcz93sA7HvI_qqK_pYr3PXWftsqJB1exNM',
+        meta: 'Published · Last updated 29 Nov 2026',
+        earnings: '180 Cr',
+        earningsSub: '+48 Cr this month',
+        activations: '15 Uses',
+        activationsSub: '12 active businesses',
+        conversion: '12.4%',
+        conversionSub: '121 preview views',
+        rating: '4.8 ★',
+        ratingSub: '11 verified reviews',
+        price: 12,
+        status: 'published',
+        desc: 'Mobile-first payment verification drawer with UPI QR handoff, instant credit wallet split, and downloadable GST receipt PDF state.'
+      },
+      whatsapp: {
+        title: 'WhatsApp Order Alert Flows',
+        thumb: 'https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI',
+        meta: 'Draft · Ready for QA review',
+        earnings: '0 Cr',
+        earningsSub: 'Pending publication',
+        activations: '0 Uses',
+        activationsSub: 'Draft mode',
+        conversion: '—',
+        conversionSub: 'Not yet listed',
+        rating: '—',
+        ratingSub: 'Awaiting first review',
+        price: 15,
+        status: 'draft',
+        desc: 'Bilingual message templates and webhook status cards for logistics SMEs automating dispatch and invoice alerts.'
+      }
+    };
+
+    function switchTemplate(key) {
+      const t = TEMPLATES[key];
+      if (!t) return;
+      document.getElementById('tpl-thumb').src = t.thumb;
+      document.getElementById('tpl-header-name').textContent = t.title;
+      document.getElementById('tpl-header-meta').textContent = t.meta;
+      document.getElementById('metric-earnings').textContent = t.earnings;
+      document.getElementById('metric-earnings-sub').textContent = t.earningsSub;
+      document.getElementById('metric-activations').textContent = t.activations;
+      document.getElementById('metric-activations-sub').textContent = t.activationsSub;
+      document.getElementById('metric-conversion').textContent = t.conversion;
+      document.getElementById('metric-conversion-sub').textContent = t.conversionSub;
+      document.getElementById('metric-rating').textContent = t.rating;
+      document.getElementById('metric-rating-sub').textContent = t.ratingSub;
+      document.getElementById('edit-title').value = t.title;
+      document.getElementById('edit-description').value = t.desc;
+      document.getElementById('edit-price').value = t.price;
+      document.getElementById('edit-visibility').value = t.status;
+      updateStatusPill(t.status);
+      recalcPayout();
+    }
+
+    function recalcPayout() {
+      const price = parseFloat(document.getElementById('edit-price').value) || 0;
+      const net = (price * 0.9).toFixed(1);
+      document.getElementById('net-payout').textContent = net + ' Credits';
+    }
+
+    function updateStatusPill(val) {
+      const pill = document.getElementById('status-pill');
+      if (val === 'published') {
+        pill.textContent = 'Published';
+        pill.className = 'px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+      } else if (val === 'paused') {
+        pill.textContent = 'Paused';
+        pill.className = 'px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm';
+      } else {
+        pill.textContent = 'Draft';
+        pill.className = 'px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm';
+      }
+    }
+
+    function saveTemplateChanges() {
+      document.getElementById('tpl-header-name').textContent = document.getElementById('edit-title').value;
+      document.getElementById('save-banner').classList.remove('hidden');
+      document.getElementById('save-banner').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function handleDesignFile(input) {
+      const label = document.getElementById('selected-file-label');
+      if (input.files && input.files[0]) {
+        label.textContent = 'Selected: ' + input.files[0].name;
+        label.classList.remove('hidden');
+      }
+    }
+
+    function queueDesignUpload() {
+      const banner = document.getElementById('upload-confirm-banner');
+      const ver = document.getElementById('upload-version').value.trim() || 'v2.4';
+      banner.textContent = 'Design package ' + ver + ' queued for AI QA verification before publishing to buyers.';
+      banner.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to CyGenix — Mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #F5F0E7;
+      color: #38251B;
+      font-family: 'Inter', sans-serif;
+    }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(216, 195, 165, 0.28) 0px, transparent 55%),
+        radial-gradient(at 85% 90%, rgba(167, 123, 80, 0.14) 0px, transparent 55%);
+    }
+    .editorial-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #D9CCBA 15%, #D9CCBA 85%, transparent);
+    }
+  </style>
+</head>
+<body class="archival-paper min-h-[884px] flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Clean Native Mobile App Bar -->
+  <header class="px-5 pt-5 pb-3 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5">
+      <div class="w-9 h-9 rounded-md bg-deep-espresso flex items-center justify-center shadow-sm">
+        <svg class="w-4 h-4 text-warm-ivory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+        </svg>
+      </div>
+      <span class="font-display font-bold text-title-md text-deep-espresso tracking-tight">CyGenix</span>
+    </a>
+    <div class="flex items-center gap-2">
+      <a href="#" aria-label="Back" class="w-10 h-10 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso shadow-sm hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"></path>
+        </svg>
+      </a>
+      <a href="../01-04-login-mobile/LoginMobile.html" class="h-10 px-3 flex items-center text-label-md font-semibold text-deep-espresso hover:text-primary transition-colors">
+        Sign In
+      </a>
+      <a href="../01-05-signup-mobile/SignUpMobile.html" class="h-10 px-4 rounded-full bg-primary text-on-primary text-label-md font-semibold flex items-center hover:bg-primary-hover transition-colors shadow-sm">
+        Get Started
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Open Native Mobile Hero Section -->
+    <section class="px-5 pt-8 pb-10">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-soft-beige border border-border-beige mb-6">
+        <span class="w-2 h-2 rounded-full bg-muted-sage"></span>
+        <span class="text-label-sm font-semibold text-deep-espresso uppercase tracking-wider">Skill-Based Marketplace</span>
+      </div>
+
+      <h1 class="font-display text-display-lg-mobile text-deep-espresso mb-5">
+        From someone&#39;s challenge to someone&#39;s opportunity.
+      </h1>
+
+      <p class="text-body-lg text-deep-espresso/85 mb-8 leading-relaxed">
+        CyGenix connects Indian businesses with practical digital bottlenecks to verified problem solvers — with structured milestones and escrow-protected payouts.
+      </p>
+
+      <!-- Vertically Stacked Touch-Optimized CTAs -->
+      <div class="flex flex-col gap-3.5 mb-10">
+        <a href="../01-05-signup-mobile/SignUpMobile.html" class="w-full h-12 rounded-md bg-primary text-on-primary text-label-lg font-semibold flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors shadow-sm">
+          <span>Create Free Account</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+        <a href="../01-04-login-mobile/LoginMobile.html" class="w-full h-12 rounded-md bg-card-surface border border-border-beige text-deep-espresso text-label-lg font-semibold flex items-center justify-center hover:bg-soft-beige transition-colors shadow-sm">
+          Sign In to Portal
+        </a>
+      </div>
+
+      <!-- Live Platform Blueprint Preview -->
+      <div class="bg-card-surface border border-border-beige rounded-md p-5 shadow-sm">
+        <div class="flex items-start justify-between gap-2 pb-4 mb-4 border-b border-border-beige">
+          <div>
+            <p class="text-label-sm uppercase tracking-wider text-primary font-semibold">Live Blueprint · Pune</p>
+            <h2 class="text-title-sm text-deep-espresso mt-1">Cold-Room Sensor Log Automation</h2>
+          </div>
+          <span class="shrink-0 px-2.5 py-1 rounded-full bg-success-container text-on-success-container text-label-sm font-semibold">
+            Escrow Active
+          </span>
+        </div>
+
+        <div class="flex items-center justify-between text-body-sm mb-4">
+          <div>
+            <p class="text-muted-brown">Business</p>
+            <p class="font-semibold text-deep-espresso mt-0.5">FreshCart Cold Storage</p>
+          </div>
+          <div class="text-right">
+            <p class="text-muted-brown">Budget</p>
+            <p class="font-semibold text-deep-espresso mt-0.5">₹24,000</p>
+          </div>
+        </div>
+
+        <div class="space-y-2.5 bg-warm-ivory rounded-sm p-3.5 border border-border-beige">
+          <div class="flex items-center justify-between text-body-sm">
+            <span class="flex items-center gap-2 text-deep-espresso font-medium">
+              <span class="w-2 h-2 rounded-full bg-success"></span>
+              1. IoT Webhook &amp; Alert Setup
+            </span>
+            <span class="text-success font-semibold">Verified</span>
+          </div>
+          <div class="flex items-center justify-between text-body-sm">
+            <span class="flex items-center gap-2 text-deep-espresso font-medium">
+              <span class="w-2 h-2 rounded-full bg-antique-bronze"></span>
+              2. Daily WhatsApp Digest
+            </span>
+            <span class="text-primary font-semibold">In Progress</span>
+          </div>
+          <div class="flex items-center justify-between text-body-sm">
+            <span class="flex items-center gap-2 text-muted-brown">
+              <span class="w-2 h-2 rounded-full bg-border-beige"></span>
+              3. Staff Handover &amp; Docs
+            </span>
+            <span class="text-muted-brown">Queued</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="editorial-divider mx-5"></div>
+
+    <!-- Trust Metrics (Well-Spaced Native List) -->
+    <section class="px-5 py-9 space-y-6">
+      <div>
+        <p class="text-label-sm uppercase tracking-wider text-primary font-semibold mb-1.5">Built for Trust</p>
+        <h2 class="font-display text-headline-lg-mobile text-deep-espresso">Why teams &amp; builders choose CyGenix</h2>
+      </div>
+
+      <div class="space-y-3.5">
+        <div class="bg-card-surface border border-border-beige rounded-md p-5 flex items-center justify-between">
+          <div>
+            <p class="text-metric-lg text-deep-espresso font-semibold">1,420+</p>
+            <p class="text-body-md text-muted-brown mt-0.5">Active Indian SMEs &amp; founders</p>
+          </div>
+          <div class="w-11 h-11 rounded-md bg-soft-beige flex items-center justify-center text-primary">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="bg-card-surface border border-border-beige rounded-md p-5 flex items-center justify-between">
+          <div>
+            <p class="text-metric-lg text-deep-espresso font-semibold">₹3.8 Cr</p>
+            <p class="text-body-md text-muted-brown mt-0.5">Milestone payouts settled safely</p>
+          </div>
+          <div class="w-11 h-11 rounded-md bg-soft-beige flex items-center justify-center text-primary">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="bg-card-surface border border-border-beige rounded-md p-5 flex items-center justify-between">
+          <div>
+            <p class="text-metric-lg text-deep-espresso font-semibold">3,900+</p>
+            <p class="text-body-md text-muted-brown mt-0.5">Verified problem solvers</p>
+          </div>
+          <div class="w-11 h-11 rounded-md bg-soft-beige flex items-center justify-center text-primary">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="editorial-divider mx-5"></div>
+
+    <!-- Open-Canvas Process Timeline -->
+    <section class="px-5 py-9 space-y-6">
+      <div>
+        <p class="text-label-sm uppercase tracking-wider text-primary font-semibold mb-1.5">Process</p>
+        <h2 class="font-display text-headline-lg-mobile text-deep-espresso">Three clear steps to delivery</h2>
+      </div>
+
+      <div class="space-y-6">
+        <div class="border-l-2 border-primary pl-4 py-1">
+          <span class="text-label-md font-semibold text-primary">01 · Scope with AI</span>
+          <h3 class="text-title-md text-deep-espresso mt-1 mb-1.5">Describe your operational bottleneck</h3>
+          <p class="text-body-md text-deep-espresso/85 leading-relaxed">Our AI Problem Advisor turns plain-English goals into clear milestones and realistic budgets.</p>
+        </div>
+
+        <div class="border-l-2 border-antique-bronze pl-4 py-1">
+          <span class="text-label-md font-semibold text-primary">02 · Match &amp; Escrow</span>
+          <h3 class="text-title-md text-deep-espresso mt-1 mb-1.5">Connect with vetted specialists</h3>
+          <p class="text-body-md text-deep-espresso/85 leading-relaxed">Review verified work history and lock milestone funds in escrow before execution begins.</p>
+        </div>
+
+        <div class="border-l-2 border-border-beige pl-4 py-1">
+          <span class="text-label-md font-semibold text-primary">03 · Verify &amp; Release</span>
+          <h3 class="text-title-md text-deep-espresso mt-1 mb-1.5">Approve outcomes, release payment</h3>
+          <p class="text-body-md text-deep-espresso/85 leading-relaxed">Inspect each completed deliverable on your dashboard and release payouts with one tap.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="editorial-divider mx-5"></div>
+
+    <!-- Portal Highlights -->
+    <section class="px-5 py-9 space-y-5">
+      <div class="bg-card-surface border border-border-beige rounded-md p-6">
+        <span class="inline-block px-2.5 py-1 rounded-sm bg-primary-container text-on-primary-container text-label-sm font-semibold mb-3">For Business Owners</span>
+        <h3 class="font-display text-headline-sm text-deep-espresso mb-2">Solve bottlenecks without full-time overhead</h3>
+        <p class="text-body-md text-muted-brown mb-5 leading-relaxed">Automate GST workflows, build custom portals, or launch WhatsApp bots with clear milestone pricing.</p>
+        <a href="../01-05-signup-mobile/SignUpMobile.html" class="h-11 px-4 rounded-md bg-soft-beige text-deep-espresso text-label-md font-semibold inline-flex items-center gap-2 hover:bg-surface-container-high transition-colors">
+          <span>Start as Business Owner</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="bg-card-surface border border-border-beige rounded-md p-6">
+        <span class="inline-block px-2.5 py-1 rounded-sm bg-soft-beige text-deep-espresso text-label-sm font-semibold mb-3">For Contributors</span>
+        <h3 class="font-display text-headline-sm text-deep-espresso mb-2">Get hired for skills, not years of resumes</h3>
+        <p class="text-body-md text-muted-brown mb-5 leading-relaxed">Take on scoped challenges from growing SMEs and build verified, outcome-backed work history.</p>
+        <a href="../01-05-signup-mobile/SignUpMobile.html" class="h-11 px-4 rounded-md bg-soft-beige text-deep-espresso text-label-md font-semibold inline-flex items-center gap-2 hover:bg-surface-container-high transition-colors">
+          <span>Join as Contributor</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-border-beige bg-warm-ivory px-5 py-7 text-center">
+    <p class="text-body-sm text-deep-espresso font-semibold">CyGenix · Outcome-Driven Talent &amp; Solutions</p>
+    <p class="text-label-sm text-deep-espresso/80 mt-1.5">Escrow Protected · Built for Indian SMEs</p>
+  </footer>
+
+
+</body></html>

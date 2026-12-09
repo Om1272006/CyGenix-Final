@@ -1,0 +1,612 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>08. Requirement Details &amp; Workspace — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <!-- Background Context: Dimmed My Requirements Page -->
+  <div aria-hidden="true" class="fixed inset-0 flex flex-col lg:flex-row pointer-events-none select-none">
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <div class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary"></span>
+          <span class="h-5 w-24 rounded bg-deep-espresso/20"></span>
+        </div>
+        <div class="flex flex-col gap-2.5">
+          <div class="h-8 rounded bg-deep-espresso/10"></div>
+          <div class="h-8 rounded bg-deep-espresso/10"></div>
+          <div class="h-8 rounded bg-deep-espresso/10"></div>
+          <div class="h-8 rounded bg-deep-espresso/10"></div>
+          <div class="h-8 rounded bg-card-surface border border-border-beige"></div>
+          <div class="h-8 rounded bg-deep-espresso/10"></div>
+        </div>
+      </div>
+    </aside>
+    <div class="flex-1 px-8 py-6 flex flex-col gap-6">
+      <div class="h-10 max-w-md rounded-full bg-card-surface border border-border-beige"></div>
+      <div class="h-10 w-64 rounded bg-deep-espresso/15"></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="h-48 rounded-md bg-card-surface border border-border-beige p-5"></div>
+        <div class="h-48 rounded-md bg-card-surface border border-border-beige p-5"></div>
+        <div class="h-48 rounded-md bg-card-surface border border-border-beige p-5"></div>
+        <div class="h-48 rounded-md bg-card-surface border border-border-beige p-5"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dimmed Scrim + Centered Overlay -->
+  <div class="relative z-30 min-h-[1024px] bg-deep-espresso/45 px-3 sm:px-6 py-6 sm:py-10 flex items-start justify-center" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div role="dialog" aria-modal="true" aria-labelledby="overlay-title" class="w-full max-w-5xl bg-card-surface border border-border-beige rounded-xl shadow-xl overflow-hidden flex flex-col">
+      <!-- Overlay Header -->
+      <header class="px-5 sm:px-7 py-4 bg-soft-beige border-b border-border-beige flex flex-wrap items-center justify-between gap-3 archival-paper-beige">
+        <div class="flex flex-wrap items-center gap-2.5 min-w-0">
+          <span class="font-label text-label-sm text-deep-espresso tabular-nums">#REQ-4819</span>
+          <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Open for Responses</span>
+          <h1 id="overlay-title" class="font-headline text-headline-sm text-deep-espresso">Requirement Details &amp; Workspace</h1>
+        </div>
+        <a href="../biz-09-my-requirements/MyRequirements.html" aria-label="Close Requirement Details overlay" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso">
+          <span class="material-symbols-outlined text-[19px]">close</span>
+        </a>
+      </header>
+
+      <!-- Scrollable Body -->
+      <div class="p-5 sm:p-7 flex flex-col gap-7">
+        <!-- Section 1: Original Requirement Details (Read-Only by default, Edit button unlocks) -->
+        <section aria-labelledby="brief-heading" class="rounded-md bg-warm-ivory border border-border-beige p-5 flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 id="brief-heading" class="font-headline text-headline-sm text-deep-espresso">Original Requirement Brief</h2>
+              <p id="edit-hint" class="font-body text-body-sm text-muted-brown">Fields are locked by default to preserve your published scope. Click Edit to unlock.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="edit-toggle-btn" onclick="toggleEditMode()" class="px-4 py-2 rounded-lg bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 transition-colors">
+                <span class="material-symbols-outlined text-[16px] text-primary">edit</span>
+                <span>Edit</span>
+              </button>
+              <button type="button" id="save-brief-btn" onclick="saveBrief()" class="hidden px-4 py-2 rounded-lg bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5 transition-colors">
+                <span class="material-symbols-outlined text-[16px]">check</span>
+                <span>Save Changes</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-3.5">
+            <div class="md:col-span-2">
+              <label for="brief-title" class="block font-label text-label-sm text-muted-brown mb-1">Requirement Title</label>
+              <input id="brief-title" type="text" readonly value="Automate Tally Prime E-Way Bill &amp; Cold-Room Dispatch Sheet" class="brief-field w-full rounded border border-border-beige bg-card-surface px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </div>
+            <div>
+              <label for="brief-timeline" class="block font-label text-label-sm text-muted-brown mb-1">Timeline</label>
+              <input id="brief-timeline" type="text" readonly value="1–2 Weeks" class="brief-field w-full rounded border border-border-beige bg-card-surface px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </div>
+            <div>
+              <label for="brief-budget" class="block font-label text-label-sm text-muted-brown mb-1">Budget (Credits)</label>
+              <input id="brief-budget" type="text" readonly value="240 Credits" class="brief-field w-full rounded border border-border-beige bg-card-surface px-3 py-2 font-metric text-label-md text-deep-espresso tabular-nums focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </div>
+          </div>
+
+          <div>
+            <label for="brief-scope" class="block font-label text-label-sm text-muted-brown mb-1">Problem &amp; Deliverables</label>
+            <textarea id="brief-scope" rows="2" readonly class="brief-field w-full rounded border border-border-beige bg-card-surface px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">1. Auto-sync Tally Prime sales vouchers to NIC E-Way Bill JSON with HSN validation. 2. Generate printable QR dispatch manifest PDF and 7:00 PM WhatsApp summary.</textarea>
+          </div>
+        </section>
+
+        <!-- Action Feedback Banner -->
+        <div id="workspace-banner" class="hidden rounded-md bg-success-container border border-success px-4 py-3 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px] text-on-success-container">task_alt</span>
+            <span id="workspace-banner-text" class="font-label text-label-sm text-on-success-container">Action completed.</span>
+          </div>
+          <button type="button" onclick="document.getElementById(&#39;workspace-banner&#39;).classList.add(&#39;hidden&#39;)" class="font-label text-label-sm text-on-success-container hover:underline">Dismiss</button>
+        </div>
+
+        <!-- Section 2: Incoming Responses as a Gallery of Work Templates -->
+        <section aria-labelledby="gallery-heading" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2 id="gallery-heading" class="font-headline text-headline-sm sm:text-headline-md text-deep-espresso">Submitted Solution Templates (4)</h2>
+              <p class="font-body text-body-sm text-muted-brown">Evaluate incoming responses by the concrete workflow, deliverable architecture, and timeline proposed.</p>
+            </div>
+            <span class="font-label text-label-sm text-primary">Work-First Evaluation</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
+            <!-- Work Template 1 -->
+            <article class="tpl-card rounded-md bg-warm-ivory border border-border-beige overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="relative h-44 bg-soft-beige overflow-hidden border-b border-border-beige">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR" alt="Tally Prime XML to NIC E-Way JSON Bridge workflow preview" class="w-full h-full object-cover">
+                  <span class="tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Ready to Review</span>
+                </div>
+                <div class="p-4 flex flex-col gap-2.5">
+                  <h3 class="font-headline text-headline-sm text-deep-espresso text-balance">Tally Prime XML → NIC E-Way JSON Bridge</h3>
+                  <p class="font-body text-body-sm text-deep-espresso text-pretty">Automated HSN validation pipeline with batch voucher export, QR vehicle manifest PDF, and 7 PM WhatsApp exception digest.</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                    <span class="font-metric text-label-md text-deep-espresso tabular-nums">225 Credits · 9 Days</span>
+                    <span class="font-label text-label-sm text-muted-brown">2 Milestones · 14-Day Support</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3 bg-card-surface border-t border-border-beige flex flex-wrap items-center justify-between gap-2">
+                <button type="button" onclick="openTemplateModal(0)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View</button>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="setTplStatus(this, &#39;Accepted&#39;, &#39;Tally Prime XML Bridge&#39;)" class="px-3 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Accept</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rescheduled&#39;, &#39;Tally Prime XML Bridge&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm">Reschedule</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rejected&#39;, &#39;Tally Prime XML Bridge&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-error text-error font-label text-label-sm">Reject</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Work Template 2 -->
+            <article class="tpl-card rounded-md bg-warm-ivory border border-border-beige overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="relative h-44 bg-soft-beige overflow-hidden border-b border-border-beige">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRJD8WqRZtObjJpi93p3tHJvLYlTDEPeB36V0IHjDTQqTaRVJWmP9A1oy13cLb5W4UVSQx4qH9SXIenmgJIlKVwTzEMHhQB-vfEsy-fd3GYFEuuLYai3p1cz8MDTDGaKd7qqhxdJxNu9oU4utOHFQtVXLPPKrZB3XeB6lmFhwrfQlzdDlcgHO-JuudDofjWuwVBrefeydoM4Ss-LUnbw2rYqtNZBRmen_fY2eT9JU1blE3R8XBS9evOAMo" alt="15-Min Auto-Polling Dispatch &amp; QR Manifest Engine preview" class="w-full h-full object-cover">
+                  <span class="tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Ready to Review</span>
+                </div>
+                <div class="p-4 flex flex-col gap-2.5">
+                  <h3 class="font-headline text-headline-sm text-deep-espresso text-balance">Auto-Polling Dispatch &amp; QR Manifest Engine</h3>
+                  <p class="font-body text-body-sm text-deep-espresso text-pretty">Node.js service polling Tally XML every 15 minutes with instant QR route sheet generation and exception audit log.</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                    <span class="font-metric text-label-md text-deep-espresso tabular-nums">240 Credits · 10 Days</span>
+                    <span class="font-label text-label-sm text-muted-brown">3 Milestones · 14-Day Support</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3 bg-card-surface border-t border-border-beige flex flex-wrap items-center justify-between gap-2">
+                <button type="button" onclick="openTemplateModal(1)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View</button>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="setTplStatus(this, &#39;Accepted&#39;, &#39;Auto-Polling Dispatch Engine&#39;)" class="px-3 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Accept</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rescheduled&#39;, &#39;Auto-Polling Dispatch Engine&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm">Reschedule</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rejected&#39;, &#39;Auto-Polling Dispatch Engine&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-error text-error font-label text-label-sm">Reject</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Work Template 3 -->
+            <article class="tpl-card rounded-md bg-warm-ivory border border-border-beige overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="relative h-44 bg-soft-beige overflow-hidden border-b border-border-beige">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI" alt="WhatsApp Cloud Exception Bot &amp; NIC Retry Queue preview" class="w-full h-full object-cover">
+                  <span class="tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Ready to Review</span>
+                </div>
+                <div class="p-4 flex flex-col gap-2.5">
+                  <h3 class="font-headline text-headline-sm text-deep-espresso text-balance">WhatsApp Exception Bot &amp; NIC Retry Queue</h3>
+                  <p class="font-body text-body-sm text-deep-espresso text-pretty">Python worker with automated NIC portal retry queue for peak evening hours and instant WhatsApp Cloud dispatch alerts.</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                    <span class="font-metric text-label-md text-deep-espresso tabular-nums">210 Credits · 7 Days</span>
+                    <span class="font-label text-label-sm text-muted-brown">2 Milestones · 7-Day Support</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3 bg-card-surface border-t border-border-beige flex flex-wrap items-center justify-between gap-2">
+                <button type="button" onclick="openTemplateModal(2)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View</button>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="setTplStatus(this, &#39;Accepted&#39;, &#39;WhatsApp Exception Bot&#39;)" class="px-3 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Accept</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rescheduled&#39;, &#39;WhatsApp Exception Bot&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm">Reschedule</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rejected&#39;, &#39;WhatsApp Exception Bot&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-error text-error font-label text-label-sm">Reject</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Work Template 4 -->
+            <article class="tpl-card rounded-md bg-warm-ivory border border-border-beige overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <div class="relative h-44 bg-soft-beige overflow-hidden border-b border-border-beige">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw" alt="Cold-Room Temp-Stamped E-Way Manifest &amp; SOP preview" class="w-full h-full object-cover">
+                  <span class="tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Ready to Review</span>
+                </div>
+                <div class="p-4 flex flex-col gap-2.5">
+                  <h3 class="font-headline text-headline-sm text-deep-espresso text-balance">Cold-Room Temp-Stamped E-Way Manifest</h3>
+                  <p class="font-body text-body-sm text-deep-espresso text-pretty">Embeds cold-room dispatch temperature logs onto each E-Way manifest PDF with supervisor sign-off SOP and 21-day warranty.</p>
+                  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                    <span class="font-metric text-label-md text-deep-espresso tabular-nums">255 Credits · 12 Days</span>
+                    <span class="font-label text-label-sm text-muted-brown">3 Milestones · 21-Day Warranty</span>
+                  </div>
+                </div>
+              </div>
+              <div class="px-4 py-3 bg-card-surface border-t border-border-beige flex flex-wrap items-center justify-between gap-2">
+                <button type="button" onclick="openTemplateModal(3)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View</button>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="setTplStatus(this, &#39;Accepted&#39;, &#39;Cold-Room E-Way Manifest&#39;)" class="px-3 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Accept</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rescheduled&#39;, &#39;Cold-Room E-Way Manifest&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm">Reschedule</button>
+                  <button type="button" onclick="setTplStatus(this, &#39;Rejected&#39;, &#39;Cold-Room E-Way Manifest&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-error text-error font-label text-label-sm">Reject</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Submitted Work Template Preview Modal (modeled after 03e. Template Preview Modal) -->
+  <div id="proposal-preview-modal" class="hidden fixed inset-0 z-50 bg-deep-espresso/60 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
+    <div role="dialog" aria-modal="true" aria-labelledby="preview-tpl-title" class="relative w-full max-w-5xl rounded-md bg-warm-ivory border border-antique-bronze shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+      <!-- Left Main Preview Area -->
+      <div class="lg:col-span-7 xl:col-span-8 bg-soft-beige/70 p-4 sm:p-6 flex flex-col justify-between gap-4">
+        <div class="flex items-center justify-between gap-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">
+            <span class="material-symbols-outlined text-[15px] text-primary">visibility</span>
+            <span id="preview-tpl-badge">Submitted Work Blueprint · 9 Days</span>
+          </div>
+          <span class="font-label text-label-sm text-deep-espresso hidden sm:inline">Work Preview</span>
+        </div>
+
+        <!-- Large Clear Template Visual -->
+        <div class="relative rounded-md overflow-hidden bg-card-surface border border-border-beige flex items-center justify-center">
+          <img id="preview-tpl-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR" alt="Submitted template preview" class="w-full max-h-[420px] object-cover">
+        </div>
+
+        <!-- Quick Switcher Thumbnails -->
+        <div class="flex items-center gap-2.5 overflow-x-auto pb-1">
+          <button type="button" onclick="openTemplateModal(0)" class="preview-thumb shrink-0 w-16 h-12 rounded overflow-hidden border-2 border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR" alt="Tally Prime XML Bridge" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="openTemplateModal(1)" class="preview-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRJD8WqRZtObjJpi93p3tHJvLYlTDEPeB36V0IHjDTQqTaRVJWmP9A1oy13cLb5W4UVSQx4qH9SXIenmgJIlKVwTzEMHhQB-vfEsy-fd3GYFEuuLYai3p1cz8MDTDGaKd7qqhxdJxNu9oU4utOHFQtVXLPPKrZB3XeB6lmFhwrfQlzdDlcgHO-JuudDofjWuwVBrefeydoM4Ss-LUnbw2rYqtNZBRmen_fY2eT9JU1blE3R8XBS9evOAMo" alt="Auto-Polling Dispatch Engine" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="openTemplateModal(2)" class="preview-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI" alt="WhatsApp Exception Bot" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="openTemplateModal(3)" class="preview-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw" alt="Cold-Room E-Way Manifest" class="w-full h-full object-cover">
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Sidebar Info & Action Pane -->
+      <aside class="lg:col-span-5 xl:col-span-4 bg-warm-ivory border-t lg:border-t-0 lg:border-l border-border-beige p-5 sm:p-6 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <span id="preview-tpl-cat" class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">GST · Tally Automation</span>
+            <button type="button" onclick="closeTemplateModal()" aria-label="Close template preview" class="w-8 h-8 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <h2 id="preview-tpl-title" class="font-headline text-headline-sm text-deep-espresso">Tally Prime XML → NIC E-Way JSON Bridge</h2>
+            <p id="preview-tpl-desc" class="font-body text-body-sm text-muted-brown text-pretty">Automated HSN validation pipeline with batch voucher export, QR vehicle manifest PDF, and 7 PM WhatsApp exception digest.</p>
+          </div>
+
+          <div class="rounded-md bg-card-surface border border-border-beige p-3.5 flex items-center justify-between gap-3">
+            <div>
+              <span class="font-label text-label-sm text-muted-brown block">Proposed Quote</span>
+              <span id="preview-tpl-price" class="font-metric text-title-md text-deep-espresso tabular-nums">225 Credits</span>
+            </div>
+            <div class="text-right">
+              <span class="font-label text-label-sm text-muted-brown block">Delivery</span>
+              <span id="preview-tpl-timeline" class="font-label text-label-md text-deep-espresso">9 Days · 2 Milestones</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-deep-espresso">Submitted Deliverables</span>
+            <ul class="space-y-1.5 font-body text-label-sm text-deep-espresso">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+                <span id="preview-inc-1">Automated Tally Prime XML export &amp; HSN schema check</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+                <span id="preview-inc-2">Printable QR vehicle dispatch manifest PDF</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[16px] text-primary shrink-0">check_circle</span>
+                <span id="preview-inc-3">14-day post-handover bug-fix &amp; SOP support</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2 pt-3 border-t border-border-beige">
+          <button type="button" onclick="modalDecision(&#39;Accepted&#39;)" class="w-full px-4 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-md inline-flex items-center justify-center gap-2 transition-colors">
+            <span class="material-symbols-outlined text-[18px]">check_circle</span>
+            <span>Accept Submitted Work</span>
+          </button>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" onclick="modalDecision(&#39;Rescheduled&#39;)" class="px-3 py-2 rounded bg-card-surface border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm">Reschedule</button>
+            <button type="button" onclick="modalDecision(&#39;Rejected&#39;)" class="px-3 py-2 rounded bg-card-surface border border-border-beige hover:border-error text-error font-label text-label-sm">Reject</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="b3a0fc5b419e0ef4===../../images/tpl_tally_sync.jpg|||f52bcc975b5fb849===../../images/tpl_quote_engine.jpg|||bdb3a940b65c08a2===../../images/tpl_whatsapp_bot.jpg|||d8d381f5610d9e5b===../../images/tpl_cold_chain.jpg">
+    let isEditing = false;
+    let activeProposalIdx = 0;
+
+    const proposalTemplates = [
+      {
+        title: "Tally Prime XML → NIC E-Way JSON Bridge",
+        desc: "Automated HSN validation pipeline with batch voucher export, QR vehicle manifest PDF, and 7 PM WhatsApp exception digest.",
+        cat: "GST · Tally Automation",
+        badge: "Submitted Work Blueprint · 9 Days",
+        price: "225 Credits",
+        timeline: "9 Days · 2 Milestones",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR",
+        inc: [
+          "Automated Tally Prime XML export & HSN schema check",
+          "Printable QR vehicle dispatch manifest PDF",
+          "14-day post-handover bug-fix & SOP support"
+        ]
+      },
+      {
+        title: "Auto-Polling Dispatch & QR Manifest Engine",
+        desc: "Node.js service polling Tally XML every 15 minutes with instant QR route sheet generation and exception audit log.",
+        cat: "Node.js · Dispatch Ops",
+        badge: "Submitted Work Blueprint · 10 Days",
+        price: "240 Credits",
+        timeline: "10 Days · 3 Milestones",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBRJD8WqRZtObjJpi93p3tHJvLYlTDEPeB36V0IHjDTQqTaRVJWmP9A1oy13cLb5W4UVSQx4qH9SXIenmgJIlKVwTzEMHhQB-vfEsy-fd3GYFEuuLYai3p1cz8MDTDGaKd7qqhxdJxNu9oU4utOHFQtVXLPPKrZB3XeB6lmFhwrfQlzdDlcgHO-JuudDofjWuwVBrefeydoM4Ss-LUnbw2rYqtNZBRmen_fY2eT9JU1blE3R8XBS9evOAMo",
+        inc: [
+          "15-minute scheduled Tally XML poller & JSON mapper",
+          "QR-coded route manifest PDF generator",
+          "14-day post-launch monitoring & audit log"
+        ]
+      },
+      {
+        title: "WhatsApp Exception Bot & NIC Retry Queue",
+        desc: "Python worker with automated NIC portal retry queue for peak evening hours and instant WhatsApp Cloud dispatch alerts.",
+        cat: "Python · WhatsApp Cloud",
+        badge: "Submitted Work Blueprint · 7 Days",
+        price: "210 Credits",
+        timeline: "7 Days · 2 Milestones",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI",
+        inc: [
+          "Automated NIC portal retry queue for evening peaks",
+          "7:00 PM WhatsApp Cloud dispatch exception digest",
+          "7-day post-launch support & deployment script"
+        ]
+      },
+      {
+        title: "Cold-Room Temp-Stamped E-Way Manifest",
+        desc: "Embeds cold-room dispatch temperature logs onto each E-Way manifest PDF with supervisor sign-off SOP and 21-day warranty.",
+        cat: "Cold Chain · Compliance",
+        badge: "Submitted Work Blueprint · 12 Days",
+        price: "255 Credits",
+        timeline: "12 Days · 3 Milestones",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw",
+        inc: [
+          "Cold-room sensor temperature stamp on E-Way PDFs",
+          "Supervisor digital sign-off & dispatch checklist SOP",
+          "21-day warranty & cold-hub onboarding support"
+        ]
+      }
+    ];
+
+    function openTemplateModal(idx) {
+      activeProposalIdx = idx;
+      const t = proposalTemplates[idx];
+      document.getElementById('preview-tpl-title').textContent = t.title;
+      document.getElementById('preview-tpl-desc').textContent = t.desc;
+      document.getElementById('preview-tpl-cat').textContent = t.cat;
+      document.getElementById('preview-tpl-badge').textContent = t.badge;
+      document.getElementById('preview-tpl-price').textContent = t.price;
+      document.getElementById('preview-tpl-timeline').textContent = t.timeline;
+      document.getElementById('preview-tpl-img').src = t.img;
+      document.getElementById('preview-tpl-img').alt = t.title + " preview";
+      document.getElementById('preview-inc-1').textContent = t.inc[0];
+      document.getElementById('preview-inc-2').textContent = t.inc[1];
+      document.getElementById('preview-inc-3').textContent = t.inc[2];
+
+      document.querySelectorAll('.preview-thumb').forEach((btn, i) => {
+        btn.className = i === idx
+          ? 'preview-thumb shrink-0 w-16 h-12 rounded overflow-hidden border-2 border-primary'
+          : 'preview-thumb shrink-0 w-16 h-12 rounded overflow-hidden border border-border-beige hover:border-primary';
+      });
+
+      document.getElementById('proposal-preview-modal').classList.remove('hidden');
+    }
+
+    function closeTemplateModal() {
+      document.getElementById('proposal-preview-modal').classList.add('hidden');
+    }
+
+    function modalDecision(state) {
+      const cards = document.querySelectorAll('.tpl-card');
+      const card = cards[activeProposalIdx];
+      const title = proposalTemplates[activeProposalIdx].title;
+      if (card) {
+        const badge = card.querySelector('.tpl-status');
+        badge.textContent = state;
+        if (state === 'Accepted') {
+          badge.className = 'tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+          bannerMsg(`Accepted "${title}". Delivery workspace initialized.`);
+        } else if (state === 'Rescheduled') {
+          badge.className = 'tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm';
+          bannerMsg(`Rescheduled review window for "${title}".`);
+        } else {
+          badge.className = 'tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm';
+          bannerMsg(`Declined "${title}".`);
+        }
+      }
+      closeTemplateModal();
+    }
+
+    function toggleEditMode() {
+      isEditing = !isEditing;
+      const fields = document.querySelectorAll('.brief-field');
+      const editBtn = document.getElementById('edit-toggle-btn');
+      const saveBtn = document.getElementById('save-brief-btn');
+      const hint = document.getElementById('edit-hint');
+
+      fields.forEach((f) => {
+        f.readOnly = !isEditing;
+        f.classList.toggle('border-primary', isEditing);
+      });
+
+      if (isEditing) {
+        editBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]">close</span><span>Cancel</span>';
+        saveBtn.classList.remove('hidden');
+        hint.textContent = 'Fields unlocked. Update your brief and click Save Changes.';
+      } else {
+        editBtn.innerHTML = '<span class="material-symbols-outlined text-[16px] text-primary">edit</span><span>Edit</span>';
+        saveBtn.classList.add('hidden');
+        hint.textContent = 'Fields are locked by default to preserve your published scope. Click Edit to unlock.';
+      }
+    }
+
+    function saveBrief() {
+      toggleEditMode();
+      bannerMsg('Requirement brief #REQ-4819 updated and locked.');
+    }
+
+    function bannerMsg(text) {
+      document.getElementById('workspace-banner-text').textContent = text;
+      document.getElementById('workspace-banner').classList.remove('hidden');
+    }
+
+    function setTplStatus(btn, state, title) {
+      const card = btn.closest('.tpl-card');
+      const badge = card.querySelector('.tpl-status');
+      badge.textContent = state;
+      if (state === 'Accepted') {
+        badge.className = 'tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+        bannerMsg(`Accepted "${title}". Delivery workspace initialized.`);
+      } else if (state === 'Rescheduled') {
+        badge.className = 'tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm';
+        bannerMsg(`Rescheduled review window for "${title}".`);
+      } else {
+        badge.className = 'tpl-status absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm';
+        bannerMsg(`Declined "${title}".`);
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,577 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04b. Contributor Profile — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Instant Connect</a>
+    </header>
+
+    <!-- Left Sidebar (Identical to Business Portal Shell) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">
+            Buy Credits<br>(240 left)
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-6">
+      <!-- Top Search & Utility Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-sm text-deep-espresso">
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="inline-flex items-center gap-1 underline hover:text-primary">
+            <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+            <span>Instant Connect</span>
+          </a>
+          <span class="text-deep-espresso/70">/</span>
+          <span class="text-deep-espresso">Priya Sharma</span>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="h-9 px-3.5 rounded-full bg-card-surface border border-border-beige hover:border-primary inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+            <span class="font-label text-label-sm text-muted-brown">Credits</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" aria-label="TechNova account" class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</a>
+        </div>
+      </div>
+
+      <!-- Connect Confirmation Toast -->
+      <div id="connect-toast" class="hidden rounded-md bg-success-container border border-success px-4 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[18px] text-on-success-container">check_circle</span>
+          <span class="font-label text-label-md text-on-success-container">Connect request sent to Priya Sharma (10 Credits held in escrow).</span>
+        </div>
+        <a href="../biz-07-workspace/BusinessWorkspace.html" class="font-label text-label-sm text-on-success-container underline shrink-0">Open Workspace →</a>
+      </div>
+
+      <!-- Profile Header Card -->
+      <section class="bg-card-surface border border-antique-bronze rounded-md p-6 flex flex-col gap-5 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-start justify-between gap-5">
+          <div class="flex flex-col sm:flex-row items-start gap-4 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Sharma" class="w-20 h-20 rounded-full object-cover shrink-0 border-2 border-antique-bronze">
+            <div class="flex flex-col gap-2 min-w-0">
+              <div class="flex flex-wrap items-center gap-2.5">
+                <h1 class="font-display text-display-lg-mobile sm:text-headline-lg text-deep-espresso">Priya Sharma</h1>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                  <span>CyGenix Verified</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                  <span class="w-2 h-2 rounded-full bg-success"></span>
+                  <span>Available Now</span>
+                </span>
+              </div>
+              <p class="font-body text-body-md text-deep-espresso">Senior Full Stack &amp; Conversion Architect — specialising in high-converting D2C checkouts, B2B dealer portals, and Razorpay UPI workflows.</p>
+              <div class="flex flex-wrap items-center gap-x-5 gap-y-1.5 font-label text-label-sm text-muted-brown">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-antique-bronze">location_on</span>
+                  <span>Bengaluru, Karnataka (IST)</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-antique-bronze">schedule</span>
+                  <span>Responds in &lt; 15 mins</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px] text-antique-bronze">payments</span>
+                  <span class="text-deep-espresso font-metric tabular-nums">19 Credits / hr</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-row md:flex-col items-center md:items-end gap-2.5 shrink-0">
+            <button type="button" onclick="sendConnect()" class="px-6 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg inline-flex items-center gap-2 transition-colors">
+              <span class="material-symbols-outlined text-[18px]">bolt</span>
+              <span>Connect</span>
+            </button>
+            <a href="../biz-13-messages/BusinessMessagingCentre.html" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 transition-colors">
+              <span class="material-symbols-outlined text-[16px]">chat</span>
+              <span>Send Brief</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Skills Tags -->
+        <div class="flex flex-wrap items-center gap-2 pt-4 border-t border-border-beige">
+          <span class="font-label text-label-sm text-muted-brown mr-1">Core Stack:</span>
+          <span class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">React</span>
+          <span class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">UI/UX</span>
+          <span class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">Node.js</span>
+          <span class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">Razorpay UPI</span>
+          <span class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">TypeScript</span>
+          <span class="px-3 py-1 rounded-full bg-soft-beige border border-border-beige font-label text-label-sm text-deep-espresso">PostgreSQL</span>
+        </div>
+
+        <!-- Verified Performance Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-border-beige">
+          <div class="rounded bg-warm-ivory border border-border-beige px-4 py-3 flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-muted-brown">Client Rating</span>
+            <span class="font-metric text-metric-md text-deep-espresso tabular-nums inline-flex items-center gap-1">
+              <span>4.9</span>
+              <span class="material-symbols-outlined text-[18px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="font-body text-label-sm text-muted-brown">(120)</span>
+            </span>
+          </div>
+          <div class="rounded bg-warm-ivory border border-border-beige px-4 py-3 flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-muted-brown">On-Time Delivery</span>
+            <span class="font-metric text-metric-md text-deep-espresso tabular-nums">99%</span>
+          </div>
+          <div class="rounded bg-warm-ivory border border-border-beige px-4 py-3 flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-muted-brown">Verified Projects</span>
+            <span class="font-metric text-metric-md text-deep-espresso tabular-nums">120</span>
+          </div>
+          <div class="rounded bg-warm-ivory border border-border-beige px-4 py-3 flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-muted-brown">Published Templates</span>
+            <span class="font-metric text-metric-md text-deep-espresso tabular-nums">18</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Column Main Grid: Verified Work History + Skills Matrix -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+        <!-- Left 2 Columns: Verified Work History -->
+        <section class="lg:col-span-2 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-col gap-0.5">
+              <h2 class="font-headline text-headline-sm text-deep-espresso">Verified Work History</h2>
+              <p class="font-body text-body-sm text-muted-brown">Automatically recorded on CyGenix from escrow-settled milestones and client sign-offs.</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">verified_user</span>
+              <span>Platform Audited</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <!-- Project 1 -->
+            <article class="rounded-md bg-warm-ivory border border-border-beige p-4 flex flex-col gap-3">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-title text-title-sm text-deep-espresso">One-Tap UPI Checkout &amp; Cart Recovery Flow</h3>
+                  <p class="font-label text-label-sm text-muted-brown">Veda Naturals D2C · Completed Nov 2026 · 3 Weeks</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">+31% checkout conversion</span>
+              </div>
+              <p class="font-body text-body-sm text-deep-espresso text-pretty">Rebuilt a 5-step mobile checkout into a single-screen React + Razorpay UPI Intent flow with automated WhatsApp cart recovery.</p>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">React</span>
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Razorpay UPI</span>
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">UI/UX</span>
+                </div>
+                <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="tabular-nums">5.0 Verified</span>
+                </span>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="rounded-md bg-warm-ivory border border-border-beige p-4 flex flex-col gap-3">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-title text-title-sm text-deep-espresso">B2B Regional Dealer Reorder Portal</h3>
+                  <p class="font-label text-label-sm text-muted-brown">Kaveri Agro Distributors · Completed Oct 2026 · 4 Weeks</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">2.3x faster reorders</span>
+              </div>
+              <p class="font-body text-body-sm text-deep-espresso text-pretty">Designed and shipped a self-serve dealer portal with tier-based GST pricing, live warehouse stock, and one-click repeat POs.</p>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Node.js</span>
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">PostgreSQL</span>
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">React</span>
+                </div>
+                <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="tabular-nums">4.9 Verified</span>
+                </span>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="rounded-md bg-warm-ivory border border-border-beige p-4 flex flex-col gap-3">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div class="flex flex-col gap-0.5">
+                  <h3 class="font-title text-title-sm text-deep-espresso">Automated GST Invoice &amp; WhatsApp Receipt Sync</h3>
+                  <p class="font-label text-label-sm text-muted-brown">Mehta Textiles Pvt. Ltd. · Completed Sep 2026 · 2 Weeks</p>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">14 hrs/wk saved</span>
+              </div>
+              <p class="font-body text-body-sm text-deep-espresso text-pretty">Connected order dispatch webhooks to Tally Prime and WhatsApp Business API so buyers receive GST-compliant PDFs instantly.</p>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Node.js</span>
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">REST APIs</span>
+                  <span class="px-2 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">TypeScript</span>
+                </div>
+                <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="tabular-nums">5.0 Verified</span>
+                </span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Right Column: Skills Matrix -->
+        <aside class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+          <div class="flex flex-col gap-0.5">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Skills Matrix</h2>
+            <p class="font-body text-body-sm text-muted-brown">Proficiency backed by verified deliveries.</p>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-deep-espresso">React &amp; TypeScript</span>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">96% · 64 jobs</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+                <div class="h-full bg-primary rounded-full" style="width: 96%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-deep-espresso">UI/UX &amp; Conversion CRO</span>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">94% · 52 jobs</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+                <div class="h-full bg-primary rounded-full" style="width: 94%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-deep-espresso">Node.js &amp; REST APIs</span>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">92% · 48 jobs</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+                <div class="h-full bg-antique-bronze rounded-full" style="width: 92%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-deep-espresso">Razorpay &amp; UPI Flows</span>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">95% · 34 jobs</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+                <div class="h-full bg-primary rounded-full" style="width: 95%;"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-deep-espresso">PostgreSQL &amp; Cloud Ops</span>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">86% · 29 jobs</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+                <div class="h-full bg-antique-bronze rounded-full" style="width: 86%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-border-beige flex flex-col gap-2">
+            <span class="font-label text-label-sm text-deep-espresso">Verification &amp; Compliance</span>
+            <div class="flex flex-col gap-1.5 font-body text-body-sm text-deep-espresso">
+              <span class="inline-flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-success">check_circle</span>
+                <span>KYC &amp; PAN Identity Verified</span>
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-success">check_circle</span>
+                <span>NDA &amp; IP Assignment Ready</span>
+              </span>
+              <span class="inline-flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-success">check_circle</span>
+                <span>GST Invoice Compliant</span>
+              </span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Client Ratings & Reviews Section -->
+      <section class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-border-beige">
+          <div class="flex flex-col gap-0.5">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Client Ratings &amp; Reviews</h2>
+            <p class="font-body text-body-sm text-muted-brown">Verified feedback from Indian SMEs and enterprise teams.</p>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="flex flex-col items-end">
+              <span class="font-metric text-metric-lg text-deep-espresso tabular-nums">4.9 / 5.0</span>
+              <span class="font-label text-label-sm text-muted-brown">120 verified reviews</span>
+            </div>
+            <div class="flex items-center gap-0.5 text-antique-bronze" aria-label="4.9 out of 5 stars">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">star_half</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Review 1 -->
+          <article class="rounded-md bg-warm-ivory border border-border-beige p-4 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-primary">One-Tap UPI Checkout Overhaul</span>
+                <span class="inline-flex items-center gap-0.5 text-antique-bronze">
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </span>
+              </div>
+              <p class="font-body text-body-sm text-deep-espresso text-pretty">&#34;Priya diagnosed our mobile drop-off in the first 30-minute call. Her new React + Razorpay UPI flow went live in 18 days and lifted prepaid orders by 31%.&#34;</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-border-beige">
+              <span class="font-label text-label-sm text-deep-espresso">Ananya Kulkarni · Veda Naturals</span>
+              <span class="font-body text-label-sm text-muted-brown">Nov 2026</span>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="rounded-md bg-warm-ivory border border-border-beige p-4 flex flex-col justify-between gap-3">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-primary">B2B Dealer Reorder Portal</span>
+                <span class="inline-flex items-center gap-0.5 text-antique-bronze">
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </span>
+              </div>
+              <p class="font-body text-body-sm text-deep-espresso text-pretty">&#34;Clear milestone updates every Friday, zero surprises on scope, and clean UI/UX our regional distributors actually enjoy using without training.&#34;</p>
+            </div>
+            <div class="flex items-center justify-between pt-2 border-t border-border-beige">
+              <span class="font-label text-label-sm text-deep-espresso">Siddharth Rao · Kaveri Agro</span>
+              <span class="font-body text-label-sm text-muted-brown">Oct 2026</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function sendConnect() {
+      document.getElementById('connect-toast').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+
+
+</body></html>

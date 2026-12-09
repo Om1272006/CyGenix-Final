@@ -1,0 +1,909 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. AI Powered Analysis — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    @keyframes wavePulse {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+    .wave-bar {
+      animation: wavePulse 0.9s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .wave-bar:nth-child(2n) { animation-delay: 0.15s; }
+    .wave-bar:nth-child(3n) { animation-delay: 0.3s; }
+    .wave-bar:nth-child(4n) { animation-delay: 0.45s; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="toggleHistory()" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">History</button>
+        <a href="../biz-01-dashboard/BusinessDashboard.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Dashboard</a>
+      </div>
+    </header>
+
+    <!-- Left Sidebar (Identical to BusinessDashboard.html) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="AIProblemAnalysis.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">
+            Buy Credits<br>(240 left)
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <main class="flex-1 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-5">
+      <!-- Top Search & Utility Bar (Identical to BusinessDashboard.html) -->
+      <div class="flex flex-wrap items-center justify-between gap-4 relative">
+        <div class="relative flex-1 max-w-md">
+          <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+          <input id="dash-search" type="search" onfocus="toggleDropdown(&#39;search-dropdown&#39;, true)" aria-label="Search for solutions, contributors or categories" placeholder="Search for solutions, contributors or categories...  (Ctrl + K)" class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div id="search-dropdown" class="hidden absolute left-0 right-0 top-12 z-40 bg-card-surface border border-border-beige rounded-md p-3 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between px-2">
+              <span class="font-label text-label-sm text-muted-brown">Quick Jump</span>
+              <button type="button" onclick="toggleDropdown(&#39;search-dropdown&#39;, false)" class="font-label text-label-sm text-primary">Close</button>
+            </div>
+            <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>Explore Solution Templates</span><span class="font-label text-label-sm text-muted-brown">Catalogue</span></a>
+            <a href="../biz-05-instant-connect/InstantConnect.html" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>Instant Connect Contributors</span><span class="font-label text-label-sm text-muted-brown">Experts</span></a>
+            <a href="../biz-06-post-requirement/PostRequirement.html" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>Post Custom Requirement</span><span class="font-label text-label-sm text-muted-brown">Custom</span></a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 relative">
+          <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="h-9 px-3.5 rounded-full bg-card-surface border border-border-beige hover:border-primary inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+            <span class="font-label text-label-sm text-muted-brown">Credits</span>
+          </a>
+
+          <button type="button" onclick="toggleDropdown(&#39;notif-dropdown&#39;)" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </button>
+
+          <div id="notif-dropdown" class="hidden absolute right-12 top-12 z-40 w-80 bg-card-surface border border-border-beige rounded-md p-4 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-deep-espresso">Notifications (3)</span>
+              <a href="../biz-11-notifications/Notifications.html" class="font-label text-label-sm text-primary hover:underline">View All →</a>
+            </div>
+            <div class="divide-y divide-border-beige text-body-sm">
+              <a href="../biz-09-my-requirements/MyRequirements.html" class="block py-2 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">New Application Received</p>
+                <p class="text-label-sm text-muted-brown">Sarah Tech Solutions · 3h ago</p>
+              </a>
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="block py-2 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">Work Completed — Logo Design</p>
+                <p class="text-label-sm text-muted-brown">Ready for final rating · 5h ago</p>
+              </a>
+            </div>
+          </div>
+
+          <button type="button" onclick="toggleDropdown(&#39;account-dropdown&#39;)" aria-label="TechNova account menu" class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</button>
+
+          <div id="account-dropdown" class="hidden absolute right-0 top-12 z-40 w-56 bg-card-surface border border-border-beige rounded-md p-2 shadow-sm flex flex-col gap-1">
+            <div class="px-3 py-2 border-b border-border-beige">
+              <p class="font-label text-label-sm text-deep-espresso">TechNova Solutions</p>
+              <p class="font-body text-label-sm text-muted-brown">240 Credits · Verified</p>
+            </div>
+            <a href="../biz-12-settings-support/SettingsSupport.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Company Settings</a>
+            <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Billing &amp; GSTIN</a>
+            <a href="../01-04-login/Login.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-label text-label-sm text-error">Sign Out</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Business Advisor Workspace Header -->
+      <section class="bg-card-surface border border-border-beige rounded-md px-5 py-4 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-md bg-deep-espresso text-warm-ivory flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]">psychology</span>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <h1 class="font-headline text-headline-sm text-deep-espresso">AI Business Advisor</h1>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
+                <span>AI Online</span>
+              </span>
+            </div>
+            <p class="font-body text-body-sm text-muted-brown">Your intelligent partner for smarter business decisions.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button type="button" onclick="startNewChat()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5 transition-colors">
+            <span class="material-symbols-outlined text-[16px]">add</span>
+            <span>New Chat</span>
+          </button>
+          <button type="button" onclick="toggleHistory()" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm inline-flex items-center gap-1.5 transition-colors">
+            <span class="material-symbols-outlined text-[16px]">history</span>
+            <span>Chat History</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Main Chat Container + Collapsible History Split -->
+      <div class="flex-1 flex flex-col bg-card-surface border border-border-beige rounded-md shadow-sm overflow-hidden min-h-[640px] justify-between">
+        <!-- Scrollable Chat Body -->
+        <div class="flex-1 p-5 sm:p-8 flex flex-col gap-6 overflow-y-auto">
+          <!-- Welcome State (Before First Conversation) -->
+          <div id="welcome-state" class="my-auto max-w-3xl mx-auto w-full flex flex-col items-center text-center gap-6 py-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[15px]">auto_awesome</span>
+              <span>CyGenix Business Intelligence</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h2 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso text-balance">
+                Let&#39;s understand your business better.
+              </h2>
+              <p class="font-body text-body-lg text-muted-brown max-w-2xl mx-auto text-pretty">
+                Tell me what&#39;s happening in your business. I&#39;ll help you identify problems, understand opportunities, and find the right solutions.
+              </p>
+            </div>
+
+            <!-- 4 Suggested Prompt Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 w-full text-left pt-2">
+              <button type="button" onclick="launchPrompt(&#39;sales&#39;, &#39;Why are my sales declining?&#39;)" class="bg-warm-ivory border border-border-beige hover:border-primary rounded-md p-4 flex items-start gap-3.5 transition-colors">
+                <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">trending_down</span>
+                </span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-deep-espresso">Sales &amp; Revenue Analysis</span>
+                  <span class="font-body text-body-sm text-muted-brown">&#34;Why are my sales declining?&#34;</span>
+                </div>
+              </button>
+
+              <button type="button" onclick="launchPrompt(&#39;marketing&#39;, &#39;How can I generate more qualified leads?&#39;)" class="bg-warm-ivory border border-border-beige hover:border-primary rounded-md p-4 flex items-start gap-3.5 transition-colors">
+                <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">campaign</span>
+                </span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-deep-espresso">Marketing &amp; Lead Generation</span>
+                  <span class="font-body text-body-sm text-muted-brown">&#34;How can I generate more qualified leads?&#34;</span>
+                </div>
+              </button>
+
+              <button type="button" onclick="launchPrompt(&#39;operations&#39;, &#39;How can I improve my daily operations?&#39;)" class="bg-warm-ivory border border-border-beige hover:border-primary rounded-md p-4 flex items-start gap-3.5 transition-colors">
+                <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">precision_manufacturing</span>
+                </span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-deep-espresso">Business Operations</span>
+                  <span class="font-body text-body-sm text-muted-brown">&#34;How can I improve my daily operations?&#34;</span>
+                </div>
+              </button>
+
+              <button type="button" onclick="launchPrompt(&#39;growth&#39;, &#39;What should I improve to grow my business?&#39;)" class="bg-warm-ivory border border-border-beige hover:border-primary rounded-md p-4 flex items-start gap-3.5 transition-colors">
+                <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[18px]">insights</span>
+                </span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-deep-espresso">Business Growth</span>
+                  <span class="font-body text-body-sm text-muted-brown">&#34;What should I improve to grow my business?&#34;</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Active Conversation Thread -->
+          <div id="chat-thread" class="hidden flex-col gap-6 max-w-4xl mx-auto w-full"></div>
+
+          <!-- AI Thinking / Loading State -->
+          <div id="ai-thinking" class="hidden max-w-4xl mx-auto w-full">
+            <div class="flex items-start gap-3 max-w-md bg-warm-ivory border border-border-beige rounded-md px-4 py-3">
+              <span class="material-symbols-outlined text-[18px] text-primary">psychology</span>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-deep-espresso">Analyzing business metrics &amp; CyGenix solutions…</span>
+                <span class="font-body text-label-sm text-muted-brown">Evaluating root causes, financial impact, and verified templates</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Modern Message Composer + Voice Recording Bar -->
+        <div class="border-t border-border-beige bg-warm-ivory p-4 sm:p-5">
+          <div class="max-w-4xl mx-auto flex flex-col gap-2.5">
+            <!-- Attachment Chip Preview -->
+            <div id="attachment-bar" class="hidden flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">
+                <span class="material-symbols-outlined text-[15px] text-primary">description</span>
+                <span id="attachment-name">Q3_Sales_Funnel_Report.pdf</span>
+                <button type="button" onclick="clearAttachment()" aria-label="Remove attachment" class="text-muted-brown hover:text-deep-espresso">
+                  <span class="material-symbols-outlined text-[14px]">close</span>
+                </button>
+              </span>
+            </div>
+
+            <!-- Voice Recording Active State -->
+            <div id="voice-recording-bar" class="hidden rounded-xl bg-deep-espresso text-warm-ivory px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-error text-on-error flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[17px]">mic</span>
+                </span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-warm-ivory">Listening to your business brief…</span>
+                  <span id="rec-timer" class="font-metric text-label-sm text-soft-beige tabular-nums">00:04 · Speak naturally in English or Hinglish</span>
+                </div>
+              </div>
+
+              <!-- Audio Waveform Animation -->
+              <div class="flex items-center gap-1 h-7" aria-hidden="true">
+                <span class="wave-bar w-1 h-4 bg-soft-beige rounded-full"></span>
+                <span class="wave-bar w-1 h-6 bg-primary-container rounded-full"></span>
+                <span class="wave-bar w-1 h-5 bg-soft-beige rounded-full"></span>
+                <span class="wave-bar w-1 h-7 bg-primary-container rounded-full"></span>
+                <span class="wave-bar w-1 h-4 bg-soft-beige rounded-full"></span>
+                <span class="wave-bar w-1 h-6 bg-primary-container rounded-full"></span>
+                <span class="wave-bar w-1 h-5 bg-soft-beige rounded-full"></span>
+                <span class="wave-bar w-1 h-3 bg-primary-container rounded-full"></span>
+              </div>
+
+              <button type="button" onclick="stopVoiceRecording()" class="px-3.5 py-1.5 rounded bg-error text-on-error font-label text-label-sm inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[15px]">stop</span>
+                <span>Stop Recording</span>
+              </button>
+            </div>
+
+            <!-- Composer Box -->
+            <div class="bg-card-surface border border-border-beige rounded-xl p-2.5 flex items-end gap-2 shadow-sm">
+              <input id="file-picker" type="file" class="hidden" onchange="handleAttach(this)">
+              <button type="button" onclick="document.getElementById(&#39;file-picker&#39;).click()" aria-label="Attach document, image, or report" title="Attach document, image, or report" class="p-2 rounded-lg text-deep-espresso hover:bg-soft-beige transition-colors shrink-0">
+                <span class="material-symbols-outlined text-[20px]">attach_file</span>
+              </button>
+
+              <textarea id="chat-input" rows="1" onkeydown="handleKey(event)" placeholder="Describe your business problem or ask anything..." aria-label="Describe your business problem or ask anything" class="flex-1 bg-transparent border-0 resize-none py-2 px-1 font-body text-body-md text-deep-espresso placeholder:text-muted-brown focus:outline-none focus:ring-0 focus-visible:ring-2 focus-visible:ring-primary rounded"></textarea>
+
+              <button type="button" onclick="startVoiceRecording()" aria-label="Start voice input" title="Voice input" class="p-2 rounded-lg text-deep-espresso hover:bg-soft-beige transition-colors shrink-0">
+                <span class="material-symbols-outlined text-[20px]">mic</span>
+              </button>
+
+              <button type="button" onclick="openVoiceMode()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso shrink-0">
+                <span class="material-symbols-outlined text-[17px] text-primary">graphic_eq</span>
+                <span>Voice Mode</span>
+              </button>
+
+              <button type="button" onclick="sendUserMessage()" aria-label="Send message" class="px-4 py-2 rounded-lg bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5 shrink-0 transition-colors">
+                <span>Send</span>
+                <span class="material-symbols-outlined text-[16px]">arrow_upward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Collapsible Conversation History Slide-Over Drawer -->
+  <div id="history-panel" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex justify-end" role="dialog" aria-modal="true" aria-labelledby="hist-title">
+    <div class="w-full max-w-md bg-card-surface min-h-[1024px] border-l border-border-beige p-6 flex flex-col justify-between gap-5 overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="font-label text-label-sm text-muted-brown">AI Business Advisor</span>
+            <h2 id="hist-title" class="font-headline text-headline-sm text-deep-espresso">Conversation History</h2>
+          </div>
+          <button type="button" onclick="toggleHistory()" aria-label="Close conversation history" class="p-1.5 rounded border border-border-beige text-deep-espresso hover:bg-soft-beige">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+
+        <div class="flex gap-2">
+          <input id="hist-search" type="search" oninput="filterHistory(this.value)" placeholder="Search conversations..." aria-label="Search conversations" class="flex-1 rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <button type="button" onclick="startNewChat(); toggleHistory();" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-sm shrink-0">+ New</button>
+        </div>
+
+        <div id="history-list" class="flex flex-col gap-2.5">
+          <div class="hist-item p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-start justify-between gap-2">
+            <button type="button" onclick="loadSavedConversation(&#39;conversion&#39;); toggleHistory();" class="text-left flex-1 min-w-0">
+              <p class="font-label text-label-md text-deep-espresso truncate">Website Visitors Not Purchasing</p>
+              <p class="font-body text-label-sm text-muted-brown">Updated 14 mins ago · Conversion Audit</p>
+            </button>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" onclick="archiveItem(this)" aria-label="Archive conversation" title="Archive" class="p-1 rounded hover:bg-soft-beige text-muted-brown">
+                <span class="material-symbols-outlined text-[16px]">archive</span>
+              </button>
+              <button type="button" onclick="deleteItem(this)" aria-label="Delete conversation" title="Delete" class="p-1 rounded hover:bg-error-container text-error">
+                <span class="material-symbols-outlined text-[16px]">delete</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hist-item p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-start justify-between gap-2">
+            <button type="button" onclick="loadSavedConversation(&#39;sales&#39;); toggleHistory();" class="text-left flex-1 min-w-0">
+              <p class="font-label text-label-md text-deep-espresso truncate">Q3 Sales Decline &amp; Dealer Churn</p>
+              <p class="font-body text-label-sm text-muted-brown">Updated yesterday · Revenue Analysis</p>
+            </button>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" onclick="archiveItem(this)" aria-label="Archive conversation" title="Archive" class="p-1 rounded hover:bg-soft-beige text-muted-brown">
+                <span class="material-symbols-outlined text-[16px]">archive</span>
+              </button>
+              <button type="button" onclick="deleteItem(this)" aria-label="Delete conversation" title="Delete" class="p-1 rounded hover:bg-error-container text-error">
+                <span class="material-symbols-outlined text-[16px]">delete</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hist-item p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-start justify-between gap-2">
+            <button type="button" onclick="loadSavedConversation(&#39;operations&#39;); toggleHistory();" class="text-left flex-1 min-w-0">
+              <p class="font-label text-label-md text-deep-espresso truncate">Daily Dispatch &amp; Tally Sync Bottleneck</p>
+              <p class="font-body text-label-sm text-muted-brown">Updated 3 days ago · Operations</p>
+            </button>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" onclick="archiveItem(this)" aria-label="Archive conversation" title="Archive" class="p-1 rounded hover:bg-soft-beige text-muted-brown">
+                <span class="material-symbols-outlined text-[16px]">archive</span>
+              </button>
+              <button type="button" onclick="deleteItem(this)" aria-label="Delete conversation" title="Delete" class="p-1 rounded hover:bg-error-container text-error">
+                <span class="material-symbols-outlined text-[16px]">delete</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" onclick="toggleHistory()" class="w-full px-4 py-2.5 rounded bg-warm-ivory border border-border-beige font-label text-label-md text-deep-espresso">Close History</button>
+    </div>
+  </div>
+
+  <!-- Polished Voice Conversation Mode Overlay -->
+  <div id="voice-mode-modal" class="hidden fixed inset-0 z-50 bg-deep-espresso/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="vm-title">
+    <div class="bg-card-surface border border-antique-bronze rounded-xl max-w-md w-full p-7 flex flex-col items-center text-center gap-5 shadow-sm">
+      <span class="px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Voice Conversation Mode</span>
+      <h2 id="vm-title" class="font-headline text-headline-md text-deep-espresso">Speaking with AI Business Advisor</h2>
+      <p id="vm-status" class="font-body text-body-sm text-muted-brown">Listening… Ask about sales, operations, finance, or hiring.</p>
+
+      <div class="w-28 h-28 rounded-full bg-deep-espresso text-warm-ivory flex items-center justify-center gap-1.5 border-4 border-soft-beige">
+        <span class="wave-bar w-1.5 h-6 bg-primary-container rounded-full"></span>
+        <span class="wave-bar w-1.5 h-10 bg-warm-ivory rounded-full"></span>
+        <span class="wave-bar w-1.5 h-12 bg-primary-container rounded-full"></span>
+        <span class="wave-bar w-1.5 h-8 bg-warm-ivory rounded-full"></span>
+        <span class="wave-bar w-1.5 h-5 bg-primary-container rounded-full"></span>
+      </div>
+
+      <div class="flex flex-wrap gap-3 w-full pt-2">
+        <button type="button" onclick="simulateVoiceQuery()" class="flex-1 px-4 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Ask Sample Question</button>
+        <button type="button" onclick="closeVoiceMode()" class="px-4 py-2.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">End Session</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const responses = {
+      conversion: {
+        userText: 'My business is getting website visitors but very few customers are purchasing.',
+        problem: 'High top-of-funnel traffic (4,200 monthly visits) with a 0.6% checkout conversion rate—well below the 2.4% B2B/D2C benchmark.',
+        reasons: [
+          'Unclear value proposition and missing trust proof (GST billing, delivery SLAs, verified reviews) above the fold.',
+          'Checkout friction: 4-step form before showing shipping cost or UPI/net-banking options.',
+          'No automated cart-abandonment or WhatsApp follow-up within the first 15 minutes.'
+        ],
+        impactRows: [
+          ['Current Conversion', '0.6%', '25 orders/mo'],
+          ['Target Benchmark', '2.2%', '92 orders/mo'],
+          ['Est. Revenue Lift', '+1,840 Credits/mo', 'Within 30 days']
+        ],
+        actions: [
+          'Simplify checkout to 1-page UPI + GSTIN capture with upfront delivery dates.',
+          'Add verified buyer testimonials and transparent pricing tiers on product pages.',
+          'Deploy an automated WhatsApp recovery & lead-qualification flow for drop-offs.'
+        ],
+        solutions: [
+          {
+            name: 'Conversion & 1-Page UPI Checkout Audit',
+            desc: 'UX teardown, checkout redesign, and trust-signal placement by a verified CRO specialist.',
+            type: 'Template · 5 Days · 165 Credits'
+          },
+          {
+            name: 'WhatsApp Cart Recovery & Lead Bot',
+            desc: 'Automated 15-minute follow-up sequence with instant quote & payment links.',
+            type: 'Template · 4 Days · 140 Credits'
+          }
+        ]
+      },
+      sales: {
+        userText: 'Why are my sales declining?',
+        problem: 'Repeat dealer reorders dropped 18% MoM while new account acquisition stayed flat.',
+        reasons: [
+          'Manual price-list PDFs and slow quote turnaround (avg. 19 hours) cause buyers to switch.',
+          'No automated reorder reminders for high-frequency SKUs.',
+          'Unresolved invoice/credit-note discrepancies delaying next-cycle orders.'
+        ],
+        impactRows: [
+          ['Repeat Order Rate', '34% (-18%)', '3,200 Credits at risk'],
+          ['Quote Turnaround', '19 hrs', 'Target: < 2 hrs'],
+          ['Recovery Potential', '+2,400 Credits/mo', 'Via faster reorders']
+        ],
+        actions: [
+          'Launch a WhatsApp-based 2-tap dealer reorder catalogue synced with stock.',
+          'Automate Tally invoice & credit-note alerts before payment due dates.',
+          'Set up weekly churn-risk alerts for accounts inactive > 21 days.'
+        ],
+        solutions: [
+          {
+            name: 'Wholesale Dealer Reorder Bot',
+            desc: 'Convert PDF price lists into instant WhatsApp ordering for regional dealers.',
+            type: 'Template · 5 Days · 140 Credits'
+          },
+          {
+            name: 'GST E-Way Bill & Tally Sync',
+            desc: 'Eliminate billing delays with automated voucher & HSN reconciliation.',
+            type: 'Template · 4 Days · 165 Credits'
+          }
+        ]
+      },
+      marketing: {
+        userText: 'How can I generate more qualified leads?',
+        problem: 'Ad clicks are high but 68% of inbound inquiries fall outside your ideal order size or region.',
+        reasons: [
+          'Generic landing pages without MOQ, industry, or city-level qualification.',
+          'Slow manual follow-up after form submission.',
+          'Missing case-study proof for high-intent B2B buyers.'
+        ],
+        impactRows: [
+          ['Lead Qualification Rate', '32%', 'Target: 65%+'],
+          ['Cost per Qualified Lead', '14 Credits', 'Can drop by 40%'],
+          ['Pipeline Gain', '+18 SQLs/mo', 'Verified buyers']
+        ],
+        actions: [
+          'Add a 3-question interactive qualification form (order volume, city, timeline).',
+          'Route qualified leads straight to WhatsApp with an automated capability deck.',
+          'Publish 3 measurable customer ROI snapshots on your landing page.'
+        ],
+        solutions: [
+          {
+            name: 'B2B Lead Qualification & CRM Funnel',
+            desc: 'High-converting landing page + automated WhatsApp lead scoring.',
+            type: 'Expert Match · 7 Days · 190 Credits'
+          },
+          {
+            name: 'Storefront & Google Business Refresh',
+            desc: 'Verified local search presence and catalogue showcase.',
+            type: 'Template · 5 Days · 125 Credits'
+          }
+        ]
+      },
+      operations: {
+        userText: 'How can I improve my daily operations?',
+        problem: 'Supervisors spend ~2.5 hours daily reconciling paper/WhatsApp dispatch logs into Excel and Tally.',
+        reasons: [
+          'Disconnected shift logs, inventory counts, and billing sheets.',
+          'Delayed exception alerts when cold-room or dispatch SLAs slip.',
+          'Lack of standardized bilingual SOPs for floor staff.'
+        ],
+        impactRows: [
+          ['Manual Data Entry', '15 hrs/week', 'High error risk'],
+          ['Dispatch Delays', '11% of orders', 'Target: < 2%'],
+          ['Time Saved', '12+ hrs/week', 'Per hub']
+        ],
+        actions: [
+          'Digitize daily shift & dispatch checklists with QR/mobile capture.',
+          'Auto-sync approved logs to Tally Prime and send 7 PM owner summaries.',
+          'Deploy exception-only WhatsApp alerts for missed SLAs.'
+        ],
+        solutions: [
+          {
+            name: 'Cold-Room Sensor & Tally Log',
+            desc: 'Automated CSV chamber sync, WhatsApp drift alerts, and bilingual SOP.',
+            type: 'Template · 6 Days · 240 Credits'
+          },
+          {
+            name: 'Batch QR & Expiry Tracker',
+            desc: 'Scan-based dispatch log with low-stock WhatsApp digests.',
+            type: 'Template · 5 Days · 185 Credits'
+          }
+        ]
+      },
+      growth: {
+        userText: 'What should I improve to grow my business?',
+        problem: 'Revenue is plateauing because founder bandwidth is tied up in manual sales follow-ups and ops firefighting.',
+        reasons: [
+          'Key account pricing and approvals still depend on manual owner sign-off.',
+          'No unified weekly dashboard tracking margin, repeat orders, and receivables.',
+          'Under-leveraged existing customer base for upsells and referrals.'
+        ],
+        impactRows: [
+          ['Owner Ops Time', '60% of week', 'Limits expansion'],
+          ['Receivables Aging', '38 days', 'Target: 21 days'],
+          ['90-Day Growth Target', '+28% MRR', 'With delegation']
+        ],
+        actions: [
+          'Automate receivables reminders and standard quote tiers.',
+          'Establish a weekly 6-metric executive scorecard across sales & ops.',
+          'Delegate specialized tech/marketing projects via CyGenix milestone workspaces.'
+        ],
+        solutions: [
+          {
+            name: 'Executive BI & Receivables Tracker',
+            desc: 'Automated weekly sales, margin, and overdue-invoice scorecard.',
+            type: 'Template · 5 Days · 150 Credits'
+          },
+          {
+            name: 'Dedicated Growth Retainer Specialist',
+            desc: 'Matched fractional ops & growth lead for 30-day execution.',
+            type: 'Expert Match · Ongoing · 280 Credits/mo'
+          }
+        ]
+      }
+    };
+
+    function toggleDropdown(id, forceState) {
+      ['search-dropdown', 'notif-dropdown', 'account-dropdown'].forEach(d => {
+        if (d !== id) document.getElementById(d).classList.add('hidden');
+      });
+      const el = document.getElementById(id);
+      if (typeof forceState === 'boolean') el.classList.toggle('hidden', !forceState);
+      else el.classList.toggle('hidden');
+    }
+
+    function toggleHistory() {
+      document.getElementById('history-panel').classList.toggle('hidden');
+    }
+
+    function filterHistory(q) {
+      const term = q.toLowerCase();
+      document.querySelectorAll('.hist-item').forEach(item => {
+        item.classList.toggle('hidden', !item.textContent.toLowerCase().includes(term));
+      });
+    }
+
+    function archiveItem(btn) {
+      const row = btn.closest('.hist-item');
+      row.classList.add('opacity-60');
+    }
+
+    function deleteItem(btn) {
+      btn.closest('.hist-item').remove();
+    }
+
+    function startNewChat() {
+      document.getElementById('chat-thread').innerHTML = '';
+      document.getElementById('chat-thread').classList.add('hidden');
+      document.getElementById('ai-thinking').classList.add('hidden');
+      document.getElementById('welcome-state').classList.remove('hidden');
+      document.getElementById('chat-input').value = '';
+    }
+
+    function renderConversation(data) {
+      document.getElementById('welcome-state').classList.add('hidden');
+      const thread = document.getElementById('chat-thread');
+      thread.classList.remove('hidden');
+      thread.classList.add('flex');
+
+      const userHtml = `
+        <div class="flex justify-end">
+          <div class="bg-deep-espresso text-warm-ivory rounded-md px-4 py-3 max-w-xl shadow-sm">
+            <p class="font-body text-body-md">${data.userText}</p>
+          </div>
+        </div>`;
+
+      const reasonsHtml = data.reasons.map(r => `<li>${r}</li>`).join('');
+      const actionsHtml = data.actions.map(a => `<li>${a}</li>`).join('');
+      const tableRowsHtml = data.impactRows.map(row => `
+        <tr class="border-t border-border-beige">
+          <td class="py-2 pr-3 font-label text-label-sm text-deep-espresso">${row[0]}</td>
+          <td class="py-2 pr-3 font-metric text-body-sm text-deep-espresso tabular-nums">${row[1]}</td>
+          <td class="py-2 font-body text-body-sm text-muted-brown">${row[2]}</td>
+        </tr>`).join('');
+
+      const solutionsHtml = data.solutions.map(s => `
+        <div class="bg-warm-ivory border border-border-beige rounded-md p-4 flex flex-col justify-between gap-3">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-primary">${s.type}</span>
+            <h4 class="font-headline text-title-md text-deep-espresso">${s.name}</h4>
+            <p class="font-body text-body-sm text-muted-brown">${s.desc}</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2 border-t border-border-beige">
+            <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">View Solution</a>
+            <a href="../biz-06-post-requirement/PostRequirement.html" class="flex-1 px-3 py-2 rounded bg-card-surface border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm text-center">Custom Made</a>
+          </div>
+        </div>`).join('');
+
+      const aiHtml = `
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0 mt-1">
+            <span class="material-symbols-outlined text-[17px]">psychology</span>
+          </div>
+          <article class="flex-1 bg-warm-ivory border border-border-beige rounded-md p-5 sm:p-6 flex flex-col gap-4">
+            <div>
+              <span class="font-label text-label-sm text-primary">Problem Identified</span>
+              <p class="font-body text-body-md text-deep-espresso mt-1">${data.problem}</p>
+            </div>
+
+            <div>
+              <span class="font-label text-label-sm text-deep-espresso">Possible Reasons</span>
+              <ul class="list-disc pl-5 font-body text-body-sm text-deep-espresso space-y-1 mt-1">${reasonsHtml}</ul>
+            </div>
+
+            <div class="bg-card-surface border border-border-beige rounded p-4">
+              <span class="font-label text-label-sm text-deep-espresso">Business Impact</span>
+              <table class="w-full text-left mt-2">
+                <thead>
+                  <tr class="font-label text-label-sm text-muted-brown">
+                    <th class="pb-1.5 pr-3">Metric</th>
+                    <th class="pb-1.5 pr-3">Current / Target</th>
+                    <th class="pb-1.5">Outlook</th>
+                  </tr>
+                </thead>
+                <tbody>${tableRowsHtml}</tbody>
+              </table>
+            </div>
+
+            <div>
+              <span class="font-label text-label-sm text-deep-espresso">Recommended Actions</span>
+              <ul class="list-disc pl-5 font-body text-body-sm text-deep-espresso space-y-1 mt-1">${actionsHtml}</ul>
+            </div>
+
+            <div class="pt-2 border-t border-border-beige flex flex-col gap-3">
+              <span class="font-label text-label-sm text-deep-espresso">Available CyGenix Solutions</span>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">${solutionsHtml}</div>
+            </div>
+          </article>
+        </div>`;
+
+      thread.innerHTML += userHtml + aiHtml;
+    }
+
+    function launchPrompt(key) {
+      document.getElementById('welcome-state').classList.add('hidden');
+      document.getElementById('ai-thinking').classList.remove('hidden');
+      setTimeout(() => {
+        document.getElementById('ai-thinking').classList.add('hidden');
+        renderConversation(responses[key] || responses.conversion);
+      }, 350);
+    }
+
+    function loadSavedConversation(key) {
+      document.getElementById('chat-thread').innerHTML = '';
+      renderConversation(responses[key] || responses.conversion);
+    }
+
+    function sendUserMessage() {
+      const input = document.getElementById('chat-input');
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = '';
+      clearAttachment();
+      document.getElementById('welcome-state').classList.add('hidden');
+      document.getElementById('ai-thinking').classList.remove('hidden');
+      setTimeout(() => {
+        document.getElementById('ai-thinking').classList.add('hidden');
+        const custom = { ...responses.conversion, userText: text };
+        renderConversation(custom);
+      }, 350);
+    }
+
+    function handleKey(e) {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendUserMessage();
+      }
+    }
+
+    function handleAttach(input) {
+      if (input.files && input.files[0]) {
+        document.getElementById('attachment-name').textContent = input.files[0].name;
+        document.getElementById('attachment-bar').classList.remove('hidden');
+      }
+    }
+    function clearAttachment() {
+      document.getElementById('attachment-bar').classList.add('hidden');
+    }
+
+    function startVoiceRecording() {
+      document.getElementById('voice-recording-bar').classList.remove('hidden');
+    }
+    function stopVoiceRecording() {
+      document.getElementById('voice-recording-bar').classList.add('hidden');
+      document.getElementById('chat-input').value = 'My business is getting website visitors but very few customers are purchasing.';
+    }
+
+    function openVoiceMode() {
+      document.getElementById('voice-mode-modal').classList.remove('hidden');
+    }
+    function closeVoiceMode() {
+      document.getElementById('voice-mode-modal').classList.add('hidden');
+    }
+    function simulateVoiceQuery() {
+      closeVoiceMode();
+      launchPrompt('conversion');
+    }
+  </script>
+
+
+</body></html>

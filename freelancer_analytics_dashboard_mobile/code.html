@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03. Freelancer Analytics Dashboard — CyGenix Mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body { background-color: #F5F0E7; color: #38251B; font-family: 'Inter', sans-serif; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(216, 195, 165, 0.28) 0px, transparent 55%),
+        radial-gradient(at 85% 90%, rgba(167, 123, 80, 0.14) 0px, transparent 55%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body min-h-[884px] flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile Top Toolbar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2 min-w-0">
+      <a href="../user-01-dash-mobile/FreelancerHomeMobile.html" aria-label="Back" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso shrink-0 hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"></path></svg>
+      </a>
+      <div class="w-8 h-8 rounded-md bg-deep-espresso flex items-center justify-center shadow-sm shrink-0">
+        <svg class="w-4 h-4 text-warm-ivory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+      </div>
+      <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight truncate">CyGenix</span>
+    </div>
+    <a href="../user-09-wallet-mobile/EarningsWalletMobile.html" class="h-9 inline-flex items-center gap-1.5 px-3 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-label-sm font-semibold shrink-0">
+      <span class="tabular-nums">260 Credits</span>
+    </a>
+  </header>
+
+  <main class="flex-1 px-5 pt-6 pb-8 space-y-6">
+    <div class="space-y-3">
+      <div>
+        <h1 class="font-display text-display-lg-mobile text-deep-espresso">Analytics Dashboard</h1>
+        <p class="text-body-sm text-deep-espresso/80 mt-0.5">Earnings velocity, skill growth, and portfolio reach.</p>
+      </div>
+      <div class="inline-flex rounded-md border border-border-beige bg-card-surface p-1">
+        <button type="button" class="px-3 py-1.5 rounded bg-primary text-on-primary text-label-sm font-semibold">30 Days</button>
+        <button type="button" class="px-3 py-1.5 rounded text-deep-espresso text-label-sm font-medium">Quarter</button>
+        <button type="button" class="px-3 py-1.5 rounded text-deep-espresso text-label-sm font-medium">Lifetime</button>
+      </div>
+    </div>
+
+    <!-- KPI Grid -->
+    <section class="grid grid-cols-2 gap-3.5">
+      <div class="bg-card-surface border border-border-beige rounded-md p-4">
+        <p class="text-label-sm text-muted-brown font-medium">Completed Work</p>
+        <p class="text-metric-lg text-deep-espresso font-semibold mt-1 tabular-nums">34</p>
+        <p class="text-label-sm text-success font-semibold mt-1">98% on-time</p>
+      </div>
+      <div class="bg-card-surface border border-antique-bronze rounded-md p-4">
+        <p class="text-label-sm text-muted-brown font-medium">Total Earnings</p>
+        <p class="text-metric-lg text-deep-espresso font-semibold mt-1 tabular-nums">1,420 Cr</p>
+        <p class="text-label-sm text-warning font-semibold mt-1">120 Cr escrow</p>
+      </div>
+      <div class="bg-card-surface border border-border-beige rounded-md p-4">
+        <p class="text-label-sm text-muted-brown font-medium">Shortlist Rate</p>
+        <p class="text-metric-lg text-deep-espresso font-semibold mt-1 tabular-nums">86%</p>
+        <p class="text-label-sm text-success font-semibold mt-1">4.9 ★ rating</p>
+      </div>
+      <div class="bg-card-surface border border-border-beige rounded-md p-4">
+        <p class="text-label-sm text-muted-brown font-medium">7-Day Velocity</p>
+        <p class="text-metric-lg text-deep-espresso font-semibold mt-1 tabular-nums">185 Cr</p>
+        <p class="text-label-sm text-primary font-semibold mt-1">9 days active</p>
+      </div>
+    </section>
+
+    <!-- Monthly Performance Chart -->
+    <section class="bg-card-surface border border-border-beige rounded-md p-4 space-y-3 shadow-sm">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h2 class="font-display text-headline-sm text-deep-espresso font-bold">Monthly Credits</h2>
+          <p class="text-label-sm text-muted-brown">Jul – Dec 2026</p>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container text-label-sm font-semibold">+21.4% MoM</span>
+      </div>
+      <svg viewBox="0 0 340 150" class="w-full h-36" role="img" aria-label="Monthly credits bar chart">
+        <line x1="20" y1="120" x2="320" y2="120" stroke="#A77B50" stroke-width="1"></line>
+        <rect x="30" y="75" width="32" height="45" rx="4" fill="#E9DFD0" stroke="#A77B50"></rect>
+        <text x="46" y="138" text-anchor="middle" fill="#38251B" font-size="11">Jul</text>
+        <rect x="80" y="55" width="32" height="65" rx="4" fill="#E9DFD0" stroke="#A77B50"></rect>
+        <text x="96" y="138" text-anchor="middle" fill="#38251B" font-size="11">Aug</text>
+        <rect x="130" y="64" width="32" height="56" rx="4" fill="#E9DFD0" stroke="#A77B50"></rect>
+        <text x="146" y="138" text-anchor="middle" fill="#38251B" font-size="11">Sep</text>
+        <rect x="180" y="42" width="32" height="78" rx="4" fill="#A77B50"></rect>
+        <text x="196" y="138" text-anchor="middle" fill="#38251B" font-size="11">Oct</text>
+        <rect x="230" y="34" width="32" height="86" rx="4" fill="#A77B50"></rect>
+        <text x="246" y="138" text-anchor="middle" fill="#38251B" font-size="11">Nov</text>
+        <rect x="280" y="18" width="32" height="102" rx="4" fill="#7D562F"></rect>
+        <text x="296" y="138" text-anchor="middle" fill="#38251B" font-size="11" font-weight="600">Dec</text>
+      </svg>
+    </section>
+
+    <!-- Daily Goals Tracker -->
+    <section class="bg-card-surface border border-border-beige rounded-md p-4 space-y-3 shadow-sm">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h2 class="font-display text-headline-sm text-deep-espresso font-bold">Daily Goals</h2>
+          <p class="text-label-sm text-muted-brown">3 of 4 targets completed</p>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container text-label-sm font-semibold tabular-nums">75%</span>
+      </div>
+      <div class="space-y-2">
+        <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-2">
+          <span class="text-body-sm text-deep-espresso">Submit 1 Instant Task draft</span>
+          <span class="text-label-sm font-semibold text-success">+25 Cr</span>
+        </div>
+        <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-2">
+          <span class="text-body-sm text-deep-espresso">Reply to TechNova thread</span>
+          <span class="text-label-sm font-semibold text-success">Done</span>
+        </div>
+        <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-2">
+          <span class="text-body-sm text-deep-espresso">Upload ID verification doc</span>
+          <span class="text-label-sm font-semibold text-warning">Pending</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skill Progression -->
+    <section class="bg-card-surface border border-border-beige rounded-md p-4 space-y-3 shadow-sm">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display text-headline-sm text-deep-espresso font-bold">Skill Progression</h2>
+        <span class="text-label-sm font-semibold text-primary">Level 2 → 3</span>
+      </div>
+      <div class="space-y-3">
+        <div>
+          <div class="flex justify-between text-label-sm mb-1"><span>UI/UX &amp; Editorial Systems</span><span class="text-primary font-semibold tabular-nums">88%</span></div>
+          <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 88%;"></div></div>
+        </div>
+        <div>
+          <div class="flex justify-between text-label-sm mb-1"><span>React &amp; Tailwind Frontend</span><span class="text-deep-espresso font-semibold tabular-nums">74%</span></div>
+          <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-antique-bronze rounded-full" style="width: 74%;"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar -->
+  <nav aria-label="Primary Bottom Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../user-01-dash-mobile/FreelancerHomeMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1"></path></svg>
+      <span class="text-label-sm font-medium">Home</span>
+    </a>
+    <a href="../user-04-explore-mobile/ExploreOppMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+      <span class="text-label-sm font-medium">Explore</span>
+    </a>
+    <a href="../user-06-work-mobile/MyWorkMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path stroke-linecap="round" stroke-linejoin="round" d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"></path></svg>
+      <span class="text-label-sm font-medium">My Work</span>
+    </a>
+    <a href="../user-09-wallet-mobile/EarningsWalletMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7V4a1 1 0 00-1-1H5a2 2 0 000 4h15a1 1 0 011 1v4h-3a2 2 0 000 4h3a1 1 0 001-1v-2a1 1 0 00-1-1"></path><path stroke-linecap="round" stroke-linejoin="round" d="M3 5v14a2 2 0 002 2h15a1 1 0 001-1v-4"></path></svg>
+      <span class="text-label-sm font-medium">Wallet</span>
+    </a>
+  </nav>
+
+
+
+</body></html>

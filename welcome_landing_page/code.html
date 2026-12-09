@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01.03 Welcome / Landing Page — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Header -->
+    <header class="sticky top-0 z-40 w-full bg-card-surface/95 backdrop-blur-sm border-b border-border-beige">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between gap-6">
+        <a href="WelcomeLanding.html" class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+        <nav aria-label="Landing Navigation" class="hidden md:flex items-center gap-7">
+          <a href="#how-it-works" class="font-body text-body-sm text-deep-espresso hover:text-primary">How It Works</a>
+          <a href="#portals" class="font-body text-body-sm text-deep-espresso hover:text-primary">Portals</a>
+          <a href="#solutions" class="font-body text-body-sm text-deep-espresso hover:text-primary">Solutions</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="../01-04-login/Login.html" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-md text-deep-espresso">Log In</a>
+          <a href="../01-05-signup/SignUp.html" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-md">Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b border-border-beige">
+      <svg class="pointer-events-none select-none absolute inset-0 w-full h-full opacity-[0.10]" viewBox="0 0 1280 720" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M36 84 V36 H84 M36 52 H52 V36" stroke="#786657" stroke-width="1" stroke-linecap="round"></path>
+        <path d="M960 720 V340 C960 210 1065 105 1195 105 C1228 105 1260 112 1288 124" stroke="#786657" stroke-width="1" stroke-dasharray="4 4"></path>
+        <circle cx="1160" cy="340" r="145" stroke="#A77B50" stroke-width="0.8" stroke-dasharray="2 5"></circle>
+      </svg>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="flex items-center gap-3">
+            <span class="h-px w-8 bg-primary" aria-hidden="true"></span>
+            
+          </div>
+          <h1 class="font-display text-display-lg text-deep-espresso text-balance">
+            From someone&#39;s challenge <span class="italic font-normal">to someone&#39;s opportunity.</span>
+          </h1>
+          <p class="font-body text-body-lg text-deep-espresso max-w-2xl text-pretty">
+            CyGenix connects Indian business owners—shopkeepers, manufacturers, and regional enterprises—with skilled young contributors. Diagnose bottlenecks with AI, fund INR escrow safely, and receive verified outcomes.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="../01-05-signup/SignUp.html" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-lg">
+              <span>Create Free Account</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+            </a>
+            <a href="../01-04-login/Login.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-lg">Sign In to Portal</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-card-surface border border-antique-bronze rounded-md p-6 flex flex-col gap-4 shadow-sm">
+          <div class="flex items-center justify-between border-b border-border-beige pb-3">
+            <span class="font-label text-label-sm text-primary">Live Platform Blueprint</span>
+            <span class="font-label text-label-sm px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">AI Verified Flow</span>
+          </div>
+          <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-1">
+            <span class="font-label text-label-sm text-muted-brown">Business Challenge · Pune</span>
+            <p class="font-headline text-headline-sm text-deep-espresso">Cold-Room Sensor Log Automation</p>
+            <p class="font-body text-body-sm text-deep-espresso">Manual register entries across 4 hubs replaced with automated Tally CSV alerts.</p>
+          </div>
+          <div class="p-4 rounded bg-warm-ivory border border-border-beige flex items-center justify-between">
+            <div>
+              <span class="font-label text-label-sm text-muted-brown">Matched Contributor</span>
+              <p class="font-label text-label-md text-deep-espresso">Karthik Iyer · 6 Days</p>
+            </div>
+            <span class="font-metric text-title-md text-deep-espresso tabular-nums">₹24,000</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Metrics -->
+    <section class="bg-soft-beige border-b border-border-beige archival-paper-beige">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div>
+          <span class="font-metric text-headline-lg text-deep-espresso tabular-nums">1,420+</span>
+          <p class="font-body text-body-sm text-deep-espresso">Indian SMEs active</p>
+        </div>
+        <div>
+          <span class="font-metric text-headline-lg text-deep-espresso tabular-nums">₹3.8 Cr</span>
+          <p class="font-body text-body-sm text-deep-espresso">Escrow payouts settled</p>
+        </div>
+        <div>
+          <span class="font-metric text-headline-lg text-deep-espresso tabular-nums">3,900+</span>
+          <p class="font-body text-body-sm text-deep-espresso">Verified contributors</p>
+        </div>
+        <div>
+          <span class="font-metric text-headline-lg text-primary tabular-nums">0</span>
+          <p class="font-body text-body-sm text-deep-espresso">Portfolio needed to start</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="max-w-7xl mx-auto w-full px-6 lg:px-10 py-14 flex flex-col gap-8">
+      <div>
+        <span class="font-label text-label-md text-deep-espresso">Structured Execution</span>
+        <h2 class="font-display text-headline-lg text-deep-espresso">Three steps from <span class="italic font-normal">bottleneck to clarity</span></h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-2">
+          <span class="w-9 h-9 rounded bg-soft-beige text-primary flex items-center justify-center font-metric text-title-md">01</span>
+          <h3 class="font-headline text-headline-sm text-deep-espresso">AI Problem Diagnosis</h3>
+          <p class="font-body text-body-sm text-deep-espresso">Describe your business issue in plain language and receive a structured scope and INR budget.</p>
+        </article>
+        <article class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-2">
+          <span class="w-9 h-9 rounded bg-soft-beige text-primary flex items-center justify-center font-metric text-title-md">02</span>
+          <h3 class="font-headline text-headline-sm text-deep-espresso">Match &amp; Fund Escrow</h3>
+          <p class="font-body text-body-sm text-deep-espresso">Pick a solution template, connect with a specialist, or publish to the contributor feed.</p>
+        </article>
+        <article class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-2">
+          <span class="w-9 h-9 rounded bg-soft-beige text-primary flex items-center justify-center font-metric text-title-md">03</span>
+          <h3 class="font-headline text-headline-sm text-deep-espresso">Verify &amp; Settle</h3>
+          <p class="font-body text-body-sm text-deep-espresso">Deliverables pass AI quality checks before sign-off and instant UPI or bank payout.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Portals -->
+    <section id="portals" class="max-w-7xl mx-auto w-full px-6 lg:px-10 pb-14 grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <article class="bg-card-surface border border-antique-bronze rounded-md p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-sm text-primary">Business Owner Portal</span>
+          <h2 class="font-headline text-headline-md text-deep-espresso">For Traditional &amp; Growing Businesses</h2>
+          <p class="font-body text-body-sm text-deep-espresso">AI diagnostics, ready-to-deploy solution templates, and GST-compliant escrow execution.</p>
+        </div>
+        <a href="../01-05-signup/SignUp.html" class="w-fit px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-md">Register Business</a>
+      </article>
+      <article class="bg-deep-espresso text-warm-ivory rounded-md p-8 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-sm text-soft-beige">Contributor Portal</span>
+          <h2 class="font-headline text-headline-md text-warm-ivory">For Young Talent &amp; Specialists</h2>
+          <p class="font-body text-body-sm text-soft-beige">Instant tasks, projects, and retainers with AI-verified portfolio history and guaranteed INR payouts.</p>
+        </div>
+        <a href="../01-05-signup/SignUp.html" class="w-fit px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-md">Join as Contributor</a>
+      </article>
+    </section>
+
+    <!-- Footer -->
+    <footer id="solutions" class="mt-auto bg-soft-beige border-t border-border-beige archival-paper-beige">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-wrap items-center justify-between gap-4 font-body text-body-sm text-deep-espresso">
+        
+        <div class="flex gap-5">
+          <a href="../01-04-login/Login.html" class="hover:text-primary">Login</a>
+          <a href="../01-05-signup/SignUp.html" class="hover:text-primary">Sign Up</a>
+          <a href="../01-07-forgot-password/ForgotPassword.html" class="hover:text-primary">Recover Account</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

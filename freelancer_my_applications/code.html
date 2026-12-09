@@ -1,0 +1,415 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>05. My Applications — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper { background-color: #F5F0E7; background-image: linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+    .archival-paper-beige { background-color: #E9DFD0; background-image: linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2"><span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span><span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span></a>
+      <button type="button" onclick="document.getElementById(&#39;sb&#39;).classList.toggle(&#39;hidden&#39;)" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Menu</button>
+    </header>
+
+    <aside id="sb" class="hidden lg:flex w-64 shrink-0 min-h-[1024px] lg:sticky lg:top-0 lg:self-start bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div><span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span><span class="font-label text-label-sm text-deep-espresso">Talent Portal</span></div>
+        </a>
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">home</span><span>Home</span></a>
+          <a href="../user-03-analytics/FreelancerAnalyticsDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">analytics</span><span>Dashboard</span></a>
+          <a href="../user-04-explore-opportunities/ExploreOpportunities.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">explore</span><span>Explore Opportunities</span></a>
+          <a href="MyApplications.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm"><span class="material-symbols-outlined text-[17px] text-primary">fact_check</span><span>My Applications</span></a>
+          <a href="../user-06-my-work/MyWork.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">work_outline</span><span>My Work</span></a>
+          <a href="../user-07-my-portfolio/MyPortfolio.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">collections_bookmark</span><span>My Portfolio</span></a>
+          <a href="../user-08-my-templates/MyTemplates.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">layers</span><span>My Templates</span></a>
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">account_balance_wallet</span><span>Earnings &amp; Wallet</span></a>
+          <a href="../user-10-my-profile/MyProfile.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">person</span><span>My Profile</span></a>
+          <a href="../user-11-notifications/UserNotifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">notifications</span><span>Notifications</span></a>
+          <a href="../user-12-settings-support/UserSettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">settings</span><span>Settings &amp; Support</span></a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-2.5">
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1"><p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p><p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p></div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="px-4 sm:px-8 py-5 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-deep-espresso">My Applications</h1>
+          <p class="font-body text-body-sm text-deep-espresso">Track skill-matched proposals, shortlisted discussions, and portfolio conversions.</p>
+        </div>
+        <a href="../user-09-earnings-wallet/EarningsWallet.html" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card-surface border border-antique-bronze text-deep-espresso shadow-sm">
+          <span class="material-symbols-outlined text-[17px] text-primary">account_balance_wallet</span>
+          <span class="font-metric text-label-md text-deep-espresso tabular-nums">260 Credits</span>
+        </a>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-8 py-6 max-w-7xl mx-auto w-full flex flex-col gap-6">
+        <section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-card-surface border border-border-beige rounded-md p-4 shadow-sm"><span class="font-label text-label-sm text-muted-brown">Active Applications</span><p class="font-metric text-headline-md text-deep-espresso tabular-nums mt-1">6</p></div>
+          <div class="bg-card-surface border border-antique-bronze rounded-md p-4 shadow-sm"><span class="font-label text-label-sm text-muted-brown">Shortlisted</span><p class="font-metric text-headline-md text-primary tabular-nums mt-1">2</p></div>
+          <div class="bg-card-surface border border-border-beige rounded-md p-4 shadow-sm"><span class="font-label text-label-sm text-muted-brown">In Business Review</span><p class="font-metric text-headline-md text-deep-espresso tabular-nums mt-1">3</p></div>
+          <div class="bg-card-surface border border-border-beige rounded-md p-4 shadow-sm"><span class="font-label text-label-sm text-muted-brown">Case Study Ready</span><p class="font-metric text-headline-md text-success tabular-nums mt-1">1</p></div>
+        </section>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="filterApps(&#39;all&#39;, this)" class="app-tab px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">All (4)</button>
+          <button type="button" onclick="filterApps(&#39;shortlisted&#39;, this)" class="app-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Shortlisted</button>
+          <button type="button" onclick="filterApps(&#39;review&#39;, this)" class="app-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">In Review</button>
+          <button type="button" onclick="filterApps(&#39;archive&#39;, this)" class="app-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Archived / Case Study</button>
+        </div>
+
+        <section id="app-list" class="flex flex-col gap-4">
+          <article data-st="shortlisted" class="app-row bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+            <div class="flex flex-col gap-1 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Shortlisted</span>
+                <span class="font-label text-label-sm text-muted-brown">Applied 03 Dec 2026 · Project Based</span>
+              </div>
+              <h2 class="font-headline text-headline-sm text-deep-espresso">Fleet Temperature Monitoring Dashboard UI</h2>
+              <p class="font-body text-body-sm text-muted-brown">Vardhan Cold Chain · 420 Credits · Business invited you to a scope walkthrough.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="openMsgModal(&#39;Vardhan Cold Chain&#39;, &#39;Fleet Temperature Monitoring Dashboard UI · 420 Credits&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Message Client</button>
+              <button type="button" onclick="openAppModal(&#39;modal-open-proposal&#39;)" class="px-4 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Open Proposal</button>
+            </div>
+          </article>
+
+          <article data-st="shortlisted" class="app-row bg-card-surface border border-border-beige rounded-md p-5 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+            <div class="flex flex-col gap-1 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Discussion Active</span>
+                <span class="font-label text-label-sm text-muted-brown">Applied 01 Dec 2026 · Contract Retainer</span>
+              </div>
+              <h2 class="font-headline text-headline-sm text-deep-espresso">Part-Time UI/UX &amp; Frontend Specialist</h2>
+              <p class="font-body text-body-sm text-muted-brown">Kaveri Retail Pvt. Ltd. · 680 Credits/mo · Contract terms under final review.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="openMsgModal(&#39;Kaveri Retail Pvt. Ltd.&#39;, &#39;Part-Time UI/UX &amp; Frontend Specialist · 680 Credits/mo&#39;)" class="px-4 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Message Client</button>
+            </div>
+          </article>
+
+          <article data-st="review" class="app-row bg-card-surface border border-border-beige rounded-md p-5 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+            <div class="flex flex-col gap-1 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">In Business Review</span>
+                <span class="font-label text-label-sm text-muted-brown">Applied 04 Dec 2026 · Project Based</span>
+              </div>
+              <h2 class="font-headline text-headline-sm text-deep-espresso">Tally Prime XML Reconciliation Prototype</h2>
+              <p class="font-body text-body-sm text-muted-brown">Apex Freight &amp; Logistics · 280 Credits · Awaiting milestone schedule sign-off.</p>
+            </div>
+            <button type="button" onclick="openAppModal(&#39;modal-view-submission&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View Submission</button>
+          </article>
+
+          <article data-st="archive" class="app-row bg-card-surface border border-border-beige rounded-md p-5 flex flex-wrap items-center justify-between gap-4 shadow-sm">
+            <div class="flex flex-col gap-1 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Selected · Case Study Eligible</span>
+                <span class="font-label text-label-sm text-muted-brown">Closed 24 Nov 2026</span>
+              </div>
+              <h2 class="font-headline text-headline-sm text-deep-espresso">B2B Quote Engine Wireframes</h2>
+              <p class="font-body text-body-sm text-muted-brown">Convert your submitted design exploration into a verified portfolio case study.</p>
+            </div>
+            <a href="../user-07-my-portfolio/MyPortfolio.html" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-antique-bronze font-label text-label-sm text-deep-espresso">Convert to Case Study</a>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- 1. MESSAGE CLIENT MODAL (Direct Chat Interface) -->
+  <div id="modal-message-client" class="hidden fixed inset-0 z-50 bg-deep-espresso/45 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="msg-modal-client">
+    <div class="bg-card-surface border border-antique-bronze rounded-md max-w-xl w-full flex flex-col shadow-lg">
+      <header class="px-5 py-4 bg-warm-ivory border-b border-border-beige flex items-center justify-between gap-3 rounded-t-md">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">VC</span>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <h2 id="msg-modal-client" class="font-headline text-headline-sm text-deep-espresso">Vardhan Cold Chain</h2>
+              <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[13px]">verified</span><span>Verified</span>
+              </span>
+            </div>
+            <p id="msg-modal-sub" class="font-body text-label-sm text-muted-brown truncate">Fleet Temperature Monitoring Dashboard UI · 420 Credits</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeAppModal(&#39;modal-message-client&#39;)" class="px-2.5 py-1 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso shrink-0">Close</button>
+      </header>
+
+      <div id="app-chat-thread" class="p-5 bg-warm-ivory/60 flex flex-col gap-3">
+        <div class="self-center px-3 py-1 rounded-full bg-soft-beige font-label text-label-sm text-deep-espresso">Today · 10:15 AM</div>
+        <div class="max-w-md self-start flex flex-col gap-1">
+          <div class="p-3.5 rounded-md bg-soft-beige border border-border-beige text-deep-espresso font-body text-body-sm">
+            Hi Divyansh, we reviewed your cold-chain telemetry case study and shortlisted your application. Are you free for a 15-minute scope walkthrough tomorrow?
+          </div>
+          <span class="font-label text-label-sm text-muted-brown tabular-nums">10:18 AM</span>
+        </div>
+        <div class="max-w-md self-end flex flex-col items-end gap-1">
+          <div class="p-3.5 rounded-md bg-antique-bronze/30 border border-antique-bronze text-deep-espresso font-body text-body-sm">
+            Thank you! Yes, 11:00 AM IST works well. I can walk through the alert threshold states and React component structure.
+          </div>
+          <span class="font-label text-label-sm text-muted-brown tabular-nums">10:24 AM · Read</span>
+        </div>
+      </div>
+
+      <footer class="p-4 bg-card-surface border-t border-border-beige flex items-center gap-2 rounded-b-md">
+        <button type="button" onclick="document.getElementById(&#39;app-chat-input&#39;).value=&#39;[Attached: Scope_Walkthrough_Notes.pdf]&#39;" class="w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Attach File">
+          <span class="material-symbols-outlined text-[18px]">attach_file</span>
+        </button>
+        <input id="app-chat-input" type="text" placeholder="Write a reply to client..." aria-label="Message client input" class="flex-1 min-w-0 rounded-full border border-border-beige bg-warm-ivory px-4 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" onkeydown="if(event.key===&#39;Enter&#39;) sendModalMsg()">
+        <button type="button" onclick="sendModalMsg()" class="shrink-0 px-4 py-2 rounded-full bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5">
+          <span>Send</span><span class="material-symbols-outlined text-[16px]">send</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- 2. OPEN PROPOSAL MODAL (Detailed View of Submitted Application) -->
+  <div id="modal-open-proposal" class="hidden fixed inset-0 z-50 bg-deep-espresso/45 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="prop-modal-title">
+    <div class="bg-card-surface border border-antique-bronze rounded-md max-w-2xl w-full p-6 flex flex-col gap-4 shadow-lg">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b border-border-beige">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Shortlisted Proposal</span>
+          <h2 id="prop-modal-title" class="font-headline text-headline-md text-deep-espresso mt-1.5">Fleet Temperature Monitoring Dashboard UI</h2>
+          <p class="font-body text-label-sm text-muted-brown">Vardhan Cold Chain · Submitted 03 Dec 2026</p>
+        </div>
+        <button type="button" onclick="closeAppModal(&#39;modal-open-proposal&#39;)" class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Close</button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div class="p-3 rounded bg-warm-ivory border border-border-beige"><span class="font-label text-label-sm text-muted-brown block">Proposed Budget</span><strong class="font-metric text-title-sm text-deep-espresso tabular-nums">420 Credits</strong></div>
+        <div class="p-3 rounded bg-warm-ivory border border-border-beige"><span class="font-label text-label-sm text-muted-brown block">Estimated Timeline</span><strong class="font-metric text-title-sm text-deep-espresso tabular-nums">3 Weeks</strong></div>
+        <div class="p-3 rounded bg-warm-ivory border border-border-beige"><span class="font-label text-label-sm text-muted-brown block">Skill Match Score</span><strong class="font-metric text-title-sm text-success tabular-nums">92% Match</strong></div>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <h3 class="font-label text-label-md text-deep-espresso">Cover Note</h3>
+        <p class="font-body text-body-sm text-deep-espresso bg-warm-ivory border border-border-beige rounded p-3.5 text-pretty">
+          I have designed multi-sensor logistics dashboards in React and Tailwind CSS with real-time alert thresholds. For Vardhan Cold Chain, I propose delivering interactive Figma prototypes first, followed by responsive frontend views and dispatch log tables.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h3 class="font-label text-label-md text-deep-espresso">Proposed Milestone Plan</h3>
+        <div class="divide-y divide-border-beige border border-border-beige rounded bg-warm-ivory px-3.5 text-body-sm">
+          <div class="py-2.5 flex justify-between"><span>1. Information Architecture &amp; Truck Grid Wireframes</span><strong class="font-metric tabular-nums">120 Cr</strong></div>
+          <div class="py-2.5 flex justify-between"><span>2. Live Temperature Charts &amp; Alert Threshold UI</span><strong class="font-metric tabular-nums">160 Cr</strong></div>
+          <div class="py-2.5 flex justify-between"><span>3. Dispatch Logs, QA &amp; Production Handoff</span><strong class="font-metric tabular-nums">140 Cr</strong></div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-border-beige">
+        <span class="font-label text-label-sm text-muted-brown">Attached: Cold-Chain Telemetry Case Study</span>
+        <div class="flex gap-2">
+          <button type="button" onclick="closeAppModal(&#39;modal-open-proposal&#39;); openMsgModal(&#39;Vardhan Cold Chain&#39;, &#39;Fleet Temperature Monitoring Dashboard UI · 420 Credits&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Message Client</button>
+          <button type="button" onclick="closeAppModal(&#39;modal-open-proposal&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. VIEW SUBMISSION MODAL (Details of Submitted Work & Deliverables) -->
+  <div id="modal-view-submission" class="hidden fixed inset-0 z-50 bg-deep-espresso/45 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="sub-modal-title">
+    <div class="bg-card-surface border border-antique-bronze rounded-md max-w-2xl w-full p-6 flex flex-col gap-4 shadow-lg">
+      <div class="flex items-start justify-between gap-3 pb-3 border-b border-border-beige">
+        <div>
+          <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">In Business Review</span>
+          <h2 id="sub-modal-title" class="font-headline text-headline-md text-deep-espresso mt-1.5">Tally Prime XML Reconciliation Prototype</h2>
+          <p class="font-body text-label-sm text-muted-brown">Apex Freight &amp; Logistics · Submitted 04 Dec 2026 · 280 Credits</p>
+        </div>
+        <button type="button" onclick="closeAppModal(&#39;modal-view-submission&#39;)" class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Close</button>
+      </div>
+
+      <div class="p-3.5 rounded bg-success-container/70 border border-border-beige flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-[18px] text-on-success-container">verified</span>
+          <span class="font-label text-label-sm text-on-success-container">AI Pre-Check Passed · Schema &amp; Contrast Verified (96/100)</span>
+        </div>
+        <span class="font-label text-label-sm text-on-success-container tabular-nums">04 Dec</span>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h3 class="font-label text-label-md text-deep-espresso">Submitted Deliverables</h3>
+        <div class="flex flex-col gap-2">
+          <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px] text-primary">description</span><span class="font-body text-body-sm text-deep-espresso">tally-xml-prototype-v2.fig</span></div>
+            <span class="font-label text-label-sm text-muted-brown tabular-nums">14.2 MB</span>
+          </div>
+          <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px] text-primary">picture_as_pdf</span><span class="font-body text-body-sm text-deep-espresso">reconciliation-error-states-spec.pdf</span></div>
+            <span class="font-label text-label-sm text-muted-brown tabular-nums">2.8 MB</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <h3 class="font-label text-label-md text-deep-espresso">Deliverable Notes</h3>
+        <p class="font-body text-body-sm text-muted-brown bg-warm-ivory border border-border-beige rounded p-3.5">
+          Included GSTIN mismatch recovery states, batch XML import summary cards, and keyboard-accessible table filters ready for client sign-off.
+        </p>
+      </div>
+
+      <div class="flex justify-end gap-2 pt-2 border-t border-border-beige">
+        <button type="button" onclick="closeAppModal(&#39;modal-view-submission&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function filterApps(st, btn) {
+      document.querySelectorAll('.app-tab').forEach(function (b) { b.className = 'app-tab px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso'; });
+      btn.className = 'app-tab px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm';
+      document.querySelectorAll('#app-list .app-row').forEach(function (r) { r.classList.toggle('hidden', st !== 'all' && r.getAttribute('data-st') !== st); });
+    }
+    function openAppModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.remove('hidden');
+    }
+    function closeAppModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    }
+    function openMsgModal(client, sub) {
+      document.getElementById('msg-modal-client').textContent = client;
+      document.getElementById('msg-modal-sub').textContent = sub;
+      openAppModal('modal-message-client');
+    }
+    function sendModalMsg() {
+      var inp = document.getElementById('app-chat-input');
+      var txt = (inp.value || '').trim();
+      if (!txt) return;
+      var box = document.getElementById('app-chat-thread');
+      var wrap = document.createElement('div');
+      wrap.className = 'max-w-md self-end flex flex-col items-end gap-1';
+      wrap.innerHTML = '<div class="p-3.5 rounded-md bg-antique-bronze/30 border border-antique-bronze text-deep-espresso font-body text-body-sm"></div><span class="font-label text-label-sm text-muted-brown tabular-nums">Just now · Sent</span>';
+      wrap.querySelector('div').textContent = txt;
+      box.appendChild(wrap);
+      inp.value = '';
+    }
+  </script>
+
+
+</body></html>

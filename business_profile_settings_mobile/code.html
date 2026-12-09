@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12a. Business Profile Settings (Mobile) — CyGenix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image: radial-gradient(circle at 20% 10%, rgba(167, 123, 80, 0.05) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 90%, rgba(125, 86, 47, 0.04) 0%, transparent 50%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body text-deep-espresso antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile App Bar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5">
+      <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" aria-label="Back to Settings" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path></svg>
+      </a>
+      <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-md bg-deep-espresso text-warm-ivory flex items-center justify-center font-display font-bold text-lg">C</span>
+        <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight">CyGenix</span>
+      </a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="../biz-08-credits-billing-mobile/CreditsBillingMobile.html" class="h-9 px-2.5 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-xs font-semibold flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span>240 Cr</span>
+      </a>
+      <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"></path></svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-warm-ivory text-[10px] font-bold flex items-center justify-center">3</span>
+      </button>
+      <div class="w-9 h-9 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold flex items-center justify-center">T</div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 px-4 pt-5 pb-8 space-y-5">
+
+    <!-- Editorial Header -->
+    <section class="flex items-end justify-between gap-3">
+      <div class="space-y-1">
+        <span class="text-[11px] font-semibold uppercase tracking-widest text-primary">Settings · 12a</span>
+        <h1 class="font-display font-bold text-3xl text-deep-espresso leading-tight">Business Profile</h1>
+      </div>
+      <button type="button" id="bp-edit-btn" onclick="toggleBpEdit()" class="shrink-0 min-h-10 px-3.5 rounded-xl bg-deep-espresso text-warm-ivory text-xs font-semibold">Edit Profile</button>
+    </section>
+
+    <!-- Status Toast -->
+    <div id="bp-toast" class="hidden rounded-xl bg-success-container border border-success px-4 py-3 flex items-center justify-between gap-2">
+      <span id="bp-toast-text" class="text-xs font-semibold text-on-success-container">Business profile saved.</span>
+      <button type="button" onclick="document.getElementById(&#39;bp-toast&#39;).classList.add(&#39;hidden&#39;)" class="text-xs font-semibold text-on-success-container underline">Dismiss</button>
+    </div>
+
+    <!-- Brand Media Card -->
+    <section class="bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3">
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Logo" class="w-12 h-12 rounded-xl object-cover border border-border-beige shrink-0">
+          <div class="min-w-0">
+            <h2 class="text-sm font-semibold text-deep-espresso truncate">Business Logo</h2>
+            <p class="text-xs text-deep-espresso/75">PNG or JPG · 400×400px</p>
+          </div>
+        </div>
+        <button type="button" onclick="showBpToast(&#39;Logo upload dialog opened&#39;)" class="shrink-0 min-h-10 px-3 rounded-xl bg-warm-ivory border border-border-beige text-xs font-semibold text-deep-espresso">Upload</button>
+      </div>
+    </section>
+
+    <!-- Business Identity Card -->
+    <section class="bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3.5">
+      <h2 class="font-display font-bold text-xl text-deep-espresso">Business Identity</h2>
+
+      <div class="space-y-3">
+        <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+          <label for="bp-name" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Business Name</label>
+          <input id="bp-name" type="text" value="TechNova Solutions Pvt. Ltd." disabled class="bp-input w-full bg-transparent text-sm font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        </div>
+
+        <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+          <label for="bp-desc" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Description</label>
+          <textarea id="bp-desc" rows="3" disabled class="bp-input w-full bg-transparent text-xs text-deep-espresso leading-relaxed disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded resize-none">B2B supply chain automation, Tally Prime ERP integrations, and enterprise workflow consulting for Indian SMEs.</textarea>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="bg-warm-ivory border border-border-beige rounded-xl px-3 py-2.5 space-y-1">
+            <label for="bp-ind" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Industry</label>
+            <select id="bp-ind" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+              <option>SaaS &amp; IT</option>
+              <option>Manufacturing</option>
+              <option>Cold Chain</option>
+            </select>
+          </div>
+          <div class="bg-warm-ivory border border-border-beige rounded-xl px-3 py-2.5 space-y-1">
+            <label for="bp-type" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Type</label>
+            <select id="bp-type" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+              <option>MSME</option>
+              <option>Startup</option>
+              <option>Enterprise</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="bg-warm-ivory border border-border-beige rounded-xl px-3 py-2.5 space-y-1">
+            <label for="bp-year" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Established</label>
+            <input id="bp-year" type="number" value="2019" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          </div>
+          <div class="bg-warm-ivory border border-border-beige rounded-xl px-3 py-2.5 space-y-1">
+            <label for="bp-size" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Team Size</label>
+            <select id="bp-size" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+              <option>25–50</option>
+              <option>1–25</option>
+              <option>51–200</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+          <label for="bp-web" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Website</label>
+          <input id="bp-web" type="url" value="https://technova.in" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Directory Card -->
+    <section class="bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3.5">
+      <h2 class="font-display font-bold text-xl text-deep-espresso">Contact Directory</h2>
+      <div class="space-y-2.5">
+        <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+          <label for="bp-email" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Official Email</label>
+          <input id="bp-email" type="email" value="ops@technova.in" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        </div>
+        <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+          <label for="bp-phone" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Primary Phone</label>
+          <input id="bp-phone" type="tel" value="+91 20 4812 9900" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        </div>
+        <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+          <label for="bp-addr" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Location</label>
+          <input id="bp-addr" type="text" value="Level 4, Baner Biz Park, Pune 411045" disabled class="bp-input w-full bg-transparent text-xs font-medium text-deep-espresso disabled:opacity-85 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Verification Card -->
+    <section class="bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3.5">
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="font-display font-bold text-xl text-deep-espresso">Verification</h2>
+        <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container text-[11px] font-semibold">Pending Review</span>
+      </div>
+      <p class="text-xs text-deep-espresso/80 leading-relaxed">AI document check passed; final compliance sign-off is in queue.</p>
+
+      <div class="divide-y divide-border-beige border border-border-beige rounded-xl bg-warm-ivory">
+        <button type="button" onclick="showBpToast(&#39;Registration document queued&#39;)" class="w-full min-h-11 px-3.5 flex items-center justify-between text-xs font-semibold text-deep-espresso">
+          <span>Registration Docs</span>
+          <span class="text-primary">Upload ›</span>
+        </button>
+        <button type="button" onclick="showBpToast(&#39;GST certificate queued&#39;)" class="w-full min-h-11 px-3.5 flex items-center justify-between text-xs font-semibold text-deep-espresso">
+          <span>GST Certificate</span>
+          <span class="text-primary">Upload ›</span>
+        </button>
+      </div>
+
+      <button type="button" onclick="showBpToast(&#39;Business profile &amp; verification saved&#39;)" class="w-full min-h-11 rounded-xl bg-deep-espresso text-warm-ivory text-sm font-semibold">Save Changes</button>
+    </section>
+
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar (Settings Active) -->
+  <nav aria-label="Primary Mobile Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"></path></svg>
+      <span class="text-[11px] font-medium">Dashboard</span>
+    </a>
+    <a href="../biz-09-my-requirements-mobile/MyRequirementsMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+      <span class="text-[11px] font-medium">Projects</span>
+    </a>
+    <a href="../biz-13-messages/BusinessMessagingCentre.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <span class="text-[11px] font-medium">Messages</span>
+    </a>
+    <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-primary">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+      <span class="text-[11px] font-semibold">Settings</span>
+    </a>
+  </nav>
+
+  <script>
+    let editing = false;
+    function toggleBpEdit() {
+      editing = !editing;
+      document.querySelectorAll('.bp-input').forEach(el => el.disabled = !editing);
+      document.getElementById('bp-edit-btn').textContent = editing ? 'Done' : 'Edit Profile';
+    }
+    function showBpToast(msg) {
+      document.getElementById('bp-toast-text').textContent = msg;
+      document.getElementById('bp-toast').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

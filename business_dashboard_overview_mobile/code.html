@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Business Dashboard Overview — CyGenix Mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-color: #F5F0E7;
+      color: #38251B;
+      font-family: 'Inter', sans-serif;
+    }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(216, 195, 165, 0.28) 0px, transparent 55%),
+        radial-gradient(at 85% 90%, rgba(167, 123, 80, 0.14) 0px, transparent 55%);
+    }
+  </style>
+</head>
+<body class="archival-paper min-h-[884px] flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile Top Toolbar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2 min-w-0">
+      <a href="../01-04-login-mobile/LoginMobile.html" aria-label="Back" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso shrink-0 hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"></path>
+        </svg>
+      </a>
+      <div class="w-8 h-8 rounded-md bg-deep-espresso flex items-center justify-center shadow-sm shrink-0">
+        <svg class="w-4 h-4 text-warm-ivory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+        </svg>
+      </div>
+      <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight truncate">CyGenix</span>
+    </div>
+
+    <div class="flex items-center gap-2 shrink-0">
+      <!-- Accessible Credit Balance Pill -->
+      <a href="#" class="h-9 inline-flex items-center gap-1.5 px-2.5 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-label-sm font-semibold">
+        <svg class="w-3.5 h-3.5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v10M9.5 10h4a1.5 1.5 0 010 3h-3a1.5 1.5 0 000 3h4"></path>
+        </svg>
+        <span>240</span>
+      </a>
+
+      <!-- Notification Bell -->
+      <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0"></path>
+        </svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary text-label-sm font-semibold flex items-center justify-center">3</span>
+      </button>
+
+      <!-- Account Avatar -->
+      <div class="w-9 h-9 rounded-full bg-deep-espresso text-warm-ivory text-label-md font-semibold flex items-center justify-center">
+        T
+      </div>
+    </div>
+  </header>
+
+  <!-- Open, Well-Spaced Mobile Main Feed -->
+  <main class="flex-1 px-5 pt-6 pb-9 space-y-7">
+
+    <!-- Greeting -->
+    <div>
+      <p class="text-label-sm uppercase tracking-wider text-primary font-semibold">TechNova Pvt Ltd</p>
+      <h1 class="font-display text-display-lg-mobile text-deep-espresso mt-1">Good morning, Vikram</h1>
+    </div>
+
+    <!-- AI Business Advisor Highlight -->
+    <section class="bg-card-surface border border-soft-champagne rounded-md p-5 shadow-sm">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-sm font-semibold mb-2">
+            AI Business Advisor
+          </span>
+          <h2 class="font-display text-headline-sm text-deep-espresso">Describe a challenge to scope it in minutes</h2>
+        </div>
+        <div class="w-10 h-10 rounded-md bg-soft-beige flex items-center justify-center text-primary shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8L4 8.8h6.1L12 3z"></path>
+          </svg>
+        </div>
+      </div>
+      <p class="text-body-sm text-muted-brown mb-4 leading-relaxed">
+        Get instant milestone breakdowns, budget estimates, and matched specialists.
+      </p>
+      <a href="#" class="w-full h-12 rounded-md bg-primary text-on-primary text-label-lg font-semibold flex items-center justify-center gap-2 hover:bg-primary-hover transition-colors">
+        <span>Launch AI Advisor</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Well-Separated Mobile Metrics -->
+    <section class="space-y-3">
+      <h2 class="text-label-sm uppercase tracking-wider text-primary font-semibold">Overview</h2>
+      <div class="grid grid-cols-2 gap-3.5">
+        <div class="bg-card-surface rounded-md p-4 border border-border-beige">
+          <p class="text-label-sm text-muted-brown font-medium">Active Projects</p>
+          <p class="text-metric-lg text-deep-espresso font-semibold mt-1">2</p>
+          <p class="text-label-sm text-success font-semibold mt-1">On track</p>
+        </div>
+        <div class="bg-card-surface rounded-md p-4 border border-border-beige">
+          <p class="text-label-sm text-muted-brown font-medium">Pending Reviews</p>
+          <p class="text-metric-lg text-deep-espresso font-semibold mt-1">1</p>
+          <p class="text-label-sm text-warning font-semibold mt-1">Action needed</p>
+        </div>
+        <div class="bg-card-surface rounded-md p-4 border border-border-beige">
+          <p class="text-label-sm text-muted-brown font-medium">Escrow Locked</p>
+          <p class="text-metric-md text-deep-espresso font-semibold mt-1">₹72,000</p>
+          <p class="text-label-sm text-muted-brown mt-1">Across 3 milestones</p>
+        </div>
+        <div class="bg-card-surface rounded-md p-4 border border-border-beige">
+          <p class="text-label-sm text-muted-brown font-medium">Completed</p>
+          <p class="text-metric-md text-deep-espresso font-semibold mt-1">5</p>
+          <p class="text-label-sm text-success font-semibold mt-1">4.9 avg rating</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Quick Actions List -->
+    <section class="space-y-2">
+      <h2 class="text-label-sm uppercase tracking-wider text-primary font-semibold mb-2">Quick Actions</h2>
+      <a href="#" class="py-3.5 border-b border-border-beige flex items-center justify-between hover:opacity-80 transition-opacity">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-md bg-primary-container text-primary flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"></path>
+            </svg>
+          </div>
+          <div>
+            <p class="text-label-lg text-deep-espresso">Post a Requirement</p>
+            <p class="text-body-sm text-deep-espresso/80">10 credits · Receive vetted proposals</p>
+          </div>
+        </div>
+        <svg class="w-5 h-5 text-deep-espresso/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"></path>
+        </svg>
+      </a>
+      <a href="#" class="py-3.5 border-b border-border-beige flex items-center justify-between hover:opacity-80 transition-opacity">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-md bg-soft-beige text-deep-espresso flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h10"></path>
+            </svg>
+          </div>
+          <div>
+            <p class="text-label-lg text-deep-espresso">Browse Ready Solutions</p>
+            <p class="text-body-sm text-deep-espresso/80">Tally sync, WhatsApp bots, B2B portals</p>
+          </div>
+        </div>
+        <svg class="w-5 h-5 text-deep-espresso/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"></path>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Active Projects List -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display text-headline-sm text-deep-espresso">Active Projects</h2>
+        <a href="#" class="text-label-md font-semibold text-primary py-1">View All</a>
+      </div>
+
+      <!-- Project 1 -->
+      <div class="bg-card-surface border border-border-beige rounded-md p-4 space-y-3">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <h3 class="text-title-sm text-deep-espresso">Website Development</h3>
+            <p class="text-body-sm text-muted-brown mt-0.5">Contributor: Priya Sharma</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container text-label-sm font-semibold">
+            Review Ready
+          </span>
+        </div>
+        <div>
+          <div class="flex items-center justify-between text-label-sm mb-1.5">
+            <span class="text-muted-brown">Milestone 2 of 3</span>
+            <span class="font-semibold text-deep-espresso">70%</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+            <div class="w-[70%] h-full rounded-full bg-primary"></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2.5 border-t border-border-beige text-body-sm">
+          <span class="text-muted-brown">Due 28 Apr, 2025</span>
+          <a href="#" class="font-semibold text-primary py-0.5">Inspect Milestone</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-card-surface border border-border-beige rounded-md p-4 space-y-3">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <h3 class="text-title-sm text-deep-espresso">Tally-WhatsApp Sync</h3>
+            <p class="text-body-sm text-muted-brown mt-0.5">Contributor: Rohan Kulkarni</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container text-label-sm font-semibold">
+            In Progress
+          </span>
+        </div>
+        <div>
+          <div class="flex items-center justify-between text-label-sm mb-1.5">
+            <span class="text-muted-brown">Milestone 1 of 2</span>
+            <span class="font-semibold text-deep-espresso">40%</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-soft-beige overflow-hidden">
+            <div class="w-[40%] h-full rounded-full bg-antique-bronze"></div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2.5 border-t border-border-beige text-body-sm">
+          <span class="text-muted-brown">Due 12 May, 2025</span>
+          <a href="#" class="font-semibold text-primary py-0.5">Open Workspace</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommended Contributor -->
+    <section class="pt-2 border-t border-border-beige">
+      <p class="text-label-sm uppercase tracking-wider text-primary font-semibold mb-3">Recommended Match</p>
+      <div class="flex items-center gap-3.5 mb-4">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Sharma" class="w-12 h-12 rounded-full object-cover border border-border-beige">
+        <div class="min-w-0 flex-1">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-title-sm text-deep-espresso truncate">Priya Sharma</h3>
+            <span class="text-label-sm font-semibold text-success">4.9 ★</span>
+          </div>
+          <p class="text-body-sm text-deep-espresso/80 truncate">React, UI/UX &amp; Design Systems · Bengaluru</p>
+        </div>
+      </div>
+      <a href="#" class="w-full h-11 rounded-md bg-card-surface border border-border-beige text-deep-espresso text-label-md font-semibold flex items-center justify-center hover:bg-soft-beige transition-colors shadow-sm">
+        View Contributor Profile
+      </a>
+    </section>
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar -->
+  <nav aria-label="Primary Bottom Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="#" class="flex flex-col items-center justify-center py-1.5 rounded-md bg-primary-container text-on-primary-container">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+        <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+        <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+        <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+      </svg>
+      <span class="text-label-sm font-semibold">Dashboard</span>
+    </a>
+
+    <a href="#" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"></path>
+      </svg>
+      <span class="text-label-sm font-medium">Projects</span>
+    </a>
+
+    <a href="#" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path>
+      </svg>
+      <span class="text-label-sm font-medium">Messages</span>
+    </a>
+
+    <a href="#" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"></path>
+      </svg>
+      <span class="text-label-sm font-medium">Settings</span>
+    </a>
+  </nav>
+
+
+
+</body></html>

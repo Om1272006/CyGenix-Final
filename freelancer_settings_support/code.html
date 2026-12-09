@@ -1,0 +1,668 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12. Freelancer Settings &amp; Support — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper { background-color: #F5F0E7; background-image: linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+    .archival-paper-beige { background-color: #E9DFD0; background-image: linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+    .cy-switch { position: relative; display: inline-flex; align-items: center; cursor: pointer; shrink: 0; }
+    .cy-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+    .cy-track { width: 40px; height: 22px; border-radius: 9999px; background-color: #D9CCBA; transition: background-color 150ms ease-out; position: relative; }
+    .cy-thumb { width: 16px; height: 16px; border-radius: 9999px; background-color: #FCFAF6; position: absolute; top: 3px; left: 3px; transition: transform 150ms ease-out; }
+    .cy-switch input:checked + .cy-track { background-color: #7D562F; }
+    .cy-switch input:checked + .cy-track .cy-thumb { transform: translateX(18px); }
+    .cy-switch input:focus-visible + .cy-track { outline: 2px solid #7D562F; outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2"><span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span><span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span></a>
+      <button type="button" onclick="document.getElementById(&#39;sb&#39;).classList.toggle(&#39;hidden&#39;)" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Menu</button>
+    </header>
+
+    <aside id="sb" class="hidden lg:flex w-64 shrink-0 min-h-[1024px] lg:sticky lg:top-0 lg:self-start bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div><span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span><span class="font-label text-label-sm text-deep-espresso">Talent Portal</span></div>
+        </a>
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">home</span><span>Home</span></a>
+          <a href="../user-03-analytics/FreelancerAnalyticsDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">analytics</span><span>Dashboard</span></a>
+          <a href="../user-04-explore-opportunities/ExploreOpportunities.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">explore</span><span>Explore Opportunities</span></a>
+          <a href="../user-05-my-applications/MyApplications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">fact_check</span><span>My Applications</span></a>
+          <a href="../user-06-my-work/MyWork.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">work_outline</span><span>My Work</span></a>
+          <a href="../user-07-my-portfolio/MyPortfolio.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">collections_bookmark</span><span>My Portfolio</span></a>
+          <a href="../user-08-my-templates/MyTemplates.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">layers</span><span>My Templates</span></a>
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">account_balance_wallet</span><span>Earnings &amp; Wallet</span></a>
+          <a href="../user-10-my-profile/MyProfile.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">person</span><span>My Profile</span></a>
+          <a href="../user-11-notifications/UserNotifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">notifications</span><span>Notifications</span></a>
+          <a href="UserSettingsSupport.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm"><span class="material-symbols-outlined text-[17px] text-primary">settings</span><span>Settings &amp; Support</span></a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-2.5">
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1"><p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p><p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p></div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="px-4 sm:px-8 py-5 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <h1 class="font-headline text-headline-lg text-deep-espresso">Settings &amp; Support</h1>
+            <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">verified</span>
+              <span>KYC Verified</span>
+            </span>
+          </div>
+          <p class="font-body text-body-sm text-deep-espresso mt-0.5">Manage your contributor profile, security controls, payout preferences, and help center requests.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="h-9 px-3.5 rounded-full bg-card-surface border border-antique-bronze hover:border-primary shadow-sm inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">260</span>
+            <span class="font-label text-label-sm text-deep-espresso">Credits</span>
+          </a>
+          <button type="button" onclick="saveSettings()" class="px-4 py-2 rounded-md bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5 shadow-sm transition-colors">
+            <span class="material-symbols-outlined text-[16px]">save</span>
+            <span>Save Preferences</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-8 py-6 max-w-6xl mx-auto w-full flex flex-col gap-6">
+        <div id="settings-toast" class="hidden px-4 py-2.5 rounded-md bg-success-container text-on-success-container border border-border-beige font-label text-label-sm items-center justify-between gap-3" role="status">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[17px]">check_circle</span>
+            <span id="settings-toast-msg">All freelancer preferences saved.</span>
+          </div>
+          <button type="button" onclick="document.getElementById(&#39;settings-toast&#39;).classList.add(&#39;hidden&#39;)" class="font-label text-label-sm underline">Dismiss</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Internal Section Navigation -->
+          <aside class="lg:col-span-3 lg:sticky lg:top-6 bg-card-surface border border-border-beige rounded-md p-3 shadow-sm">
+            <p class="px-2.5 pb-2 font-label text-label-sm text-muted-brown uppercase tracking-wider">Settings Sections</p>
+            <nav aria-label="Settings Sections" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-1">
+              <a href="#profile-settings" data-sec-link="profile-settings" onclick="setActiveSection(&#39;profile-settings&#39;)" class="sec-nav-link flex items-center gap-2.5 px-3 py-2 rounded-md bg-warm-ivory border border-antique-bronze text-deep-espresso font-label text-label-sm">
+                <span class="material-symbols-outlined text-[17px] text-primary">badge</span>
+                <span>Profile Settings</span>
+              </a>
+              <a href="#account-security" data-sec-link="account-security" onclick="setActiveSection(&#39;account-security&#39;)" class="sec-nav-link flex items-center gap-2.5 px-3 py-2 rounded-md border border-transparent hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+                <span class="material-symbols-outlined text-[17px] text-muted-brown">shield_lock</span>
+                <span>Account &amp; Security</span>
+              </a>
+              <a href="#notification-preferences" data-sec-link="notification-preferences" onclick="setActiveSection(&#39;notification-preferences&#39;)" class="sec-nav-link flex items-center gap-2.5 px-3 py-2 rounded-md border border-transparent hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+                <span class="material-symbols-outlined text-[17px] text-muted-brown">notifications_active</span>
+                <span>Notifications</span>
+              </a>
+              <a href="#earnings-payouts" data-sec-link="earnings-payouts" onclick="setActiveSection(&#39;earnings-payouts&#39;)" class="sec-nav-link flex items-center gap-2.5 px-3 py-2 rounded-md border border-transparent hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+                <span class="material-symbols-outlined text-[17px] text-muted-brown">account_balance</span>
+                <span>Earnings &amp; Payouts</span>
+              </a>
+              <a href="#help-center" data-sec-link="help-center" onclick="setActiveSection(&#39;help-center&#39;)" class="sec-nav-link flex items-center gap-2.5 px-3 py-2 rounded-md border border-transparent hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+                <span class="material-symbols-outlined text-[17px] text-muted-brown">support_agent</span>
+                <span>Help Center</span>
+              </a>
+              <a href="#legal-account" data-sec-link="legal-account" onclick="setActiveSection(&#39;legal-account&#39;)" class="sec-nav-link flex items-center gap-2.5 px-3 py-2 rounded-md border border-transparent hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+                <span class="material-symbols-outlined text-[17px] text-muted-brown">gavel</span>
+                <span>Legal &amp; Data</span>
+              </a>
+            </nav>
+          </aside>
+
+          <!-- Main Settings Sections -->
+          <div class="lg:col-span-9 flex flex-col gap-6">
+            <!-- 1. Profile Settings -->
+            <section id="profile-settings" class="scroll-mt-6 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Profile Settings</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Control how clients see your contributor identity and availability across the marketplace.</p>
+                </div>
+                <a href="../user-10-my-profile/MyProfile.html" class="px-3 py-1.5 rounded-md bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5">
+                  <span>View Public Profile</span>
+                  <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                </a>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="pf-name" class="block font-label text-label-sm text-deep-espresso mb-1">Display Name</label>
+                  <input id="pf-name" type="text" value="Divyansh Rao" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div>
+                  <label for="pf-availability" class="block font-label text-label-sm text-deep-espresso mb-1">Availability Status</label>
+                  <select id="pf-availability" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <option selected>Available for New Commissions</option>
+                    <option>Booked — Open for Next Month</option>
+                    <option>Unavailable / On Leave</option>
+                  </select>
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="pf-headline" class="block font-label text-label-sm text-deep-espresso mb-1">Professional Headline</label>
+                  <input id="pf-headline" type="text" value="Senior UI/UX Designer &amp; Frontend Architect · Fintech &amp; B2B SaaS" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div>
+                  <label for="pf-lang" class="block font-label text-label-sm text-deep-espresso mb-1">Preferred Language</label>
+                  <select id="pf-lang" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <option selected>English (India)</option>
+                    <option>English (US)</option>
+                    <option>Hindi</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="pf-tz" class="block font-label text-label-sm text-deep-espresso mb-1">Timezone</label>
+                  <select id="pf-tz" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <option selected>IST (UTC+05:30) — Bengaluru</option>
+                    <option>UTC (UTC+00:00)</option>
+                    <option>GST (UTC+04:00) — Dubai</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Marketplace Directory Visibility</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Appear in Instant Connect &amp; talent search</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Verified Earnings Badge</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Display completed project count publicly</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+              </div>
+            </section>
+
+            <!-- 2. Account & Security -->
+            <section id="account-security" class="scroll-mt-6 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="border-b border-border-beige pb-4">
+                <h2 class="font-headline text-headline-md text-deep-espresso">Account &amp; Security</h2>
+                <p class="font-body text-body-sm text-muted-brown">Protect your account credentials, two-factor authentication, and active contributor sessions.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <div class="flex items-center justify-between mb-1">
+                    <label for="sec-email" class="font-label text-label-sm text-deep-espresso">Primary Email</label>
+                    <span class="font-label text-label-sm text-success">Verified</span>
+                  </div>
+                  <input id="sec-email" type="email" value="divyansh.rao@cygenix.in" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div>
+                  <div class="flex items-center justify-between mb-1">
+                    <label for="sec-phone" class="font-label text-label-sm text-deep-espresso">Recovery Phone</label>
+                    <span class="font-label text-label-sm text-success">OTP Active</span>
+                  </div>
+                  <input id="sec-phone" type="tel" value="+91 98450 31209" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                <div>
+                  <p class="font-label text-label-sm text-deep-espresso">Account Password</p>
+                  <p class="font-body text-label-sm text-muted-brown">Last updated 42 days ago · Strong encryption enabled</p>
+                </div>
+                <button type="button" onclick="showToast(&#39;Password reset link sent to divyansh.rao@cygenix.in&#39;)" class="px-3.5 py-1.5 rounded-md bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Change Password</button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Two-Factor Authentication (2FA)</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Authenticator app required on sign-in</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Unrecognized Login Alerts</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Email &amp; SMS alert for new devices</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+              </div>
+
+              <div class="flex flex-col gap-2.5">
+                <p class="font-label text-label-sm text-deep-espresso">Active Sessions</p>
+                <div class="overflow-x-auto border border-border-beige rounded-md">
+                  <table class="w-full text-left border-collapse">
+                    <thead class="bg-soft-beige border-b border-border-beige">
+                      <tr>
+                        <th class="px-3.5 py-2 font-label text-label-sm text-deep-espresso">Device &amp; Browser</th>
+                        <th class="px-3.5 py-2 font-label text-label-sm text-deep-espresso">Location</th>
+                        <th class="px-3.5 py-2 font-label text-label-sm text-deep-espresso">Last Active</th>
+                        <th class="px-3.5 py-2 font-label text-label-sm text-deep-espresso text-right">Action</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-border-beige bg-warm-ivory font-body text-body-sm">
+                      <tr>
+                        <td class="px-3.5 py-2.5 text-deep-espresso">MacBook Pro · Chrome 132</td>
+                        <td class="px-3.5 py-2.5 text-muted-brown">Bengaluru, IN</td>
+                        <td class="px-3.5 py-2.5"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Current</span></td>
+                        <td class="px-3.5 py-2.5 text-right text-muted-brown font-label text-label-sm">Active</td>
+                      </tr>
+                      <tr id="session-iphone">
+                        <td class="px-3.5 py-2.5 text-deep-espresso">iPhone 15 · Safari iOS</td>
+                        <td class="px-3.5 py-2.5 text-muted-brown">Bengaluru, IN</td>
+                        <td class="px-3.5 py-2.5 text-muted-brown">2 hours ago</td>
+                        <td class="px-3.5 py-2.5 text-right">
+                          <button type="button" onclick="revokeSession(&#39;session-iphone&#39;)" class="font-label text-label-sm text-error hover:underline">Revoke</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </section>
+
+            <!-- 3. Notification Preferences -->
+            <section id="notification-preferences" class="scroll-mt-6 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Notification Preferences</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Choose how and when CyGenix alerts you about opportunities, milestones, and payouts.</p>
+                </div>
+                <a href="../user-11-notifications/UserNotifications.html" class="font-label text-label-sm text-primary hover:underline">Open Notifications Feed</a>
+              </div>
+
+              <div>
+                <p class="font-label text-label-sm text-deep-espresso mb-2.5">Delivery Channels</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <label class="flex items-center justify-between gap-2 p-3 rounded-md bg-warm-ivory border border-border-beige">
+                    <span class="font-label text-label-sm text-deep-espresso">Email Alerts</span>
+                    <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                  <label class="flex items-center justify-between gap-2 p-3 rounded-md bg-warm-ivory border border-border-beige">
+                    <span class="font-label text-label-sm text-deep-espresso">Browser Push</span>
+                    <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                  <label class="flex items-center justify-between gap-2 p-3 rounded-md bg-warm-ivory border border-border-beige">
+                    <span class="font-label text-label-sm text-deep-espresso">WhatsApp / SMS</span>
+                    <span class="cy-switch"><input type="checkbox"><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2.5">
+                <p class="font-label text-label-sm text-deep-espresso">Activity Categories</p>
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Instant Task Match Alerts</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Notify immediately when AI matches your skills to a brief</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Milestone Approvals &amp; Escrow Releases</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Updates when clients review deliverables or release funds</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Direct Client Messages</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Real-time alerts for proposal questions and active project chats</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+                <label class="flex items-center justify-between gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Weekly Payout &amp; Tax Statements</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Summary of settled withdrawals and TDS certificates</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+              </div>
+            </section>
+
+            <!-- 4. Earnings & Payout Settings -->
+            <section id="earnings-payouts" class="scroll-mt-6 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Earnings &amp; Payout Settings</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Configure your default withdrawal destination, auto-payout threshold, and tax compliance details.</p>
+                </div>
+                <a href="../user-09-earnings-wallet/EarningsWallet.html" class="px-3 py-1.5 rounded-md bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5">
+                  <span>Open Wallet</span>
+                  <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                </a>
+              </div>
+
+              <div class="flex flex-col gap-2.5">
+                <p class="font-label text-label-sm text-deep-espresso">Default Payout Method</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <label class="flex items-start gap-3 p-3.5 rounded-md bg-warm-ivory border border-antique-bronze cursor-pointer">
+                    <input type="radio" name="default-payout" checked class="mt-1 text-primary focus:ring-primary">
+                    <div class="min-w-0">
+                      <span class="block font-label text-label-sm text-deep-espresso">HDFC Bank · •••• 4821</span>
+                      <span class="block font-body text-label-sm text-muted-brown">NEFT / IMPS · 1–2 business days · Primary</span>
+                    </div>
+                  </label>
+                  <label class="flex items-start gap-3 p-3.5 rounded-md bg-warm-ivory border border-border-beige cursor-pointer hover:border-antique-bronze">
+                    <input type="radio" name="default-payout" class="mt-1 text-primary focus:ring-primary">
+                    <div class="min-w-0">
+                      <span class="block font-label text-label-sm text-deep-espresso">UPI · divyansh@okhdfc</span>
+                      <span class="block font-body text-label-sm text-muted-brown">Instant settlement up to ₹1,00,000/day</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center p-3.5 rounded-md bg-warm-ivory border border-border-beige">
+                <label class="flex items-center justify-between gap-3">
+                  <div>
+                    <span class="block font-label text-label-sm text-deep-espresso">Auto-Withdrawal Schedule</span>
+                    <span class="block font-body text-label-sm text-muted-brown">Automatically transfer cleared balance weekly</span>
+                  </div>
+                  <span class="cy-switch"><input type="checkbox" checked><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                </label>
+                <div>
+                  <label for="payout-threshold" class="block font-label text-label-sm text-deep-espresso mb-1">Minimum Auto-Payout Threshold</label>
+                  <select id="payout-threshold" class="w-full rounded-md border border-border-beige bg-card-surface px-3 py-1.5 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <option>₹10,000</option>
+                    <option selected>₹25,000</option>
+                    <option>₹50,000</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <div class="flex items-center justify-between mb-1">
+                    <label for="tax-pan" class="font-label text-label-sm text-deep-espresso">PAN Number (TDS Compliance)</label>
+                    <span class="font-label text-label-sm text-success">Verified</span>
+                  </div>
+                  <input id="tax-pan" type="text" value="ABCDE1234F" readonly class="w-full rounded-md border border-border-beige bg-soft-beige px-3 py-2 font-body text-body-sm text-deep-espresso">
+                </div>
+                <div>
+                  <label for="tax-gst" class="block font-label text-label-sm text-deep-espresso mb-1">GSTIN Registration</label>
+                  <input id="tax-gst" type="text" placeholder="Optional — Enter 15-digit GSTIN" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+              </div>
+            </section>
+
+            <!-- 5. Help Center -->
+            <section id="help-center" class="scroll-mt-6 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Help Center &amp; Support</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Browse contributor guides or open a direct ticket for AI QA appeals, escrow releases, or KYC.</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Last Ticket: #TKT-4092 · Resolved</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="p-3.5 rounded-md bg-warm-ivory border border-border-beige flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-[18px] text-primary">fact_check</span>
+                  <p class="font-label text-label-sm text-deep-espresso">AI Verification Appeals</p>
+                  <p class="font-body text-label-sm text-muted-brown">Request manual review for portfolio or deliverable checks.</p>
+                </div>
+                <div class="p-3.5 rounded-md bg-warm-ivory border border-border-beige flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-[18px] text-primary">lock_open</span>
+                  <p class="font-label text-label-sm text-deep-espresso">Escrow &amp; Milestone Releases</p>
+                  <p class="font-body text-label-sm text-muted-brown">48-hour auto-release rules and dispute mediation.</p>
+                </div>
+                <div class="p-3.5 rounded-md bg-warm-ivory border border-border-beige flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-[18px] text-primary">verified_user</span>
+                  <p class="font-label text-label-sm text-deep-espresso">KYC &amp; Tax Documents</p>
+                  <p class="font-body text-label-sm text-muted-brown">PAN verification, Form 16A downloads, and bank updates.</p>
+                </div>
+              </div>
+
+              <form onsubmit="submitTicket(event)" class="flex flex-col gap-3.5 pt-1">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div>
+                    <label for="sup-cat" class="block font-label text-label-sm text-deep-espresso mb-1">Topic Category</label>
+                    <select id="sup-cat" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                      <option>AI QA / Verification Appeal</option>
+                      <option>Escrow &amp; Milestone Payout</option>
+                      <option>Account &amp; KYC Verification</option>
+                      <option>Client Communication Issue</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="sup-subj" class="block font-label text-label-sm text-deep-espresso mb-1">Subject</label>
+                    <input id="sup-subj" type="text" placeholder="e.g., Milestone #2 Escrow Review" class="w-full rounded-md border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  </div>
+                </div>
+                <div>
+                  <label for="sup-msg" class="block font-label text-label-sm text-deep-espresso mb-1">Details</label>
+                  <textarea id="sup-msg" rows="3" placeholder="Describe your issue and include any project or milestone ID..." class="w-full rounded-md border border-border-beige bg-warm-ivory p-3 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <span class="font-body text-label-sm text-muted-brown">Average contributor support response: under 4 hours</span>
+                  <button type="submit" class="px-4 py-2 rounded-md bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-[16px]">send</span>
+                    <span>Submit Support Ticket</span>
+                  </button>
+                </div>
+              </form>
+            </section>
+
+            <!-- 6. Legal & Account Data -->
+            <section id="legal-account" class="scroll-mt-6 bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="border-b border-border-beige pb-4">
+                <h2 class="font-headline text-headline-md text-deep-espresso">Legal &amp; Account Data</h2>
+                <p class="font-body text-body-sm text-muted-brown">Review platform agreements, export your contributor records, or manage account status.</p>
+              </div>
+
+              <div class="divide-y divide-border-beige border border-border-beige rounded-md bg-warm-ivory">
+                <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+                  <div>
+                    <p class="font-label text-label-sm text-deep-espresso">CyGenix Terms of Service</p>
+                    <p class="font-body text-label-sm text-muted-brown">Updated January 2026 · Marketplace &amp; Escrow Rules</p>
+                  </div>
+                  <button type="button" onclick="showToast(&#39;Terms of Service summary opened.&#39;)" class="font-label text-label-sm text-primary hover:underline">Read Document</button>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+                  <div>
+                    <p class="font-label text-label-sm text-deep-espresso">Freelancer Contributor Agreement</p>
+                    <p class="font-body text-label-sm text-muted-brown">IP ownership, NDA standards, and AI template licensing</p>
+                  </div>
+                  <button type="button" onclick="showToast(&#39;Contributor Agreement summary opened.&#39;)" class="font-label text-label-sm text-primary hover:underline">Read Document</button>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
+                  <div>
+                    <p class="font-label text-label-sm text-deep-espresso">Privacy &amp; Data Protection Policy</p>
+                    <p class="font-body text-label-sm text-muted-brown">DPDP Act compliance and verification data retention</p>
+                  </div>
+                  <button type="button" onclick="showToast(&#39;Privacy Policy summary opened.&#39;)" class="font-label text-label-sm text-primary hover:underline">Read Document</button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 p-4 rounded-md bg-warm-ivory border border-border-beige">
+                <div>
+                  <p class="font-label text-label-sm text-deep-espresso">Export Contributor Data Archive</p>
+                  <p class="font-body text-label-sm text-muted-brown">Download your proposals, invoices, and portfolio history in JSON &amp; PDF.</p>
+                </div>
+                <button type="button" onclick="showToast(&#39;Data archive export queued. Download link will arrive by email.&#39;)" class="px-3.5 py-2 rounded-md bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Request Export</button>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 p-4 rounded-md bg-error-container/60 border border-border-beige">
+                <div>
+                  <p class="font-label text-label-sm text-on-error-container">Deactivate Contributor Account</p>
+                  <p class="font-body text-label-sm text-deep-espresso">Temporarily pause your profile or permanently close your account after settling active escrow.</p>
+                </div>
+                <button type="button" onclick="showToast(&#39;Account deactivation requires zero active escrow milestones.&#39;)" class="px-3.5 py-2 rounded-md bg-error-container border border-error/30 font-label text-label-sm text-on-error-container hover:opacity-90">Deactivate Account</button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function showToast(message) {
+      var toast = document.getElementById('settings-toast');
+      var msg = document.getElementById('settings-toast-msg');
+      msg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+    }
+
+    function saveSettings() {
+      showToast('All freelancer preferences saved.');
+    }
+
+    function setActiveSection(id) {
+      document.querySelectorAll('.sec-nav-link').forEach(function(link) {
+        var isMatch = link.getAttribute('data-sec-link') === id;
+        link.classList.toggle('bg-warm-ivory', isMatch);
+        link.classList.toggle('border-antique-bronze', isMatch);
+        link.classList.toggle('font-label', isMatch);
+        link.classList.toggle('border-transparent', !isMatch);
+        link.classList.toggle('font-body', !isMatch);
+        var icon = link.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.toggle('text-primary', isMatch);
+          icon.classList.toggle('text-muted-brown', !isMatch);
+        }
+      });
+    }
+
+    function revokeSession(rowId) {
+      var row = document.getElementById(rowId);
+      if (row) {
+        row.remove();
+        showToast('Session revoked and signed out remotely.');
+      }
+    }
+
+    function submitTicket(e) {
+      e.preventDefault();
+      var subj = document.getElementById('sup-subj');
+      var title = subj && subj.value.trim() ? subj.value.trim() : 'Support Request';
+      showToast('Ticket submitted for "' + title + '". Reference #TKT-4108.');
+      if (subj) subj.value = '';
+      var msg = document.getElementById('sup-msg');
+      if (msg) msg.value = '';
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>06. My Work — CyGenix Mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body { background-color: #F5F0E7; color: #38251B; font-family: 'Inter', sans-serif; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(216, 195, 165, 0.28) 0px, transparent 55%),
+        radial-gradient(at 85% 90%, rgba(167, 123, 80, 0.14) 0px, transparent 55%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body min-h-[884px] flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile Top Toolbar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2 min-w-0">
+      <a href="../user-01-dash-mobile/FreelancerHomeMobile.html" aria-label="Back" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso shrink-0 hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"></path></svg>
+      </a>
+      <div class="w-8 h-8 rounded-md bg-deep-espresso flex items-center justify-center shadow-sm shrink-0">
+        <svg class="w-4 h-4 text-warm-ivory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+      </div>
+      <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight truncate">CyGenix</span>
+    </div>
+    <a href="../user-09-wallet-mobile/EarningsWalletMobile.html" class="h-9 inline-flex items-center gap-1.5 px-3 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-label-sm font-semibold shrink-0">
+      <span class="tabular-nums">260 Cr</span>
+    </a>
+  </header>
+
+  <main class="flex-1 px-5 pt-6 pb-8 space-y-6">
+    <div>
+      <h1 class="font-display text-display-lg-mobile text-deep-espresso">My Work</h1>
+      <p class="text-body-sm text-deep-espresso/80 mt-0.5">Active milestones, booked work, and completed history.</p>
+    </div>
+
+    <!-- Summary Grid -->
+    <section class="grid grid-cols-2 gap-3.5">
+      <div class="bg-card-surface border border-border-beige rounded-md p-4">
+        <span class="text-label-sm text-muted-brown">Active Projects</span>
+        <p class="text-metric-lg text-deep-espresso font-semibold tabular-nums mt-1">2</p>
+        <p class="text-label-sm text-primary font-semibold mt-0.5">345 Cr in progress</p>
+      </div>
+      <div class="bg-card-surface border border-border-beige rounded-md p-4">
+        <span class="text-label-sm text-muted-brown">Completed</span>
+        <p class="text-metric-lg text-deep-espresso font-semibold tabular-nums mt-1">34</p>
+        <p class="text-label-sm text-success font-semibold mt-0.5">100% on-time</p>
+      </div>
+    </section>
+
+    <!-- Active Projects -->
+    <section class="space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display text-headline-sm text-deep-espresso font-bold">Active Projects</h2>
+        <span class="text-label-sm text-muted-brown font-semibold">2 Active</span>
+      </div>
+
+      <!-- Active Project 1 -->
+      <article class="bg-card-surface border border-antique-bronze rounded-md p-4 space-y-3.5 shadow-sm">
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container text-label-sm font-semibold">ACTIVE PROJECT</span>
+          <span class="text-label-sm text-muted-brown">Due 12 Dec</span>
+        </div>
+        <div>
+          <h3 class="font-display text-title-md text-deep-espresso font-bold">Tally Sync UI Prototype · Apex Freight</h3>
+          <p class="text-body-sm text-deep-espresso/80 mt-1 tabular-nums">280 Credits · 2 of 3 Milestones Approved</p>
+        </div>
+        <div>
+          <div class="flex justify-between text-label-sm mb-1"><span>Progress</span><span class="font-semibold tabular-nums">67%</span></div>
+          <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 67%;"></div></div>
+        </div>
+        <div class="space-y-2">
+          <div class="p-2.5 rounded bg-warm-ivory border border-border-beige flex justify-between text-label-sm">
+            <span>1. Wireframes</span><span class="text-success font-semibold">Paid · 90 Cr</span>
+          </div>
+          <div class="p-2.5 rounded bg-warm-ivory border border-border-beige flex justify-between text-label-sm">
+            <span>2. XML Mapping UI</span><span class="text-success font-semibold">Paid · 100 Cr</span>
+          </div>
+          <div class="p-2.5 rounded bg-primary-container/40 border border-antique-bronze flex justify-between text-label-sm">
+            <span class="font-semibold">3. Final Handoff</span><span class="text-primary font-semibold">In Progress · 90 Cr</span>
+          </div>
+        </div>
+        <div class="flex gap-2">
+          <a href="../user-02-msg-mobile/MessagingCentreMobile.html" class="flex-1 h-10 rounded-md bg-warm-ivory border border-border-beige text-deep-espresso text-label-sm font-semibold flex items-center justify-center">Client Chat</a>
+          <button type="button" class="flex-1 h-10 rounded-md bg-primary text-on-primary text-label-sm font-semibold">Submit Deliverable</button>
+        </div>
+      </article>
+
+      <!-- Active Project 2 -->
+      <article class="bg-card-surface border border-border-beige rounded-md p-4 space-y-3 shadow-sm">
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container text-label-sm font-semibold">INSTANT TASK</span>
+          <span class="text-label-sm text-muted-brown tabular-nums">01h 45m left</span>
+        </div>
+        <div>
+          <h3 class="font-display text-title-md text-deep-espresso font-bold">LinkedIn Carousel Banners · TechNova</h3>
+          <p class="text-body-sm text-deep-espresso/80 mt-1 tabular-nums">65 Credits · 2 of 3 slides uploaded</p>
+        </div>
+        <button type="button" class="w-full h-10 rounded-md bg-primary text-on-primary text-label-sm font-semibold">Run AI Pre-Check</button>
+      </article>
+    </section>
+
+    <!-- Completed Work History -->
+    <section class="space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display text-headline-sm text-deep-espresso font-bold">Completed History</h2>
+        <a href="../user-09-wallet-mobile/EarningsWalletMobile.html" class="text-label-sm font-semibold text-primary hover:underline">Ledger →</a>
+      </div>
+      <div class="bg-card-surface border border-border-beige rounded-md divide-y divide-border-beige shadow-sm">
+        <div class="p-4 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <p class="text-label-md font-semibold text-deep-espresso truncate">Landing Page UX Audit</p>
+            <p class="text-label-sm text-muted-brown truncate">Meridian Logistics · 01 Dec · ★ 5.0</p>
+          </div>
+          <span class="font-metric text-label-md font-semibold text-success shrink-0 tabular-nums">+45 Cr</span>
+        </div>
+        <div class="p-4 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <p class="text-label-md font-semibold text-deep-espresso truncate">B2B Supplier Portal Redesign</p>
+            <p class="text-label-sm text-muted-brown truncate">Kaveri Retail · 24 Nov · ★ 5.0</p>
+          </div>
+          <span class="font-metric text-label-md font-semibold text-success shrink-0 tabular-nums">+610 Cr</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar -->
+  <nav aria-label="Primary Bottom Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../user-01-dash-mobile/FreelancerHomeMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l9-9 9 9M5 10v10a1 1 0 001 1h3m10-11v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1"></path></svg>
+      <span class="text-label-sm font-medium">Home</span>
+    </a>
+    <a href="../user-04-explore-mobile/ExploreOppMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+      <span class="text-label-sm font-medium">Explore</span>
+    </a>
+    <a href="MyWorkMobile.html" aria-current="page" class="flex flex-col items-center justify-center py-1.5 rounded-md bg-primary-container text-on-primary-container">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path stroke-linecap="round" stroke-linejoin="round" d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"></path></svg>
+      <span class="text-label-sm font-semibold">My Work</span>
+    </a>
+    <a href="../user-09-wallet-mobile/EarningsWalletMobile.html" class="flex flex-col items-center justify-center py-1.5 rounded-md text-muted-brown hover:text-deep-espresso">
+      <svg class="w-5 h-5 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7V4a1 1 0 00-1-1H5a2 2 0 000 4h15a1 1 0 011 1v4h-3a2 2 0 000 4h3a1 1 0 001-1v-2a1 1 0 00-1-1"></path><path stroke-linecap="round" stroke-linejoin="round" d="M3 5v14a2 2 0 002 2h15a1 1 0 001-1v-4"></path></svg>
+      <span class="text-label-sm font-medium">Wallet</span>
+    </a>
+  </nav>
+
+
+
+</body></html>

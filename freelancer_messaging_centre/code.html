@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02. Freelancer Messaging Centre — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Home</a>
+    </header>
+
+    <!-- LEFT TALENT SIDEBAR -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div>
+            <span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span>
+            <span class="font-label text-label-sm text-deep-espresso">Talent Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Home</span>
+          </a>
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html#opportunities-feed" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">explore</span><span>Explore Opportunities</span>
+          </a>
+          <a href="../contributor-work-hub/ContributorWorkHub.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">fact_check</span><span>My Applications</span>
+          </a>
+          <a href="../contributor-work-hub/ContributorWorkHub.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Work</span>
+          </a>
+          <a href="MessagingCentre.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">chat_bubble</span><span>Messages</span>
+          </a>
+          <a href="../contributor-dashboard/ContributorDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">account_balance_wallet</span><span>Earnings &amp; Wallet</span>
+          </a>
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html#profile-overview" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">person</span><span>My Profile</span>
+          </a>
+          <a href="../shared-disputes-support/DisputesSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige flex flex-col gap-2.5">
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1">
+            <p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p>
+          </div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN MESSAGING SHELL -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Header -->
+      <header class="px-4 sm:px-8 py-4 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-display text-display-lg-mobile sm:text-headline-lg text-deep-espresso">Messaging Centre</h1>
+          <p class="font-body text-body-sm text-deep-espresso">Direct conversations with verified businesses across tasks, projects, and contracts.</p>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span>Real-Time Connected</span>
+          </span>
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="px-3.5 py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">← Back to Feed</a>
+        </div>
+      </header>
+
+      <!-- TWO-PANE INSTAGRAM DM STYLE MESSAGING WORKSPACE -->
+      <main class="flex-1 px-4 sm:px-8 py-5 max-w-7xl mx-auto w-full flex flex-col">
+        <div class="bg-card-surface border border-border-beige rounded-md shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 min-h-[640px]">
+
+          <!-- LEFT PANEL: Active Conversations with Businesses -->
+          <section class="md:col-span-5 lg:col-span-4 border-b md:border-b-0 md:border-r border-border-beige flex flex-col bg-card-surface">
+            <div class="p-4 border-b border-border-beige flex flex-col gap-3">
+              <div class="relative">
+                <span class="material-symbols-outlined text-[17px] text-muted-brown absolute left-3 top-1/2 -translate-y-1/2">search</span>
+                <input id="u-msg-search" type="search" oninput="filterUserThreads()" placeholder="Search business conversations..." aria-label="Search conversations" class="w-full rounded-full border border-border-beige bg-warm-ivory pl-9 pr-3 py-1.5 font-body text-body-sm text-deep-espresso">
+              </div>
+              <div class="flex gap-1.5">
+                <button type="button" onclick="filterUserCategory(&#39;all&#39;, this)" class="u-tab px-3 py-1 rounded bg-primary text-on-primary font-label text-label-sm">All (4)</button>
+                <button type="button" onclick="filterUserCategory(&#39;unread&#39;, this)" class="u-tab px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Unread (2)</button>
+                <button type="button" onclick="filterUserCategory(&#39;archived&#39;, this)" class="u-tab px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Archived</button>
+              </div>
+            </div>
+
+            <!-- Thread List -->
+            <div id="u-thread-list" class="divide-y divide-border-beige flex-1 overflow-y-auto">
+              <button type="button" data-cat="unread" onclick="selectUserThread(&#39;technova&#39;, &#39;TechNova Solutions&#39;, true, &#39;Active now&#39;, &#39;../../images/avatar_technova.jpg&#39;, this)" class="u-thread w-full text-left p-4 bg-soft-beige/70 hover:bg-warm-ivory flex items-start gap-3">
+                <div class="relative shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-11 h-11 rounded-full object-cover border border-border-beige">
+                  <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-success border-2 border-card-surface"></span>
+                </div>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-deep-espresso truncate">TechNova Solutions</span>
+                    <span class="font-label text-label-sm text-deep-espresso tabular-nums shrink-0">10:14 AM</span>
+                  </div>
+                  <p class="font-body text-body-sm text-deep-espresso truncate mt-0.5">Can you share the Figma link by Friday?</p>
+                  <div class="flex items-center justify-between mt-1">
+                    <span class="font-label text-label-sm text-primary">Instant Task · 65 Credits</span>
+                    <span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">2</span>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" data-cat="unread" onclick="selectUserThread(&#39;vardhan&#39;, &#39;Vardhan Cold Chain&#39;, true, &#39;Last seen 18m ago&#39;, &#39;&#39;, this)" class="u-thread w-full text-left p-4 hover:bg-warm-ivory flex items-start gap-3">
+                <span class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md shrink-0">VC</span>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-deep-espresso truncate">Vardhan Cold Chain</span>
+                    <span class="font-label text-label-sm text-muted-brown tabular-nums shrink-0">Yesterday</span>
+                  </div>
+                  <p class="font-body text-body-sm text-deep-espresso truncate mt-0.5">We reviewed your Fleet Dashboard proposal.</p>
+                  <div class="flex items-center justify-between mt-1">
+                    <span class="font-label text-label-sm text-muted-brown">Project · 420 Credits</span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" data-cat="read" onclick="selectUserThread(&#39;kaveri&#39;, &#39;Kaveri Retail Pvt. Ltd.&#39;, true, &#39;Active 1h ago&#39;, &#39;&#39;, this)" class="u-thread w-full text-left p-4 hover:bg-warm-ivory flex items-start gap-3">
+                <span class="w-11 h-11 rounded-full bg-soft-beige border border-border-beige text-deep-espresso flex items-center justify-center font-label text-label-md shrink-0">KR</span>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-deep-espresso truncate">Kaveri Retail Pvt. Ltd.</span>
+                    <span class="font-label text-label-sm text-muted-brown tabular-nums shrink-0">03 Dec</span>
+                  </div>
+                  <p class="font-body text-body-sm text-muted-brown truncate mt-0.5">Contract terms look aligned for Monday.</p>
+                  <span class="font-label text-label-sm text-muted-brown mt-1 block">Contract · 680 Credits/mo</span>
+                </div>
+              </button>
+
+              <button type="button" data-cat="read" onclick="selectUserThread(&#39;meridian&#39;, &#39;Meridian Logistics&#39;, false, &#39;Offline&#39;, &#39;&#39;, this)" class="u-thread w-full text-left p-4 hover:bg-warm-ivory flex items-start gap-3">
+                <span class="w-11 h-11 rounded-full bg-soft-beige border border-border-beige text-deep-espresso flex items-center justify-center font-label text-label-md shrink-0">ML</span>
+                <div class="flex-1 min-w-0">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-deep-espresso truncate">Meridian Logistics</span>
+                    <span class="font-label text-label-sm text-muted-brown tabular-nums shrink-0">29 Nov</span>
+                  </div>
+                  <p class="font-body text-body-sm text-muted-brown truncate mt-0.5">Thanks for the landing page UX audit!</p>
+                  <span class="font-label text-label-sm text-success mt-1 block">Completed · 45 Credits</span>
+                </div>
+              </button>
+            </div>
+
+            <!-- Empty State for Archived/No Matches -->
+            <div id="u-thread-empty" class="hidden flex-1 p-8 flex-col items-center justify-center text-center gap-2">
+              <span class="material-symbols-outlined text-[32px] text-muted-brown">forum</span>
+              <p class="font-label text-label-md text-deep-espresso">No conversations found</p>
+              <p class="font-body text-body-sm text-muted-brown">Try switching filters or clearing your search query.</p>
+            </div>
+          </section>
+
+          <!-- RIGHT PANEL: Active Chat View -->
+          <section class="md:col-span-7 lg:col-span-8 flex flex-col bg-warm-ivory/60">
+            <!-- Chat Header -->
+            <header class="px-5 py-3.5 bg-card-surface border-b border-border-beige flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <img id="u-chat-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-10 h-10 rounded-full object-cover border border-border-beige">
+                <div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <h2 id="u-chat-name" class="font-headline text-headline-sm text-deep-espresso">TechNova Solutions</h2>
+                    <span id="u-chat-badge" class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+                      <span class="material-symbols-outlined text-[13px]">verified</span><span>Verified Business</span>
+                    </span>
+                  </div>
+                  <p id="u-chat-status" class="font-body text-label-sm text-success">Active now · LinkedIn Carousel Banners (65 Credits)</p>
+                </div>
+              </div>
+              <a href="../user-01-dashboard/FreelancerHomeDashboard.html#opportunities-feed" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View Opportunity</a>
+            </header>
+
+            <!-- Chronological Scrollable Message History -->
+            <div id="u-chat-messages" class="flex-1 p-5 flex flex-col gap-3.5 overflow-y-auto">
+              <div class="self-center px-3 py-1 rounded-full bg-soft-beige font-label text-label-sm text-deep-espresso">Today · 09:40 AM</div>
+
+              <!-- Incoming Business Bubble (Soft Beige) -->
+              <div class="max-w-md self-start flex flex-col gap-1">
+                <div class="p-3.5 rounded-md bg-soft-beige border border-border-beige text-deep-espresso font-body text-body-sm">
+                  Hi Divyansh! We saw your UI/UX portfolio and matched you to our LinkedIn Carousel Banners instant task (65 Credits).
+                </div>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">09:42 AM</span>
+              </div>
+
+              <!-- Outgoing Freelancer Bubble (Antique Bronze) -->
+              <div class="max-w-md self-end flex flex-col items-end gap-1">
+                <div class="p-3.5 rounded-md bg-antique-bronze/30 border border-antique-bronze text-deep-espresso font-body text-body-sm">
+                  Thank you! I reviewed the brand guidelines and can deliver all 3 editorial slides in Warm Ivory and Deep Espresso tones.
+                </div>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">09:48 AM · Read</span>
+              </div>
+
+              <!-- Incoming Business Bubble (Soft Beige) -->
+              <div class="max-w-md self-start flex flex-col gap-1">
+                <div class="p-3.5 rounded-md bg-soft-beige border border-border-beige text-deep-espresso font-body text-body-sm">
+                  Sounds great. Can you share the Figma link by Friday? Once submitted, AI verification runs first and we approve within 3 hours.
+                </div>
+                <span class="font-label text-label-sm text-muted-brown tabular-nums">10:14 AM</span>
+              </div>
+
+              <!-- Real-Time Typing Indicator -->
+              <div class="self-start inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-card-surface border border-border-beige">
+                <span class="w-2 h-2 rounded-full bg-primary"></span>
+                <span class="font-label text-label-sm text-muted-brown">Ananya (TechNova) is online</span>
+              </div>
+            </div>
+
+            <!-- Message Input Area -->
+            <footer class="p-3 sm:p-4 bg-card-surface border-t border-border-beige flex flex-col gap-2">
+              <div class="flex items-center gap-1.5 sm:gap-2">
+                <label class="cursor-pointer w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Attach Image">
+                  <span class="material-symbols-outlined text-[18px]">image</span>
+                  <input type="file" accept="image/*" class="hidden" onchange="attachNotice(&#39;Image selected&#39;)">
+                </label>
+                <label class="cursor-pointer w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Attach File">
+                  <span class="material-symbols-outlined text-[18px]">attach_file</span>
+                  <input type="file" class="hidden" onchange="attachNotice(&#39;Document attached&#39;)">
+                </label>
+                <button type="button" onclick="attachNotice(&#39;Contract brief link inserted&#39;)" class="w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Share Contract / Milestone">
+                  <span class="material-symbols-outlined text-[18px]">description</span>
+                </button>
+                <input id="u-chat-input" type="text" placeholder="Write a message to TechNova Solutions..." aria-label="Message input" class="flex-1 min-w-0 rounded-full border border-border-beige bg-warm-ivory px-3.5 sm:px-4 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" onkeydown="if(event.key===&#39;Enter&#39;) sendUserMsg()">
+                <button type="button" onclick="sendUserMsg()" class="shrink-0 px-3.5 sm:px-4 py-2 rounded-full bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5">
+                  <span>Send</span><span class="material-symbols-outlined text-[16px]">send</span>
+                </button>
+              </div>
+            </footer>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function filterUserCategory(cat, btn) {
+      document.querySelectorAll('.u-tab').forEach(function (b) {
+        b.className = 'u-tab px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso';
+      });
+      btn.className = 'u-tab px-3 py-1 rounded bg-primary text-on-primary font-label text-label-sm';
+      var visible = 0;
+      document.querySelectorAll('#u-thread-list .u-thread').forEach(function (t) {
+        var show = cat === 'all' || t.getAttribute('data-cat') === cat;
+        t.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      document.getElementById('u-thread-list').classList.toggle('hidden', visible === 0);
+      var empty = document.getElementById('u-thread-empty');
+      empty.classList.toggle('hidden', visible > 0);
+      empty.classList.toggle('flex', visible === 0);
+    }
+
+    function filterUserThreads() {
+      var q = (document.getElementById('u-msg-search').value || '').toLowerCase();
+      var visible = 0;
+      document.querySelectorAll('#u-thread-list .u-thread').forEach(function (t) {
+        var show = !q || t.textContent.toLowerCase().indexOf(q) !== -1;
+        t.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      document.getElementById('u-thread-list').classList.toggle('hidden', visible === 0);
+      var empty = document.getElementById('u-thread-empty');
+      empty.classList.toggle('hidden', visible > 0);
+      empty.classList.toggle('flex', visible === 0);
+    }
+
+    function selectUserThread(id, name, verified, status, avatar, btn) {
+      document.getElementById('u-chat-name').textContent = name;
+      document.getElementById('u-chat-status').textContent = status;
+      document.getElementById('u-chat-badge').classList.toggle('hidden', !verified);
+      if (avatar) document.getElementById('u-chat-avatar').src = avatar;
+      document.querySelectorAll('#u-thread-list .u-thread').forEach(function (t) {
+        t.classList.remove('bg-soft-beige/70');
+      });
+      btn.classList.add('bg-soft-beige/70');
+    }
+
+    function sendUserMsg() {
+      var inp = document.getElementById('u-chat-input');
+      var txt = (inp.value || '').trim();
+      if (!txt) return;
+      var box = document.getElementById('u-chat-messages');
+      var wrap = document.createElement('div');
+      wrap.className = 'max-w-md self-end flex flex-col items-end gap-1';
+      wrap.innerHTML = '<div class="p-3.5 rounded-md bg-antique-bronze/30 border border-antique-bronze text-deep-espresso font-body text-body-sm"></div><span class="font-label text-label-sm text-muted-brown tabular-nums">Just now · Sent</span>';
+      wrap.querySelector('div').textContent = txt;
+      box.appendChild(wrap);
+      inp.value = '';
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function attachNotice(msg) {
+      var inp = document.getElementById('u-chat-input');
+      inp.value = (inp.value ? inp.value + ' ' : '') + '[' + msg + ']';
+      inp.focus();
+    }
+  </script>
+
+
+</body></html>

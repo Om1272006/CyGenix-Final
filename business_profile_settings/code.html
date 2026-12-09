@@ -1,0 +1,2127 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12a. Business Profile Settings — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    /* Toggle Switch */
+    .cy-switch { position: relative; display: inline-flex; align-items: center; cursor: pointer; }
+    .cy-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+    .cy-track { width: 40px; height: 22px; border-radius: 9999px; background-color: #D9CCBA; transition: background-color 150ms ease-out; position: relative; }
+    .cy-thumb { width: 16px; height: 16px; border-radius: 9999px; background-color: #FCFAF6; position: absolute; top: 3px; left: 3px; transition: transform 150ms ease-out; }
+    .cy-switch input:checked + .cy-track { background-color: #7D562F; }
+    .cy-switch input:checked + .cy-track .cy-thumb { transform: translateX(18px); }
+    .cy-switch input:focus-visible + .cy-track { outline: 2px solid #7D562F; outline-offset: 2px; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="mr-32 whitespace-nowrap shrink-0 px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Dashboard</a>
+    </header>
+
+    <!-- Fixed Top-Right Credit Balance Widget -->
+    <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="fixed top-2.5 right-3 sm:top-5 sm:right-6 z-40 h-9 px-3.5 rounded-full bg-card-surface border border-antique-bronze hover:border-primary shadow-sm inline-flex items-center gap-1.5 transition-colors shrink-0">
+      <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+      <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+      <span class="font-label text-label-sm text-deep-espresso">Credits</span>
+    </a>
+
+    <!-- Left Global Sidebar -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">Buy Credits<br>(240 left)</a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-shell" class="flex-1 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-5">
+      <!-- Top Search & Utility Bar (Global Shell Parity) -->
+      <div class="flex flex-wrap items-center justify-between gap-4 relative">
+        <div class="relative flex-1 max-w-md">
+          <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+          <input id="global-search" type="search" onfocus="toggleDropdown(&#39;search-dropdown&#39;, true)" aria-label="Search for solutions, contributors or categories" placeholder="Search for solutions, contributors or categories...  (Ctrl + K)" class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div id="search-dropdown" class="hidden absolute left-0 right-0 top-12 z-40 bg-card-surface border border-border-beige rounded-md p-3 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between px-2">
+              <span class="font-label text-label-sm text-muted-brown">Quick Jump</span>
+              <button type="button" onclick="toggleDropdown(&#39;search-dropdown&#39;, false)" class="font-label text-label-sm text-primary">Close</button>
+            </div>
+            <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>AI Problem Analysis Wizard</span><span class="font-label text-label-sm text-muted-brown">Page</span></a>
+            <a href="../biz-05-instant-connect/InstantConnect.html" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>Priya Sharma · Full Stack</span><span class="font-label text-label-sm text-muted-brown">Contributor</span></a>
+            <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>GST E-Way Bill &amp; Tally Sync</span><span class="font-label text-label-sm text-muted-brown">Template</span></a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3 relative sm:mr-36">
+          <button type="button" onclick="toggleDropdown(&#39;notif-dropdown&#39;)" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </button>
+
+          <!-- Notifications Popover -->
+          <div id="notif-dropdown" class="hidden absolute right-12 top-12 z-40 w-80 bg-card-surface border border-border-beige rounded-md p-4 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-deep-espresso">Notifications (3)</span>
+              <button type="button" onclick="switchSection(&#39;notifications&#39;); toggleDropdown(&#39;notif-dropdown&#39;, false)" class="font-label text-label-sm text-primary hover:underline">Preferences</button>
+            </div>
+            <div class="divide-y divide-border-beige text-body-sm">
+              <a href="../biz-09-my-requirements/MyRequirements.html" class="block py-2 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">New Proposal Received</p>
+                <p class="text-label-sm text-muted-brown">Priya Sharma · 180 Credits · 18m ago</p>
+              </a>
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="block py-2 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">Milestone Approved — 85 Credits</p>
+                <p class="text-label-sm text-muted-brown">Tally XML Bridge · 2h ago</p>
+              </a>
+            </div>
+          </div>
+
+          <button type="button" onclick="toggleDropdown(&#39;account-dropdown&#39;)" aria-label="TechNova account menu" class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</button>
+
+          <!-- Account Menu Dropdown -->
+          <div id="account-dropdown" class="hidden absolute right-0 top-12 z-40 w-56 bg-card-surface border border-border-beige rounded-md p-2 shadow-sm flex flex-col gap-1">
+            <div class="px-3 py-2 border-b border-border-beige">
+              <p class="font-label text-label-sm text-deep-espresso">TechNova Solutions</p>
+              <p class="font-body text-label-sm text-muted-brown">240 Credits · Verified</p>
+            </div>
+            <button type="button" onclick="switchSection(&#39;business-profile&#39;); toggleDropdown(&#39;account-dropdown&#39;, false)" class="text-left px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Business Profile</button>
+            <button type="button" onclick="switchSection(&#39;account-settings&#39;); toggleDropdown(&#39;account-dropdown&#39;, false)" class="text-left px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Account Settings</button>
+            <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Credits &amp; Billing</a>
+            <a href="../01-04-login/Login.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-label text-label-sm text-error">Sign Out</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- A. Settings Page Header -->
+      <section class="bg-card-surface border border-border-beige rounded-md p-5 sm:p-6 flex flex-col gap-4 shadow-sm">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div class="flex flex-col gap-1 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Settings &amp; Support</h1>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[14px]">verified</span>
+                <span>Account Active</span>
+              </span>
+            </div>
+            <p class="font-body text-body-md text-muted-brown text-pretty">Manage your business account, preferences, security and get assistance whenever you need it.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button type="button" onclick="switchSection(&#39;help-support&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-primary">help</span>
+              <span>Help Center</span>
+            </button>
+            <div id="unsaved-header-actions" class="hidden items-center gap-2">
+              <button type="button" onclick="cancelUnsavedChanges()" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Cancel</button>
+              <button type="button" onclick="saveCurrentChanges()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]">save</span>
+                <span>Save Changes</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Search Settings + Feedback Banner -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-border-beige">
+          <div class="relative flex-1 min-w-[240px] max-w-md">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown absolute left-3 top-1/2 -translate-y-1/2">manage_search</span>
+            <input id="settings-search" type="search" oninput="filterSettingsNav(this.value)" aria-label="Search settings sections and options" placeholder="Search settings (e.g., GSTIN, 2FA, Slack, Tickets)..." class="w-full rounded border border-border-beige bg-warm-ivory pl-9 pr-3 py-1.5 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+          <div id="status-toast" class="hidden px-3 py-1.5 rounded bg-success-container text-on-success-container font-label text-label-sm items-center gap-1.5" role="status">
+            <span class="material-symbols-outlined text-[15px]">check_circle</span>
+            <span id="status-toast-text">Changes saved.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workspace Split: B. Secondary Settings Nav + C. Main Content Panel -->
+      <div class="flex flex-col lg:flex-row gap-5 items-start">
+        <!-- B. Settings Navigation Sidebar (12 Sections) -->
+        <aside class="w-full lg:w-72 shrink-0 bg-card-surface border border-border-beige rounded-md p-3 flex flex-col gap-1 shadow-sm" aria-label="Settings Categories">
+          <a href="../biz-12a-business-profile/BusinessProfileSettings.html" data-sec="business-profile" aria-current="true" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded bg-soft-beige border border-border-beige font-label text-label-md text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-primary shrink-0">storefront</span><span>Business Profile</span>
+          </a>
+          <a href="../biz-12b-account-settings/AccountSettings.html" data-sec="account-settings" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">person</span><span>Account Settings</span>
+          </a>
+          <a href="../biz-12c-team-members/TeamMembersManagement.html" data-sec="team-members" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">groups</span><span>Team &amp; Members</span>
+          </a>
+          <a href="../biz-12d-security-privacy/SecurityPrivacy.html" data-sec="security-privacy" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">shield</span><span>Security &amp; Privacy</span>
+          </a>
+          <a href="../biz-12e-notification-preferences/NotificationPreferences.html" data-sec="notifications" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">notifications_active</span><span>Notification Preferences</span>
+          </a>
+          <a href="../biz-12f-credits-payment/CreditsPaymentSettings.html" data-sec="credits-payment" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">account_balance_wallet</span><span>Credits &amp; Payment Settings</span>
+          </a>
+          <a href="../biz-12g-invoices-tax/InvoicesTaxDetails.html" data-sec="invoices-tax" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">receipt_long</span><span>Invoices &amp; Tax Details</span>
+          </a>
+          <a href="../biz-12h-integrations/IntegrationsConnectedApps.html" data-sec="integrations" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">extension</span><span>Integrations &amp; Connected Apps</span>
+          </a>
+          <a href="../biz-12i-ai-preferences/AIPreferences.html" data-sec="ai-preferences" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">auto_awesome</span><span>AI Preferences</span>
+          </a>
+          <a href="../biz-12j-language-appearance/LanguageAppearance.html" data-sec="language-appearance" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">palette</span><span>Language &amp; Appearance</span>
+          </a>
+          <a href="../biz-12k-help-support/HelpCenterSupport.html" data-sec="help-support" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">support_agent</span><span>Help Center &amp; Support</span>
+          </a>
+          <a href="../biz-12l-legal-account/LegalAccountManagement.html" data-sec="legal-account" class="sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[17px] text-muted-brown shrink-0">gavel</span><span>Legal &amp; Account Management</span>
+          </a>
+        </aside>
+
+        <!-- C. Main Content Panel -->
+        <div id="settings-panels" class="flex-1 min-w-0 w-full flex flex-col gap-5">
+
+          <!-- SECTION 01: BUSINESS PROFILE (Default Active) -->
+          <section id="sec-business-profile" class="sec-panel flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Business Profile</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Manage the public identity, contact directory, and verification status of TechNova Solutions.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-profile-preview&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-[16px]">visibility</span><span>Preview Business Profile</span>
+                  </button>
+                  <button type="button" id="btn-edit-bp" onclick="toggleBusinessEdit()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-[16px]">edit</span><span>Edit Profile</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Media Uploads -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-4 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Logo" class="w-12 h-12 rounded-md object-cover border border-border-beige">
+                    <div>
+                      <p class="font-label text-label-md text-deep-espresso">Business Logo</p>
+                      <p class="font-body text-label-sm text-muted-brown">PNG or JPG, min 400×400px</p>
+                    </div>
+                  </div>
+                  <label class="cursor-pointer px-3 py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">
+                    Upload Logo
+                    <input type="file" accept="image/*" class="hidden" onchange="handleFilePick(this, &#39;Business logo selected (demo preview)&#39;)">
+                  </label>
+                </div>
+                <div class="p-4 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Cover Image</p>
+                    <p class="font-body text-label-sm text-muted-brown">Recommended 1200×320px banner</p>
+                  </div>
+                  <label class="cursor-pointer px-3 py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">
+                    Upload Cover
+                    <input type="file" accept="image/*" class="hidden" onchange="handleFilePick(this, &#39;Cover banner selected (demo preview)&#39;)">
+                  </label>
+                </div>
+              </div>
+
+              <!-- Business Identity Fields -->
+              <div class="flex flex-col gap-3">
+                <h3 class="font-label text-label-lg text-deep-espresso">Business Identity</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="sm:col-span-2">
+                    <label for="bp-name" class="block font-label text-label-md text-deep-espresso mb-1">Business Name</label>
+                    <input id="bp-name" type="text" value="TechNova Solutions Pvt. Ltd." disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" oninput="markDirty()">
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="bp-desc" class="block font-label text-label-md text-deep-espresso mb-1">Business Description</label>
+                    <textarea id="bp-desc" rows="2" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory p-3 font-body text-body-sm text-deep-espresso disabled:opacity-80 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" oninput="markDirty()">B2B supply chain automation, Tally Prime ERP integrations, and enterprise workflow consulting for Indian SMEs.</textarea>
+                  </div>
+                  <div>
+                    <label for="bp-ind" class="block font-label text-label-md text-deep-espresso mb-1">Industry</label>
+                    <select id="bp-ind" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" onchange="markDirty()">
+                      <option>SaaS &amp; Enterprise IT</option><option>Manufacturing</option><option>Cold Chain &amp; Logistics</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="bp-cat" class="block font-label text-label-md text-deep-espresso mb-1">Business Category</label>
+                    <select id="bp-cat" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" onchange="markDirty()">
+                      <option>Software &amp; Automation</option><option>Finance &amp; Compliance</option><option>Digital Operations</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="bp-subcat" class="block font-label text-label-md text-deep-espresso mb-1">Business Subcategory</label>
+                    <input id="bp-subcat" type="text" value="ERP &amp; GST Workflow Systems" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-type" class="block font-label text-label-md text-deep-espresso mb-1">Business Type</label>
+                    <select id="bp-type" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" onchange="markDirty()">
+                      <option>MSME</option><option>Startup</option><option>Enterprise</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="bp-year" class="block font-label text-label-md text-deep-espresso mb-1">Year of Establishment</label>
+                    <input id="bp-year" type="number" value="2019" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-size" class="block font-label text-label-md text-deep-espresso mb-1">Company Size</label>
+                    <select id="bp-size" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" onchange="markDirty()">
+                      <option>25–50 Employees</option><option>1–25 Employees</option><option>51–200 Employees</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="bp-web" class="block font-label text-label-md text-deep-espresso mb-1">Website URL</label>
+                    <input id="bp-web" type="url" value="https://technova.in" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-social" class="block font-label text-label-md text-deep-espresso mb-1">Social Media Links</label>
+                    <input id="bp-social" type="url" value="https://linkedin.com/company/technova-in" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Contact Information -->
+              <div class="flex flex-col gap-3 pt-4 border-t border-border-beige">
+                <h3 class="font-label text-label-lg text-deep-espresso">Contact Information</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="bp-email" class="block font-label text-label-md text-deep-espresso mb-1">Official Business Email</label>
+                    <input id="bp-email" type="email" value="ops@technova.in" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-phone" class="block font-label text-label-md text-deep-espresso mb-1">Primary Phone Number</label>
+                    <input id="bp-phone" type="tel" value="+91 20 4812 9900" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-altphone" class="block font-label text-label-md text-deep-espresso mb-1">Alternate Phone Number</label>
+                    <input id="bp-altphone" type="tel" value="+91 98230 44120" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-addr" class="block font-label text-label-md text-deep-espresso mb-1">Business Address</label>
+                    <input id="bp-addr" type="text" value="Level 4, Baner Biz Park, Baner Road" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-city" class="block font-label text-label-md text-deep-espresso mb-1">City</label>
+                    <input id="bp-city" type="text" value="Pune" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-state" class="block font-label text-label-md text-deep-espresso mb-1">State</label>
+                    <input id="bp-state" type="text" value="Maharashtra" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-country" class="block font-label text-label-md text-deep-espresso mb-1">Country</label>
+                    <input id="bp-country" type="text" value="India" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="bp-pin" class="block font-label text-label-md text-deep-espresso mb-1">PIN Code</label>
+                    <input id="bp-pin" type="text" value="411045" disabled class="bp-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums disabled:opacity-80" oninput="markDirty()">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Verification Block -->
+              <div class="flex flex-col gap-4 pt-4 border-t border-border-beige">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <h3 class="font-label text-label-lg text-deep-espresso">Business Verification</h3>
+                    <p class="font-body text-body-sm text-muted-brown">AI initial document check completed; final compliance sign-off is pending manual review.</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Pending Manual Review</span>
+                    <span class="px-2.5 py-1 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Badge: Preview Only</span>
+                  </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <label class="cursor-pointer p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-deep-espresso">Registration Docs</span>
+                    <span class="material-symbols-outlined text-[18px] text-primary">upload_file</span>
+                    <input type="file" class="hidden" onchange="handleFilePick(this, &#39;Registration document queued&#39;)">
+                  </label>
+                  <label class="cursor-pointer p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-deep-espresso">GST Certificate</span>
+                    <span class="material-symbols-outlined text-[18px] text-primary">upload_file</span>
+                    <input type="file" class="hidden" onchange="handleFilePick(this, &#39;GST certificate queued&#39;)">
+                  </label>
+                  <label class="cursor-pointer p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-deep-espresso">Company Docs</span>
+                    <span class="material-symbols-outlined text-[18px] text-primary">upload_file</span>
+                    <input type="file" class="hidden" onchange="handleFilePick(this, &#39;Company document queued&#39;)">
+                  </label>
+                </div>
+                <div class="flex flex-wrap justify-between items-center gap-3">
+                  <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="openModal(&#39;modal-verification-submit&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Submit for Verification</button>
+                    <button type="button" onclick="openModal(&#39;modal-verification-status&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">View Verification Status</button>
+                  </div>
+                  <button type="button" onclick="saveCurrentChanges()" class="px-5 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Save Changes</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 02: ACCOUNT SETTINGS -->
+          <section id="sec-account-settings" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Account Settings</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Manage the business owner&#39;s personal profile, credentials, and login preferences.</p>
+                </div>
+                <button type="button" onclick="toggleAccountEdit()" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Edit Personal Information</button>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-4 p-4 rounded bg-warm-ivory border border-border-beige">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Ananya Kulkarni" class="w-14 h-14 rounded-full object-cover border border-border-beige">
+                <div class="flex-1 min-w-0">
+                  <p class="font-label text-label-lg text-deep-espresso">Ananya Kulkarni</p>
+                  <p class="font-body text-body-sm text-muted-brown">Founder &amp; Managing Director · Owner Account</p>
+                </div>
+                <label class="cursor-pointer px-3.5 py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">
+                  Change Picture
+                  <input type="file" accept="image/*" class="hidden" onchange="handleFilePick(this, &#39;Profile picture updated (demo)&#39;)">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="ac-name" class="block font-label text-label-md text-deep-espresso mb-1">Full Name</label>
+                  <input id="ac-name" type="text" value="Ananya Kulkarni" disabled class="ac-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="ac-role" class="block font-label text-label-md text-deep-espresso mb-1">Designation</label>
+                  <input id="ac-role" type="text" value="Founder &amp; Managing Director" disabled class="ac-field w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso disabled:opacity-80" oninput="markDirty()">
+                </div>
+                <div>
+                  <label class="block font-label text-label-md text-deep-espresso mb-1">Personal Email</label>
+                  <div class="flex gap-2">
+                    <input type="email" value="ananya@technova.in" readonly class="flex-1 rounded border border-border-beige bg-soft-beige px-3.5 py-2 font-body text-body-sm text-deep-espresso">
+                    <button type="button" onclick="openModal(&#39;modal-change-email&#39;)" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso whitespace-nowrap">Change Email</button>
+                  </div>
+                </div>
+                <div>
+                  <label class="block font-label text-label-md text-deep-espresso mb-1">Mobile Number</label>
+                  <div class="flex gap-2">
+                    <input type="tel" value="+91 98230 11840" readonly class="flex-1 rounded border border-border-beige bg-soft-beige px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums">
+                    <button type="button" onclick="openModal(&#39;modal-change-mobile&#39;)" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso whitespace-nowrap">Change Mobile</button>
+                  </div>
+                </div>
+                <div>
+                  <label for="ac-contact" class="block font-label text-label-md text-deep-espresso mb-1">Preferred Contact Method</label>
+                  <select id="ac-contact" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso" onchange="markDirty()">
+                    <option>Email + WhatsApp Alerts</option><option>Email Only</option><option>Phone Call</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ac-lang" class="block font-label text-label-md text-deep-espresso mb-1">Account Language</label>
+                  <select id="ac-lang" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso" onchange="markDirty()">
+                    <option>English (India)</option><option>Hindi (हिन्दी)</option>
+                  </select>
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="ac-tz" class="block font-label text-label-md text-deep-espresso mb-1">Time Zone</label>
+                  <select id="ac-tz" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso" onchange="markDirty()">
+                    <option>(UTC+05:30) Asia/Kolkata — Indian Standard Time</option>
+                    <option>(UTC+00:00) Europe/London — GMT</option>
+                    <option>(UTC-08:00) America/Los_Angeles — PST</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-border-beige flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-change-password&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Change Password</button>
+                  <button type="button" onclick="openModal(&#39;modal-login-prefs&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Manage Login Preferences</button>
+                  <button type="button" onclick="openModal(&#39;modal-logout-all&#39;)" class="px-4 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm">Logout From All Devices</button>
+                </div>
+                <button type="button" onclick="saveCurrentChanges()" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save Changes</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 03: TEAM & MEMBERS -->
+          <section id="sec-team-members" class="sec-panel hidden flex flex-col gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-card-surface border border-border-beige rounded-md p-4">
+                <span class="font-label text-label-sm text-muted-brown">Total Team Members</span>
+                <p class="font-metric text-metric-lg text-deep-espresso tabular-nums">5</p>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-4">
+                <span class="font-label text-label-sm text-muted-brown">Active Members</span>
+                <p class="font-metric text-metric-lg text-success tabular-nums">4</p>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-4">
+                <span class="font-label text-label-sm text-muted-brown">Pending Invitations</span>
+                <p class="font-metric text-metric-lg text-warning tabular-nums">1</p>
+              </div>
+            </div>
+
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Team &amp; Members</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Role-based access controls protect financial, credit, and ownership settings.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-pending-invites&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Pending Invitations (1)</button>
+                  <button type="button" onclick="openModal(&#39;modal-team-logs&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Team Activity Logs</button>
+                  <button type="button" onclick="openModal(&#39;modal-transfer-ownership&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Transfer Ownership</button>
+                  <button type="button" onclick="openModal(&#39;modal-invite-member&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">+ Invite Team Member</button>
+                </div>
+              </div>
+
+              <!-- Search & Filters -->
+              <div class="flex flex-wrap gap-3">
+                <input id="team-search" type="search" oninput="filterTeamTable()" placeholder="Search members by name or email..." aria-label="Search team members" class="flex-1 min-w-[200px] rounded border border-border-beige bg-warm-ivory px-3.5 py-1.5 font-body text-body-sm text-deep-espresso">
+                <select id="team-role-filter" onchange="filterTeamTable()" aria-label="Filter by role" class="rounded border border-border-beige bg-warm-ivory px-3 py-1.5 font-body text-body-sm text-deep-espresso">
+                  <option value="all">All Roles</option>
+                  <option value="Owner">Owner</option>
+                  <option value="Admin">Admin</option>
+                  <option value="Finance Manager">Finance Manager</option>
+                  <option value="Project Manager">Project Manager</option>
+                  <option value="Marketing Manager">Marketing Manager</option>
+                  <option value="Viewer">Viewer</option>
+                </select>
+                <select id="team-status-filter" onchange="filterTeamTable()" aria-label="Filter by status" class="rounded border border-border-beige bg-warm-ivory px-3 py-1.5 font-body text-body-sm text-deep-espresso">
+                  <option value="all">All Statuses</option>
+                  <option value="Active">Active</option>
+                  <option value="Pending">Pending</option>
+                </select>
+              </div>
+
+              <!-- Member Table -->
+              <div class="overflow-x-auto border border-border-beige rounded-md">
+                <table class="w-full text-left border-collapse">
+                  <thead class="bg-soft-beige border-b border-border-beige">
+                    <tr>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso">Member Name</th>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso">Email</th>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso">Designation</th>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso">Assigned Role</th>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso">Account Status</th>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso">Last Active</th>
+                      <th class="px-4 py-2.5 font-label text-label-sm text-deep-espresso text-right">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="team-tbody" class="divide-y divide-border-beige text-body-sm">
+                    <tr class="team-row hover:bg-warm-ivory" data-role="Owner" data-status="Active">
+                      <td class="px-4 py-3 font-label text-deep-espresso"><button type="button" onclick="openMemberDrawer(&#39;Ananya Kulkarni&#39;, &#39;ananya@technova.in&#39;, &#39;Founder &amp; MD&#39;, &#39;Owner&#39;)" class="hover:underline text-left">Ananya Kulkarni</button></td>
+                      <td class="px-4 py-3 text-muted-brown">ananya@technova.in</td>
+                      <td class="px-4 py-3">Founder &amp; MD</td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Owner</span></td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Active</span></td>
+                      <td class="px-4 py-3 text-muted-brown tabular-nums">Just now</td>
+                      <td class="px-4 py-3 text-right whitespace-nowrap"><span class="font-label text-label-sm text-muted-brown">Primary Owner</span></td>
+                    </tr>
+                    <tr class="team-row hover:bg-warm-ivory" data-role="Admin" data-status="Active">
+                      <td class="px-4 py-3 font-label text-deep-espresso"><button type="button" onclick="openMemberDrawer(&#39;Vikram Joshi&#39;, &#39;vikram@technova.in&#39;, &#39;Operations Lead&#39;, &#39;Admin&#39;)" class="hover:underline text-left">Vikram Joshi</button></td>
+                      <td class="px-4 py-3 text-muted-brown">vikram@technova.in</td>
+                      <td class="px-4 py-3">Operations Lead</td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Admin</span></td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Active</span></td>
+                      <td class="px-4 py-3 text-muted-brown tabular-nums">2h ago</td>
+                      <td class="px-4 py-3 text-right whitespace-nowrap">
+                        <button type="button" onclick="openModal(&#39;modal-edit-role&#39;)" class="font-label text-label-sm text-primary hover:underline mr-2">Edit Role</button>
+                        <button type="button" onclick="openModal(&#39;modal-remove-member&#39;)" class="font-label text-label-sm text-error hover:underline">Remove</button>
+                      </td>
+                    </tr>
+                    <tr class="team-row hover:bg-warm-ivory" data-role="Finance Manager" data-status="Active">
+                      <td class="px-4 py-3 font-label text-deep-espresso"><button type="button" onclick="openMemberDrawer(&#39;Meera Nair&#39;, &#39;meera@technova.in&#39;, &#39;Finance Controller&#39;, &#39;Finance Manager&#39;)" class="hover:underline text-left">Meera Nair</button></td>
+                      <td class="px-4 py-3 text-muted-brown">meera@technova.in</td>
+                      <td class="px-4 py-3">Finance Controller</td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Finance Manager</span></td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Active</span></td>
+                      <td class="px-4 py-3 text-muted-brown tabular-nums">Yesterday</td>
+                      <td class="px-4 py-3 text-right whitespace-nowrap">
+                        <button type="button" onclick="openModal(&#39;modal-edit-role&#39;)" class="font-label text-label-sm text-primary hover:underline mr-2">Edit Role</button>
+                        <button type="button" onclick="openModal(&#39;modal-remove-member&#39;)" class="font-label text-label-sm text-error hover:underline">Remove</button>
+                      </td>
+                    </tr>
+                    <tr class="team-row hover:bg-warm-ivory" data-role="Project Manager" data-status="Active">
+                      <td class="px-4 py-3 font-label text-deep-espresso"><button type="button" onclick="openMemberDrawer(&#39;Neha Deshmukh&#39;, &#39;neha@technova.in&#39;, &#39;Delivery Manager&#39;, &#39;Project Manager&#39;)" class="hover:underline text-left">Neha Deshmukh</button></td>
+                      <td class="px-4 py-3 text-muted-brown">neha@technova.in</td>
+                      <td class="px-4 py-3">Delivery Manager</td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Project Manager</span></td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Active</span></td>
+                      <td class="px-4 py-3 text-muted-brown tabular-nums">3d ago</td>
+                      <td class="px-4 py-3 text-right whitespace-nowrap">
+                        <button type="button" onclick="openModal(&#39;modal-edit-role&#39;)" class="font-label text-label-sm text-primary hover:underline mr-2">Edit Role</button>
+                        <button type="button" onclick="openModal(&#39;modal-remove-member&#39;)" class="font-label text-label-sm text-error hover:underline">Remove</button>
+                      </td>
+                    </tr>
+                    <tr class="team-row hover:bg-warm-ivory" data-role="Viewer" data-status="Pending">
+                      <td class="px-4 py-3 font-label text-deep-espresso"><button type="button" onclick="openMemberDrawer(&#39;Karan Mehta&#39;, &#39;karan@technova.in&#39;, &#39;Strategy Analyst&#39;, &#39;Viewer&#39;)" class="hover:underline text-left">Karan Mehta</button></td>
+                      <td class="px-4 py-3 text-muted-brown">karan@technova.in</td>
+                      <td class="px-4 py-3">Strategy Analyst</td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Viewer</span></td>
+                      <td class="px-4 py-3"><span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Pending</span></td>
+                      <td class="px-4 py-3 text-muted-brown tabular-nums">Invited 1d ago</td>
+                      <td class="px-4 py-3 text-right whitespace-nowrap">
+                        <button type="button" onclick="openModal(&#39;modal-edit-role&#39;)" class="font-label text-label-sm text-primary hover:underline mr-2">Edit Role</button>
+                        <button type="button" onclick="openModal(&#39;modal-remove-member&#39;)" class="font-label text-label-sm text-error hover:underline">Revoke</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 04: SECURITY & PRIVACY -->
+          <section id="sec-security-privacy" class="sec-panel hidden flex flex-col gap-5">
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+              <div class="bg-card-surface border border-border-beige rounded-md p-3.5">
+                <span class="font-label text-label-sm text-muted-brown">Security Status</span>
+                <p class="font-label text-label-lg text-success mt-1">Protected</p>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-3.5">
+                <span class="font-label text-label-sm text-muted-brown">2FA Status</span>
+                <p class="font-label text-label-lg text-success mt-1">Enabled</p>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-3.5">
+                <span class="font-label text-label-sm text-muted-brown">Last Login</span>
+                <p class="font-label text-label-md text-deep-espresso mt-1 tabular-nums">Today, 09:12 AM</p>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-3.5">
+                <span class="font-label text-label-sm text-muted-brown">Active Sessions</span>
+                <p class="font-metric text-metric-md text-deep-espresso mt-1 tabular-nums">2</p>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-3.5">
+                <span class="font-label text-label-sm text-muted-brown">Trusted Devices</span>
+                <p class="font-metric text-metric-md text-deep-espresso mt-1 tabular-nums">3</p>
+              </div>
+            </div>
+
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4 shadow-sm">
+              <div>
+                <h2 class="font-headline text-headline-md text-deep-espresso">Security &amp; Privacy</h2>
+                <p class="font-body text-body-sm text-muted-brown">Sensitive security changes require password or OTP confirmation.</p>
+              </div>
+
+              <div class="divide-y divide-border-beige">
+                <div class="py-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Two-Factor Authentication (2FA)</p>
+                    <p class="font-body text-body-sm text-muted-brown">Authenticator app &amp; SMS verification for logins and escrow above 250 Credits.</p>
+                  </div>
+                  <button type="button" onclick="openModal(&#39;modal-2fa&#39;)" class="px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Configure 2FA</button>
+                </div>
+                <div class="py-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Password &amp; OTP Verification</p>
+                    <p class="font-body text-body-sm text-muted-brown">Require OTP verification for sensitive payout and role changes.</p>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <label class="cy-switch"><input type="checkbox" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></label>
+                    <button type="button" onclick="openModal(&#39;modal-change-password&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Change Password</button>
+                  </div>
+                </div>
+                <div class="py-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Login Activity &amp; Active Sessions</p>
+                    <p class="font-body text-body-sm text-muted-brown">Review recent sign-ins from Pune and Mumbai and revoke unrecognized sessions.</p>
+                  </div>
+                  <div class="flex gap-2">
+                    <button type="button" onclick="openModal(&#39;modal-login-activity&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Login Activity</button>
+                    <button type="button" onclick="openModal(&#39;modal-active-devices&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Active Devices &amp; Sessions</button>
+                  </div>
+                </div>
+                <div class="py-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Suspicious Login Alerts &amp; Account Recovery</p>
+                    <p class="font-body text-body-sm text-muted-brown">Instant alerts on new IP logins plus backup recovery email.</p>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <label class="cy-switch"><input type="checkbox" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></label>
+                    <button type="button" onclick="openModal(&#39;modal-login-prefs&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Recovery Options</button>
+                  </div>
+                </div>
+                <div class="py-3.5 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Privacy Preferences &amp; Data Export</p>
+                    <p class="font-body text-body-sm text-muted-brown">Control directory visibility, data sharing permissions, or download business archive.</p>
+                  </div>
+                  <div class="flex gap-2">
+                    <button type="button" onclick="openModal(&#39;modal-privacy-prefs&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Privacy Preferences</button>
+                    <button type="button" onclick="showToast(&#39;Data export request queued (demo mode — no live archive generated).&#39;)" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Download Business Data</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 05: NOTIFICATION PREFERENCES -->
+          <section id="sec-notifications" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Notification Preferences</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Configure which alerts you receive and across which channels.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="setAllNotifToggles(true)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Enable All</button>
+                  <button type="button" onclick="setOptionalNotifsOff()" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Disable Optional</button>
+                  <button type="button" onclick="saveCurrentChanges()" class="px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Save Preferences</button>
+                </div>
+              </div>
+
+              <!-- Delivery Channels -->
+              <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-3">
+                <span class="font-label text-label-md text-deep-espresso">Notification Channels</span>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  <label class="flex items-center justify-between p-2.5 rounded bg-card-surface border border-border-beige">
+                    <span class="font-label text-label-sm">In-App</span>
+                    <span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                  <label class="flex items-center justify-between p-2.5 rounded bg-card-surface border border-border-beige">
+                    <span class="font-label text-label-sm">Email</span>
+                    <span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                  <label class="flex items-center justify-between p-2.5 rounded bg-card-surface border border-border-beige">
+                    <span class="font-label text-label-sm">WhatsApp</span>
+                    <span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                  <label class="flex items-center justify-between p-2.5 rounded bg-card-surface border border-border-beige">
+                    <span class="font-label text-label-sm">SMS</span>
+                    <span class="cy-switch"><input type="checkbox" class="notif-toggle notif-optional" onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- 6 Categories -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-4 rounded border border-border-beige bg-warm-ivory flex flex-col gap-2.5">
+                  <h3 class="font-label text-label-md text-deep-espresso">Requirements</h3>
+                  <label class="flex items-center justify-between text-body-sm"><span>New Requirement Responses</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>New Contributor Applications</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Contributor Connection Requests</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Requirement Status Updates</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                </div>
+                <div class="p-4 rounded border border-border-beige bg-warm-ivory flex flex-col gap-2.5">
+                  <h3 class="font-label text-label-md text-deep-espresso">Projects</h3>
+                  <label class="flex items-center justify-between text-body-sm"><span>Project Started</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Project Progress Updates</span><span class="cy-switch"><input type="checkbox" class="notif-toggle notif-optional" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Work Submitted &amp; Approved</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Project Deadline Reminders</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                </div>
+                <div class="p-4 rounded border border-border-beige bg-warm-ivory flex flex-col gap-2.5">
+                  <h3 class="font-label text-label-md text-deep-espresso">Financial</h3>
+                  <label class="flex items-center justify-between text-body-sm"><span>Payment Received &amp; Invoice Generated</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Credit Balance &amp; Low Credit Warnings</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Payment Failed &amp; Refund Updates</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                </div>
+                <div class="p-4 rounded border border-border-beige bg-warm-ivory flex flex-col gap-2.5">
+                  <h3 class="font-label text-label-md text-deep-espresso">AI &amp; Recommendations</h3>
+                  <label class="flex items-center justify-between text-body-sm"><span>AI Analysis Completed</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>New Business Recommendations</span><span class="cy-switch"><input type="checkbox" class="notif-toggle notif-optional" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>New Solution Templates</span><span class="cy-switch"><input type="checkbox" class="notif-toggle notif-optional" onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                </div>
+                <div class="p-4 rounded border border-border-beige bg-warm-ivory flex flex-col gap-2.5">
+                  <h3 class="font-label text-label-md text-deep-espresso">Community</h3>
+                  <label class="flex items-center justify-between text-body-sm"><span>New Reviews</span><span class="cy-switch"><input type="checkbox" class="notif-toggle" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Feedback Received</span><span class="cy-switch"><input type="checkbox" class="notif-toggle notif-optional" checked onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Platform Announcements</span><span class="cy-switch"><input type="checkbox" class="notif-toggle notif-optional" onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                </div>
+                <div class="p-4 rounded border border-border-beige bg-warm-ivory flex flex-col gap-2.5">
+                  <h3 class="font-label text-label-md text-deep-espresso">Security (Mandatory)</h3>
+                  <label class="flex items-center justify-between text-body-sm"><span>New Login Alerts</span><span class="cy-switch"><input type="checkbox" checked disabled><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Password Changes</span><span class="cy-switch"><input type="checkbox" checked disabled><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                  <label class="flex items-center justify-between text-body-sm"><span>Security Warnings</span><span class="cy-switch"><input type="checkbox" checked disabled><span class="cy-track"><span class="cy-thumb"></span></span></span></label>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 06: CREDITS & PAYMENT SETTINGS -->
+          <section id="sec-credits-payment" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Credits &amp; Payment Settings</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Manage saved payment instruments, auto-recharge thresholds, and spending limits.</p>
+                </div>
+                <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5">
+                  <span>View Transaction History</span><span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                </a>
+              </div>
+
+              <!-- Read-only Current Credit Balance Redirect -->
+              <a href="../biz-08-credits-billing/CreditsBilling.html" class="p-4 rounded bg-primary-container border border-antique-bronze flex flex-wrap items-center justify-between gap-3 hover:border-primary">
+                <div>
+                  <span class="font-label text-label-sm text-on-primary-container">Current Credit Balance (Read-Only)</span>
+                  <p class="font-metric text-metric-lg text-deep-espresso tabular-nums">240 Credits</p>
+                </div>
+                <span class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Go to Credits &amp; Billing →</span>
+              </a>
+
+              <!-- Saved Payment Methods -->
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between">
+                  <h3 class="font-label text-label-lg text-deep-espresso">Saved Payment Methods</h3>
+                  <button type="button" onclick="openModal(&#39;modal-add-payment&#39;)" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">+ Add Payment Method</button>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="p-4 rounded bg-warm-ivory border border-antique-bronze flex items-center justify-between gap-3">
+                    <div>
+                      <p class="font-label text-label-md text-deep-espresso">HDFC Corporate UPI · technova@hdfcbank</p>
+                      <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Default</span>
+                    </div>
+                    <button type="button" onclick="openModal(&#39;modal-remove-payment&#39;)" class="font-label text-label-sm text-error hover:underline">Remove</button>
+                  </div>
+                  <div class="p-4 rounded bg-warm-ivory border border-border-beige flex items-center justify-between gap-3">
+                    <div>
+                      <p class="font-label text-label-md text-deep-espresso">ICICI Corporate Visa ·••• 4821</p>
+                      <button type="button" onclick="showToast(&#39;Default payment method updated.&#39;)" class="font-label text-label-sm text-primary hover:underline">Set as Default</button>
+                    </div>
+                    <button type="button" onclick="openModal(&#39;modal-remove-payment&#39;)" class="font-label text-label-sm text-error hover:underline">Remove</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Auto Recharge & Limits -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-border-beige">
+                <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-3">
+                  <div class="flex items-center justify-between">
+                    <span class="font-label text-label-md text-deep-espresso">Auto Recharge Status</span>
+                    <label class="cy-switch"><input type="checkbox" onchange="markDirty()"><span class="cy-track"><span class="cy-thumb"></span></span></label>
+                  </div>
+                  <div>
+                    <label for="cp-min" class="block font-label text-label-sm text-muted-brown mb-1">Minimum Balance Threshold (Credits)</label>
+                    <input id="cp-min" type="number" min="50" value="100" class="w-full rounded border border-border-beige bg-card-surface px-3 py-1.5 font-body text-body-sm tabular-nums" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="cp-amt" class="block font-label text-label-sm text-muted-brown mb-1">Recharge Amount (Min 150 Credits)</label>
+                    <input id="cp-amt" type="number" min="150" value="300" class="w-full rounded border border-border-beige bg-card-surface px-3 py-1.5 font-body text-body-sm tabular-nums" oninput="markDirty()">
+                  </div>
+                </div>
+                <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Low Credit Alert &amp; Spending Limits</p>
+                    <p class="font-body text-body-sm text-muted-brown mt-1">Alert when balance drops below 120 Credits. Monthly team spend cap: 2,500 Credits.</p>
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    <button type="button" onclick="openModal(&#39;modal-spending-limits&#39;)" class="px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Configure Spending Limits</button>
+                    <button type="button" onclick="saveCurrentChanges()" class="px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Save Payment Settings</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 07: INVOICES & TAX DETAILS -->
+          <section id="sec-invoices-tax" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Invoices &amp; Tax Details</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Manage GSTIN, PAN, and registered billing address for credit purchase invoices.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-gst-form&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Add / Edit GST Details</button>
+                  <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">View Invoices →</a>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="tx-legal" class="block font-label text-label-md text-deep-espresso mb-1">Legal Business Name</label>
+                  <input id="tx-legal" type="text" value="TechNova Solutions Pvt. Ltd." class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-gst" class="block font-label text-label-md text-deep-espresso mb-1">GSTIN</label>
+                  <input id="tx-gst" type="text" value="27AABCT4910F1Z4" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-pan" class="block font-label text-label-md text-deep-espresso mb-1">PAN Number</label>
+                  <input id="tx-pan" type="text" value="AABCT4910F" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-po" class="block font-label text-label-md text-deep-espresso mb-1">Purchase Order Number (Optional)</label>
+                  <input id="tx-po" type="text" placeholder="e.g. PO-2026-TN-09" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-contact" class="block font-label text-label-md text-deep-espresso mb-1">Billing Contact Person</label>
+                  <input id="tx-contact" type="text" value="Meera Nair" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-email" class="block font-label text-label-md text-deep-espresso mb-1">Default Invoice Email</label>
+                  <input id="tx-email" type="email" value="accounts@technova.in" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="tx-addr" class="block font-label text-label-md text-deep-espresso mb-1">Registered Billing Address</label>
+                  <input id="tx-addr" type="text" value="Level 4, Baner Biz Park, Baner Road" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-city" class="block font-label text-label-md text-deep-espresso mb-1">City</label>
+                  <input id="tx-city" type="text" value="Pune" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-state" class="block font-label text-label-md text-deep-espresso mb-1">State</label>
+                  <input id="tx-state" type="text" value="Maharashtra" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-country" class="block font-label text-label-md text-deep-espresso mb-1">Country</label>
+                  <input id="tx-country" type="text" value="India" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso" oninput="markDirty()">
+                </div>
+                <div>
+                  <label for="tx-pin" class="block font-label text-label-md text-deep-espresso mb-1">PIN Code</label>
+                  <input id="tx-pin" type="text" value="411045" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm text-deep-espresso tabular-nums" oninput="markDirty()">
+                </div>
+              </div>
+
+              <div class="flex justify-end pt-3 border-t border-border-beige">
+                <button type="button" onclick="saveCurrentChanges()" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save Billing Information</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 08: INTEGRATIONS & CONNECTED APPS -->
+          <section id="sec-integrations" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">Integrations &amp; Connected Apps</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Authorize external tools only when OAuth or API credentials are configured.</p>
+                </div>
+                <div class="flex gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-api-access&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">API Access</button>
+                  <button type="button" onclick="openModal(&#39;modal-webhooks&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Webhooks</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4" id="integrations-grid">
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">add_to_drive</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Google Drive</h3><p class="font-body text-body-sm text-muted-brown">Sync project briefs and deliverable folders.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;Google Drive&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Connect</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">table_chart</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Google Sheets</h3><p class="font-body text-body-sm text-muted-brown">Export requirement &amp; credit logs to sheets.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;Google Sheets&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Connect</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">calendar_month</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Google Calendar</h3><p class="font-body text-body-sm text-muted-brown">Schedule contributor discovery &amp; review calls.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;Google Calendar&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Connect</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">mail</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Gmail</h3><p class="font-body text-body-sm text-muted-brown">Log requirement threads directly from inbox.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;Gmail&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Connect</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">chat</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">WhatsApp Business</h3><p class="font-body text-body-sm text-muted-brown">Receive milestone approvals on WhatsApp.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;WhatsApp Business&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Connect</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">forum</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Slack</h3><p class="font-body text-body-sm text-muted-brown">Post proposal alerts to a team Slack channel.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;Slack&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Connect</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-muted-brown">business_center</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Coming Soon</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Microsoft 365</h3><p class="font-body text-body-sm text-muted-brown">Teams &amp; SharePoint document sync.</p></div>
+                  <button type="button" disabled class="w-full py-1.5 rounded bg-soft-beige text-muted-brown font-label text-label-sm cursor-not-allowed">Coming Soon</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-muted-brown">hub</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Coming Soon</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">CRM Integrations</h3><p class="font-body text-body-sm text-muted-brown">Zoho CRM &amp; HubSpot deal synchronization.</p></div>
+                  <button type="button" disabled class="w-full py-1.5 rounded bg-soft-beige text-muted-brown font-label text-label-sm cursor-not-allowed">Coming Soon</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">language</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Connected</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Website Integration</h3><p class="font-body text-body-sm text-muted-brown">Embed CyGenix verified project badges.</p></div>
+                  <button type="button" onclick="openIntegrationModal(&#39;Website Integration&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Configure</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">key</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Sandbox</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">API Access</h3><p class="font-body text-body-sm text-muted-brown">Manage REST API keys and scopes.</p></div>
+                  <button type="button" onclick="openModal(&#39;modal-api-access&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Manage API Keys</button>
+                </article>
+                <article class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col justify-between gap-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="w-9 h-9 rounded bg-card-surface border border-border-beige flex items-center justify-center"><span class="material-symbols-outlined text-[19px] text-primary">webhook</span></span>
+                    <span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Not Configured</span>
+                  </div>
+                  <div><h3 class="font-label text-label-md text-deep-espresso">Webhooks</h3><p class="font-body text-body-sm text-muted-brown">Subscribe to proposal &amp; escrow events.</p></div>
+                  <button type="button" onclick="openModal(&#39;modal-webhooks&#39;)" class="w-full py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">Configure Webhooks</button>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 09: AI PREFERENCES -->
+          <section id="sec-ai-preferences" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-3 border-b border-border-beige pb-4">
+                <div>
+                  <h2 class="font-headline text-headline-md text-deep-espresso">AI Preferences</h2>
+                  <p class="font-body text-body-sm text-muted-brown">Customize how the CyGenix AI Business Advisor analyzes your operational challenges.</p>
+                </div>
+                <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">View AI Analysis →</a>
+              </div>
+
+              <!-- Business Context -->
+              <div class="flex flex-col gap-3">
+                <h3 class="font-label text-label-lg text-deep-espresso">Business Context</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="ai-ind" class="block font-label text-label-md text-deep-espresso mb-1">Primary Business Industry</label>
+                    <input id="ai-ind" type="text" value="SaaS &amp; Enterprise IT" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="ai-size" class="block font-label text-label-md text-deep-espresso mb-1">Business Size</label>
+                    <select id="ai-size" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="markDirty()">
+                      <option>25–50 Employees (SME)</option><option>1–25 Employees</option><option>51–200 Employees</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="ai-goals" class="block font-label text-label-md text-deep-espresso mb-1">Business Goals</label>
+                    <input id="ai-goals" type="text" value="Automate GST reconciliation &amp; reduce manual ops by 40%" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm" oninput="markDirty()">
+                  </div>
+                  <div>
+                    <label for="ai-aud" class="block font-label text-label-md text-deep-espresso mb-1">Target Audience</label>
+                    <input id="ai-aud" type="text" value="Indian B2B Distributors &amp; Manufacturers" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm" oninput="markDirty()">
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="ai-cats" class="block font-label text-label-md text-deep-espresso mb-1">Preferred Business Categories</label>
+                    <input id="ai-cats" type="text" value="ERP Sync, GST Automation, B2B Portals, AI Workflows" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm" oninput="markDirty()">
+                  </div>
+                </div>
+              </div>
+
+              <!-- AI Behavior -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-border-beige">
+                <div>
+                  <label for="ai-lang" class="block font-label text-label-md text-deep-espresso mb-1">Preferred Language</label>
+                  <select id="ai-lang" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="markDirty()">
+                    <option>English</option><option>Hindi</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ai-style" class="block font-label text-label-md text-deep-espresso mb-1">Response Style</label>
+                  <select id="ai-style" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="markDirty()">
+                    <option>Detailed (Executive + Technical)</option><option>Simple (Concise Summary)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ai-depth" class="block font-label text-label-md text-deep-espresso mb-1">Analysis Depth</label>
+                  <select id="ai-depth" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="markDirty()">
+                    <option>Comprehensive (ROI + Timeline + Contributors)</option><option>Rapid Triage</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ai-format" class="block font-label text-label-md text-deep-espresso mb-1">Preferred Report Format</label>
+                  <select id="ai-format" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="markDirty()">
+                    <option>Structured Brief + Action Checklist</option><option>Executive One-Pager</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- AI Data Controls -->
+              <div class="pt-4 border-t border-border-beige flex flex-wrap items-center justify-between gap-3">
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-ai-history&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">AI Conversation History</button>
+                  <button type="button" onclick="openModal(&#39;modal-ai-docs&#39;)" class="px-3.5 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Manage Uploaded Documents</button>
+                  <button type="button" onclick="openModal(&#39;modal-clear-ai&#39;)" class="px-3.5 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm">Clear Conversation History</button>
+                </div>
+                <button type="button" onclick="saveCurrentChanges()" class="px-5 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save AI Preferences</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 10: LANGUAGE & APPEARANCE -->
+          <section id="sec-language-appearance" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="border-b border-border-beige pb-4">
+                <h2 class="font-headline text-headline-md text-deep-espresso">Language &amp; Appearance</h2>
+                <p class="font-body text-body-sm text-muted-brown">Customize display language, theme preference, regional formatting, and dashboard spacing.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="la-lang" class="block font-label text-label-md text-deep-espresso mb-1">Language Selection</label>
+                  <select id="la-lang" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="saveAppearancePref(&#39;lang&#39;, this.value)">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi (हिन्दी — Partial Support)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="la-theme" class="block font-label text-label-md text-deep-espresso mb-1">Theme Preference</label>
+                  <select id="la-theme" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="saveAppearancePref(&#39;theme&#39;, this.value)">
+                    <option value="light">Light Mode (Warm Ivory — Default)</option>
+                    <option value="dark">Dark Mode (Preview Preference)</option>
+                    <option value="system">System Default</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="la-tz" class="block font-label text-label-md text-deep-espresso mb-1">Time Zone</label>
+                  <select id="la-tz" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="saveAppearancePref(&#39;tz&#39;, this.value)">
+                    <option>Asia/Kolkata (UTC+05:30)</option><option>Asia/Dubai (UTC+04:00)</option><option>Europe/London (UTC+00:00)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="la-curr" class="block font-label text-label-md text-deep-espresso mb-1">Currency &amp; Unit Display</label>
+                  <select id="la-curr" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="saveAppearancePref(&#39;curr&#39;, this.value)">
+                    <option>CyGenix Credits (Default)</option><option>Credits + INR Reference</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="la-date" class="block font-label text-label-md text-deep-espresso mb-1">Date Format</label>
+                  <select id="la-date" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="saveAppearancePref(&#39;date&#39;, this.value)">
+                    <option>DD MMM YYYY (05 Dec 2026)</option><option>YYYY-MM-DD (2026-12-05)</option><option>MM/DD/YYYY (12/05/2026)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="la-density" class="block font-label text-label-md text-deep-espresso mb-1">Dashboard Density</label>
+                  <select id="la-density" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm" onchange="applyDensity(this.value)">
+                    <option value="comfortable">Comfortable View (Default)</option>
+                    <option value="compact">Compact View</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 11: HELP CENTER & SUPPORT -->
+          <section id="sec-help-support" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="flex flex-col gap-3 border-b border-border-beige pb-5">
+                <h2 class="font-headline text-headline-md text-deep-espresso">How can we help you?</h2>
+                <div class="relative max-w-xl">
+                  <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+                  <input id="help-search" type="search" oninput="filterHelpArticles(this.value)" placeholder="Search help articles, guides and FAQs..." aria-label="Search help articles, guides and FAQs" class="w-full rounded-full border border-border-beige bg-warm-ivory pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso">
+                </div>
+              </div>
+
+              <!-- 4 Prominent Support Cards -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <button type="button" onclick="showSupportSub(&#39;faqs&#39;)" class="p-4 rounded bg-warm-ivory border border-border-beige hover:border-primary text-left flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-[22px] text-primary">menu_book</span>
+                  <span class="font-label text-label-md text-deep-espresso">Help Center</span>
+                  <span class="font-body text-label-sm text-muted-brown">Guides &amp; FAQs</span>
+                </button>
+                <button type="button" onclick="openTicketModal(&#39;Technical Issues&#39;)" class="p-4 rounded bg-warm-ivory border border-border-beige hover:border-primary text-left flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-[22px] text-primary">confirmation_number</span>
+                  <span class="font-label text-label-md text-deep-espresso">Raise a Support Ticket</span>
+                  <span class="font-body text-label-sm text-muted-brown">Submit an issue</span>
+                </button>
+                <button type="button" onclick="openModal(&#39;modal-live-support&#39;)" class="p-4 rounded bg-warm-ivory border border-border-beige hover:border-primary text-left flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-[22px] text-primary">support_agent</span>
+                  <span class="font-label text-label-md text-deep-espresso">Live Support</span>
+                  <span class="font-body text-label-sm text-muted-brown">Mon–Sat · 9 AM–7 PM IST</span>
+                </button>
+                <button type="button" onclick="showSupportSub(&#39;kb&#39;)" class="p-4 rounded bg-warm-ivory border border-border-beige hover:border-primary text-left flex flex-col gap-1.5">
+                  <span class="material-symbols-outlined text-[22px] text-primary">library_books</span>
+                  <span class="font-label text-label-md text-deep-espresso">Knowledge Base</span>
+                  <span class="font-body text-label-sm text-muted-brown">Escrow &amp; AI docs</span>
+                </button>
+              </div>
+
+              <!-- Quick Report Shortcuts -->
+              <div class="flex flex-wrap gap-2">
+                <button type="button" onclick="openTicketModal(&#39;Technical Issues&#39;, &#39;Bug Report&#39;)" class="px-3 py-1.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso hover:border hover:border-primary">Report a Bug</button>
+                <button type="button" onclick="openTicketModal(&#39;Payment &amp; Credits&#39;, &#39;Payment Issue&#39;)" class="px-3 py-1.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso hover:border hover:border-primary">Report a Payment Issue</button>
+                <button type="button" onclick="openTicketModal(&#39;Contributors&#39;, &#39;Contributor Report&#39;)" class="px-3 py-1.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso hover:border hover:border-primary">Report a Contributor</button>
+                <button type="button" onclick="openTicketModal(&#39;Projects&#39;, &#39;Project Issue&#39;)" class="px-3 py-1.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso hover:border hover:border-primary">Report a Project Issue</button>
+                <button type="button" onclick="openTicketModal(&#39;Other&#39;, &#39;Feature Request&#39;)" class="px-3 py-1.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso hover:border hover:border-primary">Request a Feature</button>
+              </div>
+
+              <!-- Sub-tabs: My Support Tickets / FAQs / Knowledge Base -->
+              <div class="flex flex-wrap gap-2 border-b border-border-beige pb-3">
+                <button type="button" onclick="showSupportSub(&#39;tickets&#39;, this)" class="sup-tab px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">My Support Tickets (2)</button>
+                <button type="button" onclick="showSupportSub(&#39;faqs&#39;, this)" class="sup-tab px-4 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Frequently Asked Questions</button>
+                <button type="button" onclick="showSupportSub(&#39;kb&#39;, this)" class="sup-tab px-4 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Knowledge Base</button>
+              </div>
+
+              <!-- Tickets Sub-view -->
+              <div id="sup-tickets" class="sup-view flex flex-col gap-3">
+                <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">#SUP-948 · Milestone Escrow Hold Clarification</p>
+                    <p class="font-body text-label-sm text-muted-brown">Category: Payment &amp; Credits · Priority: High · Updated 3h ago</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Open</span>
+                    <button type="button" onclick="openModal(&#39;modal-ticket-detail&#39;)" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">View Thread</button>
+                  </div>
+                </div>
+                <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">#SUP-912 · GSTIN Invoice Address Update</p>
+                    <p class="font-body text-label-sm text-muted-brown">Category: Account Issues · Priority: Normal · Resolved Yesterday</p>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Resolved</span>
+                    <button type="button" onclick="openModal(&#39;modal-ticket-detail&#39;)" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">View Thread</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- FAQs Sub-view -->
+              <div id="sup-faqs" class="sup-view hidden flex flex-col gap-2.5">
+                <details class="help-item p-4 rounded bg-warm-ivory border border-border-beige" open>
+                  <summary class="font-label text-label-md text-deep-espresso cursor-pointer">How do CyGenix Credits and escrow releases work?</summary>
+                  <p class="font-body text-body-sm text-muted-brown mt-2">Credits are reserved in escrow when you approve a proposal or milestone, and released to the contributor only after you approve the submitted work.</p>
+                </details>
+                <details class="help-item p-4 rounded bg-warm-ivory border border-border-beige">
+                  <summary class="font-label text-label-md text-deep-espresso cursor-pointer">What is the minimum custom Credit purchase?</summary>
+                  <p class="font-body text-body-sm text-muted-brown mt-2">Custom credit top-ups start at 150 Credits via Credits &amp; Billing.</p>
+                </details>
+                <details class="help-item p-4 rounded bg-warm-ivory border border-border-beige">
+                  <summary class="font-label text-label-md text-deep-espresso cursor-pointer">How are team member permissions enforced?</summary>
+                  <p class="font-body text-body-sm text-muted-brown mt-2">Only Owner and Finance Manager roles can modify payment methods or approve credit purchases; Project Managers handle requirements and deliverables.</p>
+                </details>
+              </div>
+
+              <!-- Knowledge Base Sub-view -->
+              <div id="sup-kb" class="sup-view hidden grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="help-item p-4 rounded bg-warm-ivory border border-border-beige">
+                  <p class="font-label text-label-md text-deep-espresso">Writing Clear Requirement Briefs</p>
+                  <p class="font-body text-body-sm text-muted-brown mt-1">Structure scope, timeline, and acceptance criteria for higher-quality contributor proposals.</p>
+                </div>
+                <div class="help-item p-4 rounded bg-warm-ivory border border-border-beige">
+                  <p class="font-label text-label-md text-deep-espresso">GSTIN Compliance &amp; Tax Invoices</p>
+                  <p class="font-body text-body-sm text-muted-brown mt-1">How B2B GST invoices are generated and downloaded from Credits &amp; Billing.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 12: LEGAL & ACCOUNT MANAGEMENT -->
+          <section id="sec-legal-account" class="sec-panel hidden flex flex-col gap-5">
+            <div class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-5 shadow-sm">
+              <div class="border-b border-border-beige pb-4">
+                <h2 class="font-headline text-headline-md text-deep-espresso">Legal &amp; Account Management</h2>
+                <p class="font-body text-body-sm text-muted-brown">Review platform policies, export account records, or manage business account lifecycle.</p>
+              </div>
+
+              <!-- Legal Documents -->
+              <div class="flex flex-col gap-3">
+                <h3 class="font-label text-label-lg text-deep-espresso">Legal Documents</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  <button type="button" onclick="openLegalViewer(&#39;Terms &amp; Conditions&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Terms &amp; Conditions</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Privacy Policy&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Privacy Policy</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Refund &amp; Cancellation Policy&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Refund &amp; Cancellation Policy</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Business Account Agreement&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Business Account Agreement</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Platform Usage Guidelines&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Platform Usage Guidelines</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Contributor Policy&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Contributor Policy</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Intellectual Property Policy&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Intellectual Property Policy</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                  <button type="button" onclick="openLegalViewer(&#39;Data Retention Policy&#39;)" class="p-3 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-between text-left"><span class="font-label text-label-sm text-deep-espresso">Data Retention Policy</span><span class="material-symbols-outlined text-[16px] text-muted-brown">open_in_new</span></button>
+                </div>
+              </div>
+
+              <!-- About CyGenix -->
+              <div class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p class="font-label text-label-md text-deep-espresso">About CyGenix</p>
+                  <p class="font-body text-body-sm text-muted-brown">Platform Version v2.4.0 · Support: support@cygenix.in</p>
+                </div>
+                <button type="button" onclick="openModal(&#39;modal-about-cygenix&#39;)" class="px-3.5 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">About CyGenix</button>
+              </div>
+
+              <!-- Account Lifecycle & Destructive Actions -->
+              <div class="pt-4 border-t border-border-beige flex flex-col gap-3">
+                <h3 class="font-label text-label-lg text-deep-espresso">Account Management</h3>
+                <div class="flex flex-wrap gap-2.5">
+                  <button type="button" onclick="openModal(&#39;modal-verification-status&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Account Verification</button>
+                  <button type="button" onclick="showToast(&#39;Account data export queued (demo mode).&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Download Account Data</button>
+                  <button type="button" onclick="openModal(&#39;modal-transfer-ownership&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Transfer Business Ownership</button>
+                  <button type="button" onclick="openModal(&#39;modal-deactivate-account&#39;)" class="px-4 py-2 rounded bg-warning-container text-on-warning-container font-label text-label-sm">Deactivate Business Account</button>
+                  <button type="button" onclick="openModal(&#39;modal-delete-account&#39;)" class="px-4 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm">Delete Business Account</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODALS & DRAWERS -->
+  <!-- Unsaved Changes Warning -->
+  <div id="modal-unsaved" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="unsaved-title">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 id="unsaved-title" class="font-headline text-headline-sm text-deep-espresso">Unsaved Changes</h2>
+      <p class="font-body text-body-sm text-muted-brown">You have unsaved changes in the current section. Save before switching or discard them?</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="discardAndSwitch()" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Discard</button>
+        <button type="button" onclick="saveAndSwitch()" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save &amp; Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Business Profile Preview Modal -->
+  <div id="modal-profile-preview" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="pp-title">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-lg w-full p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h2 id="pp-title" class="font-headline text-headline-sm text-deep-espresso">Business Profile Preview</h2>
+        <button type="button" onclick="closeModal(&#39;modal-profile-preview&#39;)" class="font-label text-label-sm text-muted-brown">Close</button>
+      </div>
+      <div class="p-4 rounded bg-warm-ivory border border-border-beige flex items-center gap-3.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-12 h-12 rounded-md object-cover">
+        <div>
+          <p class="font-label text-label-lg text-deep-espresso">TechNova Solutions Pvt. Ltd.</p>
+          <p class="font-body text-body-sm text-muted-brown">SaaS &amp; Enterprise IT · Pune, India · Est. 2019</p>
+        </div>
+      </div>
+      <p class="font-body text-body-sm text-deep-espresso">B2B supply chain automation, Tally Prime ERP integrations, and enterprise workflow consulting for Indian SMEs.</p>
+      <div class="flex justify-end">
+        <button type="button" onclick="closeModal(&#39;modal-profile-preview&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Verification Submission / Status Modals -->
+  <div id="modal-verification-submit" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Submit Verification Documents</h2>
+      <p class="font-body text-body-sm text-muted-brown">Demo notice: Document upload is simulated in this frontend preview. Live verification requires backend compliance review.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-verification-submit&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-verification-submit&#39;); showToast(&#39;Verification packet marked for review (demo).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Confirm Submission</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-verification-status" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Verification Status Details</h2>
+      <p class="font-body text-body-sm text-deep-espresso"><strong>AI Initial Check:</strong> Passed format validation</p>
+      <p class="font-body text-body-sm text-muted-brown"><strong>Manual Compliance Review:</strong> Pending (typically 1–2 business days)</p>
+      <div class="flex justify-end pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-verification-status&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Account Modals (Change Email / Mobile / Password / Login Prefs / Logout All) -->
+  <div id="modal-change-email" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Change Email (OTP Required)</h2>
+      <input type="email" placeholder="new-email@technova.in" aria-label="New email" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <p class="font-body text-label-sm text-muted-brown">Demo state: Live OTP dispatch is not connected in this preview.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-change-email&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-change-email&#39;); showToast(&#39;OTP verification unavailable in demo mode.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Request OTP</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-change-mobile" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Change Mobile Number (OTP Required)</h2>
+      <input type="tel" placeholder="+91 98XXX XXXXX" aria-label="New mobile number" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <p class="font-body text-label-sm text-muted-brown">Demo state: SMS OTP service is not connected in this preview.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-change-mobile&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-change-mobile&#39;); showToast(&#39;SMS OTP unavailable in demo mode.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Send OTP</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-change-password" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Change Password</h2>
+      <input type="password" placeholder="Current password" aria-label="Current password" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <input type="password" placeholder="New password (min 10 characters)" aria-label="New password" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-change-password&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-change-password&#39;); showToast(&#39;Password update simulated (demo).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Update Password</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-login-prefs" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Login &amp; Recovery Preferences</h2>
+      <label class="flex items-center justify-between text-body-sm"><span>Require 2FA on every new browser</span><input type="checkbox" checked></label>
+      <label class="flex items-center justify-between text-body-sm"><span>Email login alerts</span><input type="checkbox" checked></label>
+      <div class="flex justify-end pt-2"><button type="button" onclick="closeModal(&#39;modal-login-prefs&#39;); showToast(&#39;Login preferences saved.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save</button></div>
+    </div>
+  </div>
+
+  <div id="modal-logout-all" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Logout From All Devices?</h2>
+      <p class="font-body text-body-sm text-muted-brown">All active desktop and mobile sessions will be signed out immediately.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-logout-all&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-logout-all&#39;); showToast(&#39;All other sessions revoked (demo).&#39;)" class="px-4 py-2 rounded bg-error text-on-error font-label text-label-sm">Logout All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Team Modals & Member Drawer -->
+  <div id="modal-invite-member" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Invite Team Member</h2>
+      <input type="email" placeholder="colleague@technova.in" aria-label="Email" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <select aria-label="Role" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm">
+        <option>Admin</option><option>Finance Manager</option><option>Project Manager</option><option>Marketing Manager</option><option>Viewer</option>
+      </select>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-invite-member&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-invite-member&#39;); showToast(&#39;Invitation queued (demo mode).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Send Invite</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-edit-role" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Edit Role &amp; Permissions</h2>
+      <select aria-label="Assign role" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm">
+        <option>Admin</option><option>Finance Manager</option><option>Project Manager</option><option>Marketing Manager</option><option>Viewer</option>
+      </select>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-edit-role&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-edit-role&#39;); showToast(&#39;Member role updated.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save Role</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-remove-member" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Remove Team Member?</h2>
+      <p class="font-body text-body-sm text-muted-brown">This user will immediately lose access to TechNova Solutions&#39; workspace.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-remove-member&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-remove-member&#39;); showToast(&#39;Member removed (demo).&#39;)" class="px-4 py-2 rounded bg-error text-on-error font-label text-label-sm">Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-pending-invites" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Pending Invitations (1)</h2>
+      <div class="p-3 rounded bg-warm-ivory border border-border-beige flex items-center justify-between">
+        <div><p class="font-label text-label-sm">karan@technova.in</p><p class="font-body text-label-sm text-muted-brown">Viewer · Sent 1d ago</p></div>
+        <button type="button" onclick="closeModal(&#39;modal-pending-invites&#39;); showToast(&#39;Reminder sent (demo).&#39;)" class="font-label text-label-sm text-primary">Resend</button>
+      </div>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-pending-invites&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-team-logs" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Team Activity Logs</h2>
+      <p class="font-body text-body-sm text-muted-brown">• Meera Nair downloaded Invoice #INV-204 (Yesterday)</p>
+      <p class="font-body text-body-sm text-muted-brown">• Vikram Joshi updated Requirement #REQ-4812 (2d ago)</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-team-logs&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="drawer-member" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex justify-end" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border-l border-border-beige w-full max-w-sm p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h2 id="dm-name" class="font-headline text-headline-sm text-deep-espresso">Member Profile</h2>
+        <button type="button" onclick="closeModal(&#39;drawer-member&#39;)" class="font-label text-label-sm text-muted-brown">Close</button>
+      </div>
+      <p id="dm-email" class="font-body text-body-sm text-muted-brown"></p>
+      <p id="dm-role" class="font-label text-label-md text-deep-espresso"></p>
+    </div>
+  </div>
+
+  <!-- Security Modals -->
+  <div id="modal-2fa" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Two-Factor Authentication</h2>
+      <p class="font-body text-body-sm text-muted-brown">Authenticator app is active. Backup codes can be regenerated once live backend auth is connected.</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-2fa&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Done</button></div>
+    </div>
+  </div>
+
+  <div id="modal-login-activity" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Recent Login Activity</h2>
+      <p class="font-body text-body-sm text-deep-espresso">• Chrome on macOS · Pune, IN · Today 09:12 AM</p>
+      <p class="font-body text-body-sm text-muted-brown">• Safari on iOS · Pune, IN · Yesterday 07:45 PM</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-login-activity&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-active-devices" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Active Devices &amp; Sessions</h2>
+      <div class="p-3 rounded bg-warm-ivory border border-border-beige flex justify-between items-center"><span class="font-body text-body-sm">MacBook Pro · Current</span><span class="font-label text-label-sm text-success">Active</span></div>
+      <div class="p-3 rounded bg-warm-ivory border border-border-beige flex justify-between items-center"><span class="font-body text-body-sm">iPhone 15 Pro · Pune</span><button type="button" onclick="showToast(&#39;Session revoked (demo).&#39;)" class="font-label text-label-sm text-error">Revoke</button></div>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-active-devices&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-privacy-prefs" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Privacy &amp; Data Sharing</h2>
+      <label class="flex items-center justify-between text-body-sm"><span>Show verified badge on public requirements</span><input type="checkbox" checked></label>
+      <label class="flex items-center justify-between text-body-sm"><span>Allow anonymized AI benchmarking</span><input type="checkbox"></label>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-privacy-prefs&#39;); showToast(&#39;Privacy preferences saved.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save</button></div>
+    </div>
+  </div>
+
+  <!-- Payment & Tax Modals -->
+  <div id="modal-add-payment" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Add Payment Method</h2>
+      <input type="text" placeholder="UPI ID or Corporate Card Reference" aria-label="Payment method" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <p class="font-body text-label-sm text-muted-brown">Demo mode: Live payment tokenization is not connected.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-add-payment&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-add-payment&#39;); showToast(&#39;Payment method preview saved (demo).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-remove-payment" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Remove Payment Method?</h2>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-remove-payment&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-remove-payment&#39;); showToast(&#39;Payment method removed (demo).&#39;)" class="px-4 py-2 rounded bg-error text-on-error font-label text-label-sm">Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-spending-limits" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Configure Spending Limits</h2>
+      <label class="block font-label text-label-sm">Monthly Credit Limit</label>
+      <input type="number" value="2500" aria-label="Monthly Credit Limit" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm tabular-nums">
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-spending-limits&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-spending-limits&#39;); showToast(&#39;Spending limit updated.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-gst-form" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">GSTIN &amp; Tax Information</h2>
+      <input type="text" value="27AABCT4910F1Z4" aria-label="GSTIN" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm tabular-nums">
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-gst-form&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-gst-form&#39;); showToast(&#39;GST details updated.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save GSTIN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Integrations & AI Modals -->
+  <div id="modal-integration" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 id="int-modal-title" class="font-headline text-headline-sm text-deep-espresso">Connect Integration</h2>
+      <p class="font-body text-body-sm text-muted-brown">OAuth authorization is not connected in this static preview. Status will remain Not Connected until backend credentials are configured.</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-integration&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-api-access" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">API Access</h2>
+      <p class="font-body text-body-sm text-muted-brown">Sandbox Key: <span class="font-label">cyg_test_••••••••••••91a2</span></p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-api-access&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Done</button></div>
+    </div>
+  </div>
+
+  <div id="modal-webhooks" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Webhook Configuration</h2>
+      <input type="url" placeholder="https://api.technova.in/webhooks/cygenix" aria-label="Webhook URL" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-webhooks&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-webhooks&#39;); showToast(&#39;Webhook endpoint saved (demo).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Save Endpoint</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-ai-history" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">AI Conversation History</h2>
+      <p class="font-body text-body-sm text-muted-brown">• Tally Prime GST Sync Analysis (2 days ago)</p>
+      <p class="font-body text-body-sm text-muted-brown">• Cold Chain IoT Alert Scoping (1 week ago)</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-ai-history&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-ai-docs" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Uploaded AI Context Documents</h2>
+      <p class="font-body text-body-sm text-muted-brown">• Q3_Ops_Bottlenecks.pdf (1.2 MB)</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-ai-docs&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-clear-ai" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Clear AI Conversation History?</h2>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-clear-ai&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-clear-ai&#39;); showToast(&#39;AI history cleared (demo).&#39;)" class="px-4 py-2 rounded bg-error text-on-error font-label text-label-sm">Clear History</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Support Ticket & Legal Modals -->
+  <div id="modal-ticket" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-lg w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Raise a Support Ticket</h2>
+      <input id="tk-subject" type="text" placeholder="Subject" aria-label="Subject" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <select id="tk-cat" aria-label="Issue Category" class="rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm">
+          <option>Account Issues</option><option>Payment &amp; Credits</option><option>Technical Issues</option><option>AI Analysis</option><option>Requirements</option><option>Contributors</option><option>Projects</option><option>Other</option>
+        </select>
+        <select id="tk-pri" aria-label="Priority" class="rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm">
+          <option>Normal</option><option>High</option><option>Urgent</option>
+        </select>
+      </div>
+      <input type="text" placeholder="Related Requirement / Project ID (Optional)" aria-label="Related Project" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <textarea rows="3" placeholder="Describe the issue..." aria-label="Description" class="w-full rounded border border-border-beige bg-warm-ivory p-3 font-body text-body-sm"></textarea>
+      <label class="cursor-pointer font-label text-label-sm text-primary inline-flex items-center gap-1.5">
+        <span class="material-symbols-outlined text-[16px]">attach_file</span><span>Attach Screenshots or Documents</span>
+        <input type="file" class="hidden" onchange="handleFilePick(this, &#39;Attachment queued&#39;)">
+      </label>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-ticket&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-ticket&#39;); showToast(&#39;Ticket draft recorded (demo mode — no live ticket created).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Submit Ticket</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-ticket-detail" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Ticket Conversation (#SUP-948)</h2>
+      <div class="p-3 rounded bg-warm-ivory border border-border-beige text-body-sm"><strong>You:</strong> Checking release timing for 85 Credits on Tally XML Bridge.</div>
+      <div class="p-3 rounded bg-soft-beige text-body-sm"><strong>CyGenix Support:</strong> Escrow releases immediately once milestone approval is confirmed.</div>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-ticket-detail&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-live-support" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Live Support</h2>
+      <p class="font-body text-body-sm text-muted-brown">Live chat agents are offline in this static preview. Raise a support ticket or email support@cygenix.in for assistance.</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-live-support&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-legal-viewer" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-lg w-full p-6 flex flex-col gap-3">
+      <h2 id="legal-doc-title" class="font-headline text-headline-sm text-deep-espresso">Legal Document</h2>
+      <p class="font-body text-body-sm text-muted-brown">This agreement governs business account usage, credit escrow protections, contributor IP assignment upon milestone settlement, and data handling on CyGenix.</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-legal-viewer&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-about-cygenix" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">About CyGenix</h2>
+      <p class="font-body text-body-sm text-muted-brown">CyGenix Enterprise Portal v2.4.0 · Connecting Indian SMEs &amp; enterprises with verified specialists.</p>
+      <div class="flex justify-end"><button type="button" onclick="closeModal(&#39;modal-about-cygenix&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Close</button></div>
+    </div>
+  </div>
+
+  <div id="modal-transfer-ownership" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Transfer Business Ownership</h2>
+      <p class="font-body text-body-sm text-muted-brown">Select an active Admin to receive full Owner permissions. Requires password and OTP confirmation.</p>
+      <select aria-label="New Owner" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm"><option>Vikram Joshi (Admin)</option><option>Meera Nair (Finance Manager)</option></select>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-transfer-ownership&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-transfer-ownership&#39;); showToast(&#39;Ownership transfer requires live OTP (demo).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-deactivate-account" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-sm text-deep-espresso">Deactivate Business Account?</h2>
+      <p class="font-body text-body-sm text-muted-brown">Your requirements and public profile will be paused. Remaining 240 Credits stay preserved.</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-deactivate-account&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-deactivate-account&#39;); showToast(&#39;Deactivation request simulated (demo).&#39;)" class="px-4 py-2 rounded bg-warning text-on-warning font-label text-label-sm">Deactivate</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-delete-account" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <h2 class="font-headline text-headline-sm text-error">Delete Business Account Permanently</h2>
+      <p class="font-body text-body-sm text-muted-brown">This permanently erases your workspace, team access, and unused Credits. Type <strong>DELETE</strong> to confirm.</p>
+      <input id="del-confirm-input" type="text" placeholder="Type DELETE" aria-label="Confirm deletion" class="w-full rounded border border-border-beige bg-warm-ivory px-3.5 py-2 font-body text-body-sm">
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-delete-account&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="confirmAccountDeletion()" class="px-4 py-2 rounded bg-error text-on-error font-label text-label-sm">Permanently Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var activeSection = 'business-profile';
+    var hasUnsaved = false;
+    var pendingSection = null;
+
+    function toggleDropdown(id, force) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      if (force === true) el.classList.remove('hidden');
+      else if (force === false) el.classList.add('hidden');
+      else el.classList.toggle('hidden');
+    }
+
+    function openModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.remove('hidden');
+    }
+
+    function closeModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    }
+
+    function showToast(msg) {
+      var toast = document.getElementById('status-toast');
+      var txt = document.getElementById('status-toast-text');
+      if (toast && txt) {
+        txt.textContent = msg;
+        toast.classList.remove('hidden');
+        toast.classList.add('inline-flex');
+        setTimeout(function () {
+          toast.classList.add('hidden');
+          toast.classList.remove('inline-flex');
+        }, 3500);
+      }
+    }
+
+    function markDirty() {
+      hasUnsaved = true;
+      var bar = document.getElementById('unsaved-header-actions');
+      if (bar) {
+        bar.classList.remove('hidden');
+        bar.classList.add('flex');
+      }
+    }
+
+    function clearDirty() {
+      hasUnsaved = false;
+      var bar = document.getElementById('unsaved-header-actions');
+      if (bar) {
+        bar.classList.add('hidden');
+        bar.classList.remove('flex');
+      }
+    }
+
+    function saveCurrentChanges() {
+      clearDirty();
+      showToast('Settings saved successfully.');
+    }
+
+    function cancelUnsavedChanges() {
+      clearDirty();
+      showToast('Unsaved edits discarded.');
+    }
+
+    function requestSectionSwitch(secId) {
+      if (secId === activeSection) return;
+      if (hasUnsaved) {
+        pendingSection = secId;
+        openModal('modal-unsaved');
+        return;
+      }
+      switchSection(secId);
+    }
+
+    function discardAndSwitch() {
+      clearDirty();
+      closeModal('modal-unsaved');
+      if (pendingSection) {
+        switchSection(pendingSection);
+        pendingSection = null;
+      }
+    }
+
+    function saveAndSwitch() {
+      saveCurrentChanges();
+      closeModal('modal-unsaved');
+      if (pendingSection) {
+        switchSection(pendingSection);
+        pendingSection = null;
+      }
+    }
+
+    function switchSection(secId, skipHash) {
+      activeSection = secId;
+      document.querySelectorAll('.sec-panel').forEach(function (p) { p.classList.add('hidden'); });
+      var target = document.getElementById('sec-' + secId);
+      if (target) target.classList.remove('hidden');
+      document.querySelectorAll('.sec-nav-btn').forEach(function (btn) {
+        var isMatch = btn.getAttribute('data-sec') === secId;
+        if (isMatch) btn.setAttribute('aria-current', 'true');
+        else btn.removeAttribute('aria-current');
+        btn.className = isMatch
+          ? 'sec-nav-btn w-full text-left px-3 py-2.5 rounded bg-soft-beige border border-border-beige font-label text-label-md text-deep-espresso flex items-center gap-2.5'
+          : 'sec-nav-btn w-full text-left px-3 py-2.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center gap-2.5';
+        var icon = btn.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.toggle('text-primary', isMatch);
+          icon.classList.toggle('text-muted-brown', !isMatch);
+        }
+      });
+      if (!skipHash) {
+        try { history.replaceState(null, '', '#' + secId); } catch (e) {}
+      }
+    }
+
+    (function initSectionFromHash() {
+      var h = (window.location.hash || '').replace('#', '');
+      if (h && document.getElementById('sec-' + h)) {
+        switchSection(h, true);
+      }
+    })();
+
+    window.addEventListener('hashchange', function () {
+      var h = (window.location.hash || '').replace('#', '');
+      if (h && document.getElementById('sec-' + h)) {
+        switchSection(h, true);
+      }
+    });
+
+    function filterSettingsNav(query) {
+      var q = (query || '').trim().toLowerCase();
+      document.querySelectorAll('.sec-nav-btn').forEach(function (btn) {
+        var text = (btn.textContent + ' ' + (btn.getAttribute('data-keywords') || '')).toLowerCase();
+        btn.classList.toggle('hidden', q !== '' && text.indexOf(q) === -1);
+      });
+    }
+
+    function toggleBusinessEdit() {
+      var fields = document.querySelectorAll('.bp-field');
+      var editing = fields[0] && fields[0].disabled;
+      fields.forEach(function (f) { f.disabled = !editing; });
+      var btn = document.getElementById('btn-edit-bp');
+      if (btn) btn.innerHTML = editing
+        ? '<span class="material-symbols-outlined text-[16px]">lock_open</span><span>Editing Enabled</span>'
+        : '<span class="material-symbols-outlined text-[16px]">edit</span><span>Edit Profile</span>';
+    }
+
+    function toggleAccountEdit() {
+      document.querySelectorAll('.ac-field').forEach(function (f) { f.disabled = !f.disabled; });
+    }
+
+    function handleFilePick(input, msg) {
+      if (input.files && input.files.length > 0) {
+        showToast(msg + ': ' + input.files[0].name);
+      }
+    }
+
+    function filterTeamTable() {
+      var q = (document.getElementById('team-search').value || '').toLowerCase();
+      var r = document.getElementById('team-role-filter').value;
+      var s = document.getElementById('team-status-filter').value;
+      document.querySelectorAll('#team-tbody .team-row').forEach(function (row) {
+        var txt = row.textContent.toLowerCase();
+        var matchQ = !q || txt.indexOf(q) !== -1;
+        var matchR = r === 'all' || row.getAttribute('data-role') === r;
+        var matchS = s === 'all' || row.getAttribute('data-status') === s;
+        row.classList.toggle('hidden', !(matchQ && matchR && matchS));
+      });
+    }
+
+    function openMemberDrawer(name, email, desig, role) {
+      document.getElementById('dm-name').textContent = name;
+      document.getElementById('dm-email').textContent = email + ' · ' + desig;
+      document.getElementById('dm-role').textContent = 'Assigned Role: ' + role;
+      openModal('drawer-member');
+    }
+
+    function setAllNotifToggles(val) {
+      document.querySelectorAll('.notif-toggle').forEach(function (cb) { cb.checked = val; });
+      markDirty();
+    }
+
+    function setOptionalNotifsOff() {
+      document.querySelectorAll('.notif-optional').forEach(function (cb) { cb.checked = false; });
+      markDirty();
+    }
+
+    function openIntegrationModal(name) {
+      document.getElementById('int-modal-title').textContent = 'Connect ' + name;
+      openModal('modal-integration');
+    }
+
+    function showSupportSub(sub, btn) {
+      document.querySelectorAll('.sup-view').forEach(function (v) { v.classList.add('hidden'); });
+      var target = document.getElementById('sup-' + sub);
+      if (target) target.classList.remove('hidden');
+      if (btn) {
+        document.querySelectorAll('.sup-tab').forEach(function (t) {
+          t.className = 'sup-tab px-4 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso';
+        });
+        btn.className = 'sup-tab px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm';
+      }
+    }
+
+    function openTicketModal(cat, subj) {
+      var catEl = document.getElementById('tk-cat');
+      var subjEl = document.getElementById('tk-subject');
+      if (catEl && cat) catEl.value = cat.replace('&amp;', '&');
+      if (subjEl && subj) subjEl.value = subj;
+      openModal('modal-ticket');
+    }
+
+    function filterHelpArticles(q) {
+      var query = (q || '').toLowerCase();
+      document.querySelectorAll('.help-item').forEach(function (item) {
+        item.classList.toggle('hidden', query !== '' && item.textContent.toLowerCase().indexOf(query) === -1);
+      });
+    }
+
+    function openLegalViewer(title) {
+      document.getElementById('legal-doc-title').innerHTML = title;
+      openModal('modal-legal-viewer');
+    }
+
+    function confirmAccountDeletion() {
+      var val = (document.getElementById('del-confirm-input').value || '').trim();
+      if (val !== 'DELETE') {
+        showToast('Please type DELETE in all caps to confirm.');
+        return;
+      }
+      closeModal('modal-delete-account');
+      showToast('Account deletion workflow simulated (demo mode).');
+    }
+
+    function saveAppearancePref(key, val) {
+      try { localStorage.setItem('cygenix_pref_' + key, val); } catch (e) {}
+      showToast('Preference updated.');
+    }
+
+    function applyDensity(val) {
+      saveAppearancePref('density', val);
+      var main = document.getElementById('main-shell');
+      if (main) main.classList.toggle('gap-3', val === 'compact');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Instant Connect — Verified Contributors — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Dashboard</a>
+    </header>
+
+    <!-- Left Sidebar (Identical to BusinessDashboard.html) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">category</span><span>Explore Categories</span>
+          </a>
+          <a href="InstantConnect.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="InstantConnect.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">
+            Buy Credits<br>(240 left)
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-6">
+      <!-- Top Search & Utility Bar (with 240 Credits pill) -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="relative flex-1 max-w-md">
+          <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+          <input type="search" oninput="filterContributors(this.value)" aria-label="Search verified contributors by skill, name or city" placeholder="Search contributors, skills or cities...  (Ctrl + K)" class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="h-9 px-3.5 rounded-full bg-card-surface border border-border-beige hover:border-primary inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+            <span class="font-label text-label-sm text-muted-brown">Credits</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" aria-label="TechNova account" class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</a>
+        </div>
+      </div>
+
+      <!-- Page Header + Filter Row -->
+      <section class="flex flex-wrap items-end justify-between gap-4">
+        <div class="flex flex-col gap-1.5 max-w-2xl">
+          <div class="inline-flex items-center gap-2 w-fit px-3 py-1 rounded-full bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span>184 Verified Contributors Online</span>
+          </div>
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Instant Connect</h1>
+          <p class="font-body text-body-md text-deep-espresso">Browse pre-vetted specialists with verified work history, live availability, and transparent hourly rates.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="filterTab(&#39;all&#39;, this)" class="ic-pill px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm">All (6)</button>
+          <button type="button" onclick="filterTab(&#39;now&#39;, this)" class="ic-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Available Now</button>
+          <button type="button" onclick="filterTab(&#39;tech&#39;, this)" class="ic-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Tech &amp; AI</button>
+          <button type="button" onclick="filterTab(&#39;finance&#39;, this)" class="ic-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Finance &amp; GST</button>
+          <button type="button" onclick="filterTab(&#39;ops&#39;, this)" class="ic-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Sales &amp; Ops</button>
+        </div>
+      </section>
+
+      <!-- Connect Confirmation Toast -->
+      <div id="connect-toast" class="hidden rounded-md bg-success-container border border-success px-4 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[18px] text-on-success-container">check_circle</span>
+          <span id="toast-msg" class="font-label text-label-md text-on-success-container">Instant Connect request sent.</span>
+        </div>
+        <a href="../biz-07-workspace/BusinessWorkspace.html" class="font-label text-label-sm text-on-success-container underline">Open Workspace →</a>
+      </div>
+
+      <!-- Verified Contributors Grid (6 Specialists) -->
+      <section aria-label="Verified Contributors" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+        <!-- 1. Priya Sharma -->
+        <article data-cat="tech" data-avail="now" class="ic-card bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Sharma" class="w-12 h-12 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1">
+                    <h2 class="font-headline text-title-sm text-deep-espresso truncate">Priya Sharma</h2>
+                    <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                  </div>
+                  <p class="font-body text-label-sm text-muted-brown truncate">Full Stack &amp; CRO · Bengaluru</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Available Now</span>
+            </div>
+
+            <div class="rounded bg-warm-ivory border border-border-beige px-3 py-2 flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-primary shrink-0">workspace_premium</span>
+              <span class="font-body text-label-sm text-deep-espresso">18 UPI &amp; D2C checkouts shipped · 99% on-time</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">React</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Node.js</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Razorpay UPI</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="tabular-nums">4.9</span>
+                <span class="text-muted-brown font-body">(120 jobs)</span>
+              </span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">19 Credits/hr</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Profile</a>
+              <button type="button" onclick="connectNow(&#39;Priya Sharma&#39;)" class="px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Connect Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Rohan Verma -->
+        <article data-cat="finance" data-avail="now" class="ic-card bg-card-surface border border-border-beige hover:border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1TAEX3-ndrDYIXpPr2LEAZJdjGoSu7bzM-xLWUWwxt97rXn50iQT9TkK5siuNIZRXV2pWe2r86gucalRAqjjebknCl4zBjPNwa5u1yEVsnoJ3jl_XIw1jX9UztfVrwRsqYpWJxwSZl8V5U8Vlc9leZ__VoTGSKMRASv8-KJI1NjSTS_9OyfHCMaQlNyFM46L_OOX8a0tMPF8j-h6aIRoXea338PNjV_tDU5MTiaOcroxoJ3Z04A" alt="Rohan Verma" class="w-12 h-12 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1">
+                    <h2 class="font-headline text-title-sm text-deep-espresso truncate">Rohan Verma</h2>
+                    <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                  </div>
+                  <p class="font-body text-label-sm text-muted-brown truncate">GST &amp; Tally Architect · Pune</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Available Now</span>
+            </div>
+
+            <div class="rounded bg-warm-ivory border border-border-beige px-3 py-2 flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-primary shrink-0">workspace_premium</span>
+              <span class="font-body text-label-sm text-deep-espresso">14 Tally Prime &amp; GSTR-2B syncs delivered</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Tally Prime</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">GST E-Way</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Zoho Books</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="tabular-nums">4.9</span>
+                <span class="text-muted-brown font-body">(96 jobs)</span>
+              </span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">18 Credits/hr</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Profile</a>
+              <button type="button" onclick="connectNow(&#39;Rohan Verma&#39;)" class="px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Connect Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Meera Iyer -->
+        <article data-cat="ops" data-avail="later" class="ic-card bg-card-surface border border-border-beige hover:border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAquzhQaXjPL9VPCMma3kKbIeMc-kmlRfl7PIGfAJ5-QR47xCt7EWmL3JDtpvWB0KbUyqaS0s7UTYX5AIS2NxgFi9RwIwEoLconaOEk7m1ak7SerBg7Q7QQfE_vj7BdnwsJkSjODLIWkM8TzPWIFhwseLnAUTQ61uTdLurb1nFGy7KQVsrBpvHQjR2bcDuWsHuvY-mvALXdrtAT9goUHqsHUzP7LDFFdY2eSQfCZLDNFKwdlDWZ5A" alt="Meera Iyer" class="w-12 h-12 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1">
+                    <h2 class="font-headline text-title-sm text-deep-espresso truncate">Meera Iyer</h2>
+                    <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                  </div>
+                  <p class="font-body text-label-sm text-muted-brown truncate">IoT &amp; Ops Engineer · Chennai</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm shrink-0">In 2 Hours</span>
+            </div>
+
+            <div class="rounded bg-warm-ivory border border-border-beige px-3 py-2 flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-primary shrink-0">workspace_premium</span>
+              <span class="font-body text-label-sm text-deep-espresso">11 cold-room telemetry &amp; shift SOPs launched</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">IoT Alerts</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Cold Chain</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">SOP Audit</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="tabular-nums">4.9</span>
+                <span class="text-muted-brown font-body">(62 jobs)</span>
+              </span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">21 Credits/hr</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Profile</a>
+              <button type="button" onclick="connectNow(&#39;Meera Iyer&#39;)" class="px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Connect Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Arjun Kapoor -->
+        <article data-cat="ops" data-avail="now" class="ic-card bg-card-surface border border-border-beige hover:border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Arjun Kapoor" class="w-12 h-12 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1">
+                    <h2 class="font-headline text-title-sm text-deep-espresso truncate">Arjun Kapoor</h2>
+                    <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                  </div>
+                  <p class="font-body text-label-sm text-muted-brown truncate">Automation &amp; CRM · Mumbai</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Available Now</span>
+            </div>
+
+            <div class="rounded bg-warm-ivory border border-border-beige px-3 py-2 flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-primary shrink-0">workspace_premium</span>
+              <span class="font-body text-label-sm text-deep-espresso">9 multi-branch WhatsApp &amp; POD bots built</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">WhatsApp API</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">HubSpot</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">POD Logs</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="tabular-nums">4.8</span>
+                <span class="text-muted-brown font-body">(84 jobs)</span>
+              </span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">17 Credits/hr</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Profile</a>
+              <button type="button" onclick="connectNow(&#39;Arjun Kapoor&#39;)" class="px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Connect Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Neha Deshmukh -->
+        <article data-cat="ops" data-avail="later" class="ic-card bg-card-surface border border-border-beige hover:border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKAJgAfLW-doilDJ3yUm5pNnIFvCDIOa2TuvE3Vvd7L-vG1hSP8E6n6Bqoey-tpyPioLUF1GCbpx0GjPRa-2CECiN3eISoJDWlA3I_jqE8ORx35sVA1me_E6TxUWQKUUi8YRiMyUGEwGUI1_WdIj41rFtTF0vu0OJ-It9adD0s3jasK_OMjVR0L7bUJjzgg34qJ6tj_IfFbtGq8x9IC6tgFOJAX40TtwJhhNXkenABEHyqzNk" alt="Neha Deshmukh" class="w-12 h-12 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1">
+                    <h2 class="font-headline text-title-sm text-deep-espresso truncate">Neha Deshmukh</h2>
+                    <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                  </div>
+                  <p class="font-body text-label-sm text-muted-brown truncate">B2B Growth &amp; UX · Hyderabad</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm shrink-0">This Week</span>
+            </div>
+
+            <div class="rounded bg-warm-ivory border border-border-beige px-3 py-2 flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-primary shrink-0">workspace_premium</span>
+              <span class="font-body text-label-sm text-deep-espresso">16 wholesale portals &amp; quote flows designed</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">B2B UX</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Figma</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">CRO Audit</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="tabular-nums">4.9</span>
+                <span class="text-muted-brown font-body">(73 jobs)</span>
+              </span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">18 Credits/hr</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Profile</a>
+              <button type="button" onclick="connectNow(&#39;Neha Deshmukh&#39;)" class="px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Connect Now</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Vikram Nair -->
+        <article data-cat="tech" data-avail="now" class="ic-card bg-card-surface border border-border-beige hover:border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div class="flex items-center gap-3 min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9EYx8F_53JTa--q32pUlKy8kika9_hTtHOW5Ucf907FMMJ7GHYQz4JEFS1gZWe0t12_zuyw9OeFySZBZnk8C4Ua6FjNPkGOWlWplT-poa7M0Hi3gqDQHe7Us4gwpZhNBwJclJyk8UKMnc9oz4MLAQT8OLpnC2CcXQcy5RqPBydkYVyYoZe6qQAUsiQRwHlUvD6biLKDd8mhGtfAHVMeLrKld6dx_S559bVlcZF9CPR3y3vxR5duQa" alt="Vikram Nair" class="w-12 h-12 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-1">
+                    <h2 class="font-headline text-title-sm text-deep-espresso truncate">Vikram Nair</h2>
+                    <span class="material-symbols-outlined text-[15px] text-antique-bronze shrink-0">verified</span>
+                  </div>
+                  <p class="font-body text-label-sm text-muted-brown truncate">AI &amp; Cloud Lead · Delhi NCR</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Available Now</span>
+            </div>
+
+            <div class="rounded bg-warm-ivory border border-border-beige px-3 py-2 flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-primary shrink-0">workspace_premium</span>
+              <span class="font-body text-label-sm text-deep-espresso">12 custom AI workflow &amp; ERP bridges deployed</span>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Python AI</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">AWS</span>
+              <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="pt-3 border-t border-border-beige flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span class="material-symbols-outlined text-[15px] text-antique-bronze" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="tabular-nums">4.8</span>
+                <span class="text-muted-brown font-body">(58 jobs)</span>
+              </span>
+              <span class="font-metric text-label-md text-deep-espresso tabular-nums">23 Credits/hr</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <a href="../biz-07-workspace/BusinessWorkspace.html" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Profile</a>
+              <button type="button" onclick="connectNow(&#39;Vikram Nair&#39;)" class="px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Connect Now</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function filterTab(mode, btn) {
+      document.querySelectorAll('.ic-pill').forEach(p => {
+        p.className = 'ic-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm';
+      });
+      btn.className = 'ic-pill px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm';
+      document.querySelectorAll('.ic-card').forEach(c => {
+        const show = mode === 'all' || (mode === 'now' ? c.dataset.avail === 'now' : c.dataset.cat === mode);
+        c.classList.toggle('hidden', !show);
+      });
+    }
+    function filterContributors(q) {
+      const term = q.toLowerCase();
+      document.querySelectorAll('.ic-card').forEach(c => {
+        c.classList.toggle('hidden', !c.textContent.toLowerCase().includes(term));
+      });
+    }
+    function connectNow(name) {
+      document.getElementById('toast-msg').textContent = `Instant Connect request sent to ${name} (10 Credits held in escrow).`;
+      document.getElementById('connect-toast').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

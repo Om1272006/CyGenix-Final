@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03c. Explore Categories (Clear Glass) — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .clear-glass-canvas {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(circle at 14% 12%, rgba(212, 168, 106, 0.26) 0%, transparent 42%),
+        radial-gradient(circle at 86% 18%, rgba(125, 86, 47, 0.15) 0%, transparent 38%),
+        radial-gradient(circle at 52% 58%, rgba(233, 223, 208, 0.80) 0%, transparent 55%),
+        radial-gradient(circle at 20% 88%, rgba(212, 168, 106, 0.20) 0%, transparent 45%),
+        linear-gradient(135deg, rgba(245, 240, 231, 0.82), rgba(233, 223, 208, 0.68)),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, cover, cover, cover, cover, 340px 340px;
+      background-blend-mode: normal, normal, normal, normal, normal, luminosity;
+    }
+    .clear-glass-sidebar {
+      background: linear-gradient(165deg, rgba(255, 253, 249, 0.48) 0%, rgba(233, 223, 208, 0.34) 55%, rgba(245, 240, 231, 0.42) 100%);
+      border-right: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: inset -1px 0 0 rgba(125, 86, 47, 0.10), 8px 0 28px -12px rgba(56, 37, 27, 0.08);
+    }
+    .clear-glass-header {
+      background: linear-gradient(180deg, rgba(255, 253, 249, 0.62) 0%, rgba(245, 240, 231, 0.42) 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.88);
+      box-shadow: 0 6px 20px -10px rgba(56, 37, 27, 0.10), inset 0 -1px 0 rgba(125, 86, 47, 0.08);
+    }
+    .clear-glass-card {
+      background: linear-gradient(135deg, rgba(255, 253, 249, 0.64) 0%, rgba(252, 250, 246, 0.36) 48%, rgba(245, 240, 231, 0.44) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.90);
+      box-shadow:
+        0 12px 28px -10px rgba(56, 37, 27, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.98),
+        inset 0 -1px 0 rgba(125, 86, 47, 0.08);
+    }
+    .clear-glass-card:hover {
+      background: linear-gradient(135deg, rgba(255, 253, 249, 0.78) 0%, rgba(252, 250, 246, 0.48) 50%, rgba(245, 240, 231, 0.56) 100%);
+      box-shadow:
+        0 16px 32px -10px rgba(56, 37, 27, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+    .clear-glass-tile {
+      background: linear-gradient(160deg, rgba(255, 253, 249, 0.62) 0%, rgba(233, 223, 208, 0.28) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.86);
+      box-shadow: 0 4px 14px -6px rgba(56, 37, 27, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .clear-glass-pill {
+      background: linear-gradient(180deg, rgba(255, 253, 249, 0.76) 0%, rgba(245, 240, 231, 0.44) 55%, rgba(255, 253, 249, 0.58) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 4px 12px -4px rgba(56, 37, 27, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.98);
+    }
+    .glossy-btn-primary {
+      background: linear-gradient(180deg, #8A5E34 0%, #7D562F 52%, #6B4825 100%);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 8px 18px -6px rgba(125, 86, 47, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+    .glossy-btn-primary:hover {
+      background: linear-gradient(180deg, #916439 0%, #855B32 52%, #724D29 100%);
+    }
+    .glossy-icon-badge {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(252, 250, 246, 0.62) 48%, rgba(233, 223, 208, 0.48) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 5px 12px -4px rgba(56, 37, 27, 0.16), inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+    .clear-glass-input {
+      background: linear-gradient(180deg, rgba(255, 253, 249, 0.68) 0%, rgba(245, 240, 231, 0.46) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow: inset 0 1px 3px rgba(56, 37, 27, 0.06), 0 2px 8px -4px rgba(56, 37, 27, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased clear-glass-canvas">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden clear-glass-header px-4 py-3 flex items-center justify-between sticky top-0 z-30">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-xl glossy-btn-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="px-3 py-1.5 rounded-xl clear-glass-pill font-label text-label-sm text-deep-espresso">← Dashboard</a>
+    </header>
+
+    <!-- Left Sidebar (Clear Glass — Sharp Transparency, No Blur) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] lg:sticky lg:top-0 lg:self-start flex-col justify-between p-5 clear-glass-sidebar z-20" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded-xl glossy-btn-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">home</span></span>
+            <span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">psychology</span></span>
+            <span>AI Problem Analysis</span>
+          </a>
+          <a href="SolutionsCatalogueClearGlass.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded-xl clear-glass-pill text-deep-espresso font-label text-label-md">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-primary">category</span></span>
+            <span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">bolt</span></span>
+            <span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">post_add</span></span>
+            <span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">assignment</span></span>
+            <span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">work_outline</span></span>
+            <span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">payments</span></span>
+            <span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">reviews</span></span>
+            <span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">notifications</span></span>
+            <span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded-xl hover:bg-white/40 text-deep-espresso font-body text-body-sm transition-colors">
+            <span class="w-6 h-6 rounded-lg glossy-icon-badge flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-deep-espresso">settings</span></span>
+            <span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-white/60 flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded-xl clear-glass-pill font-label text-label-sm text-deep-espresso text-center hover:border-antique-bronze">+ Post a Requirement</a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-2 rounded-xl clear-glass-pill font-label text-label-sm text-deep-espresso text-center hover:border-antique-bronze inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px] text-primary">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded-xl glossy-btn-primary text-on-primary font-label text-label-sm text-center leading-tight">
+            Buy Credits<br>(240 left)
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-white/60">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded-2xl clear-glass-tile hover:border-antique-bronze">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0 ring-2 ring-white/90">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-deep-espresso/85 truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-8">
+      <!-- Top Search & Utility Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="relative flex-1 max-w-md">
+          <span class="material-symbols-outlined text-[18px] text-deep-espresso/85 absolute left-3.5 top-1/2 -translate-y-1/2 z-10">search</span>
+          <input id="cat-search" type="search" oninput="filterDomains(this.value)" aria-label="Search business domains" placeholder="Search for solutions, contributors or categories...  (Ctrl + K)" class="w-full rounded-full clear-glass-input pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-deep-espresso/80 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="h-9 px-3.5 rounded-full clear-glass-pill border-antique-bronze/60 hover:border-primary inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+            <span class="font-label text-label-sm text-deep-espresso/85">Credits</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full clear-glass-pill flex items-center justify-center text-deep-espresso hover:border-antique-bronze">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center shadow-sm">3</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" aria-label="TechNova account" class="w-9 h-9 rounded-full glossy-btn-primary text-on-primary font-label text-label-md flex items-center justify-center">T</a>
+        </div>
+      </div>
+
+      <!-- Page Header (Clear Glass Banner — Sharp Transparency) -->
+      <section class="clear-glass-card rounded-2xl p-6 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-col gap-1.5 max-w-2xl">
+          <span class="px-2.5 py-0.5 rounded-full clear-glass-pill w-fit font-label text-label-sm text-primary">Solution Discovery · Step 1 of 3</span>
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Explore Business Categories</h1>
+          <p class="font-body text-body-md text-deep-espresso">Select a business domain below to inspect specific operational problems and browse ready-to-activate CyGenix templates.</p>
+        </div>
+        <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="px-4 py-2.5 rounded-xl clear-glass-pill hover:border-antique-bronze font-label text-label-sm text-deep-espresso inline-flex items-center gap-2 transition-all">
+          <span class="w-6 h-6 rounded-lg glossy-icon-badge inline-flex items-center justify-center"><span class="material-symbols-outlined text-[15px] text-primary">psychology</span></span>
+          <span>Ask AI Advisor Instead</span>
+        </a>
+      </section>
+
+      <!-- 7 Business Domains Clear Glass Grid -->
+      <section aria-label="Business Domains" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=sales" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">trending_up</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Sales</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">6 problem areas · 18 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=marketing" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">campaign</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Marketing</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">5 problem areas · 15 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=finance" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">account_balance</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Finance</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">6 problem areas · 21 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=development" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">code</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Development</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">5 problem areas · 16 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=management" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">hub</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Management</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">4 problem areas · 12 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=hr" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">badge</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">HR</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">4 problem areas · 11 templates</p>
+          </div>
+        </a>
+
+        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=operations" class="domain-card clear-glass-card hover:border-antique-bronze rounded-2xl p-7 flex flex-col items-center text-center gap-4 transition-all">
+          <span class="w-14 h-14 rounded-2xl glossy-icon-badge flex items-center justify-center text-primary">
+            <span class="material-symbols-outlined text-[26px]">precision_manufacturing</span>
+          </span>
+          <div class="flex flex-col gap-1">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Operations</h2>
+            <p class="font-body text-label-sm text-deep-espresso/85">6 problem areas · 19 templates</p>
+          </div>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function filterDomains(query) {
+      const q = query.toLowerCase();
+      document.querySelectorAll('.domain-card').forEach(card => {
+        card.classList.toggle('hidden', !card.textContent.toLowerCase().includes(q));
+      });
+    }
+  </script>
+
+
+</body></html>

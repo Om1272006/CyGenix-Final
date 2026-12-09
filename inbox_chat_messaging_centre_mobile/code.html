@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>13a. Business Chat Thread — CyGenix Mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body { background-color: #F5F0E7; color: #38251B; font-family: 'Inter', sans-serif; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(216, 195, 165, 0.28) 0px, transparent 55%),
+        radial-gradient(at 85% 90%, rgba(167, 123, 80, 0.14) 0px, transparent 55%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body min-h-[884px] flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Instagram-style Chat Header -->
+  <header class="bg-card-surface border-b border-border-beige px-4 py-3 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <a href="../biz-13-messages-mobile/BizMessagingMobile.html" aria-label="Back to inbox" class="w-9 h-9 rounded-full bg-warm-ivory border border-border-beige flex items-center justify-center text-deep-espresso shrink-0 hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"></path></svg>
+      </a>
+      <div class="relative shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Sharma" class="w-10 h-10 rounded-full object-cover border border-border-beige">
+        <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-success border-2 border-card-surface"></span>
+      </div>
+      <div class="min-w-0">
+        <p class="text-label-md font-semibold text-deep-espresso truncate">Priya Sharma</p>
+        <p class="text-label-sm text-success font-medium truncate">Active now · 180 Credits</p>
+      </div>
+    </div>
+    <a href="../biz-09c-requirement-details-workspace-mobile/RequirementDetailsWorkspaceMobile.html" class="px-3 py-1.5 rounded-md bg-warm-ivory border border-border-beige text-label-sm font-semibold text-deep-espresso shrink-0 hover:bg-soft-beige transition-colors">Workspace</a>
+  </header>
+
+  <!-- Context Strip -->
+  <div class="bg-soft-beige/60 border-b border-border-beige px-4 py-2 flex items-center justify-between gap-2">
+    <span class="text-label-sm text-deep-espresso font-medium truncate">Active Project · Order &amp; GST Invoice Portal</span>
+    <span class="text-label-sm text-primary font-semibold shrink-0">Milestone 2</span>
+  </div>
+
+  <!-- Chat Messages Area -->
+  <main id="chat-messages" class="flex-1 px-4 py-5 space-y-4 overflow-y-auto">
+    <div class="flex justify-center">
+      <span class="px-3 py-0.5 rounded-full bg-soft-beige border border-border-beige text-label-sm text-deep-espresso/80">Today</span>
+    </div>
+
+    <div class="max-w-[82%] space-y-1">
+      <div class="p-3.5 rounded-2xl rounded-bl-sm bg-card-surface border border-border-beige text-body-sm text-deep-espresso leading-relaxed shadow-sm">
+        Good morning Ananya! I&#39;ve uploaded the staging build for Milestone 2 (Order &amp; GST Invoice Portal).
+      </div>
+      <span class="block text-label-sm text-deep-espresso/75 px-1">10:03 AM</span>
+    </div>
+
+    <div class="ml-auto max-w-[82%] space-y-1">
+      <div class="p-3.5 rounded-2xl rounded-br-sm bg-primary text-on-primary text-body-sm leading-relaxed shadow-sm">
+        Thanks Priya! Our operations team is reviewing the GST export flow now.
+      </div>
+      <span class="block text-right text-label-sm text-deep-espresso/75 px-1">10:05 AM · Seen</span>
+    </div>
+
+    <div class="max-w-[82%] space-y-1">
+      <div class="p-3.5 rounded-2xl rounded-bl-sm bg-card-surface border border-border-beige text-body-sm text-deep-espresso leading-relaxed shadow-sm">
+        Let me know if any HSN summary columns need adjustments before final sign-off.
+      </div>
+      <span class="block text-label-sm text-deep-espresso/75 px-1">10:08 AM</span>
+    </div>
+  </main>
+
+  <!-- Quick Replies & Message Composer -->
+  <footer class="mt-auto bg-card-surface border-t border-border-beige">
+    <div class="px-4 pt-2.5 pb-1 flex items-center gap-2 overflow-x-auto">
+      <button type="button" class="quick-reply px-3 py-1 rounded-full bg-warm-ivory border border-border-beige text-label-sm font-medium text-deep-espresso shrink-0 hover:bg-soft-beige">Looks great, approving!</button>
+      <button type="button" class="quick-reply px-3 py-1 rounded-full bg-warm-ivory border border-border-beige text-label-sm font-medium text-deep-espresso shrink-0 hover:bg-soft-beige">Schedule quick call</button>
+    </div>
+    <form id="chat-form" class="p-3.5 flex items-center gap-2">
+      <button type="button" aria-label="Attach file" class="w-10 h-10 rounded-full bg-warm-ivory border border-border-beige flex items-center justify-center text-deep-espresso shrink-0 hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"></path></svg>
+      </button>
+      <input id="chat-input" type="text" placeholder="Message Priya Sharma..." aria-label="Message input" class="flex-1 min-w-0 h-11 rounded-full border border-border-beige bg-warm-ivory px-4 text-body-sm text-deep-espresso placeholder:text-deep-espresso/75 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+      <button type="submit" class="h-11 px-5 rounded-full bg-primary text-on-primary text-label-sm font-semibold shrink-0 hover:bg-primary-hover transition-colors">Send</button>
+    </form>
+  </footer>
+
+  <script>
+    (function () {
+      const chatMessages = document.getElementById('chat-messages');
+      const chatInput = document.getElementById('chat-input');
+      function appendOutgoing(text) {
+        const wrap = document.createElement('div');
+        wrap.className = 'ml-auto max-w-[82%] space-y-1';
+        wrap.innerHTML = '<div class="p-3.5 rounded-2xl rounded-br-sm bg-primary text-on-primary text-body-sm leading-relaxed shadow-sm"></div><span class="block text-right text-label-sm text-deep-espresso/75 px-1">Just now</span>';
+        wrap.firstChild.textContent = text;
+        chatMessages.appendChild(wrap);
+      }
+      document.getElementById('chat-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const val = chatInput.value.trim();
+        if (!val) return;
+        appendOutgoing(val);
+        chatInput.value = '';
+      });
+      document.querySelectorAll('.quick-reply').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          chatInput.value = btn.textContent;
+          chatInput.focus();
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>

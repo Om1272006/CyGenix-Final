@@ -1,0 +1,824 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01. Freelancer Home Dashboard &amp; Opportunities Feed — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="FreelancerHomeDashboard.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <button type="button" onclick="toggleMobileNav()" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Menu</button>
+    </header>
+
+    <!-- LEFT SIDEBAR: Navigation -->
+    <aside id="user-sidebar" class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div>
+            <span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span>
+            <span class="font-label text-label-sm text-deep-espresso">Talent Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="FreelancerHomeDashboard.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">home</span><span>Home</span>
+          </a>
+          <a href="#opportunities-feed" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">explore</span><span>Explore Opportunities</span>
+          </a>
+          <a href="../contributor-work-hub/ContributorWorkHub.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">fact_check</span><span>My Applications</span>
+          </a>
+          <a href="../contributor-work-hub/ContributorWorkHub.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Work</span>
+          </a>
+          <a href="#social-feed" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">collections_bookmark</span><span>My Portfolio</span>
+          </a>
+          <a href="../contributor-work-hub/ContributorWorkHub.html#templates" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">layers</span><span>My Templates</span>
+          </a>
+          <a href="../contributor-dashboard/ContributorDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">account_balance_wallet</span><span>Earnings &amp; Wallet</span>
+          </a>
+          <a href="#profile-overview" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">person</span><span>My Profile</span>
+          </a>
+          <a href="#notif-dropdown" onclick="toggleDropdown(&#39;notif-dropdown&#39;, true); return false;" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../shared-disputes-support/DisputesSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige flex flex-col gap-2.5">
+        <a href="../shared-disputes-support/DisputesSupport.html" class="flex items-center gap-2 px-3 py-1.5 rounded hover:bg-warm-ivory font-label text-label-sm text-deep-espresso">
+          <span class="material-symbols-outlined text-[16px] text-muted-brown">help</span><span>Help Center</span>
+        </a>
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1">
+            <p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p>
+          </div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- MAIN SHELL (Top Nav + Center Area + Right Sidebar) -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- TOP NAVIGATION -->
+      <header class="px-4 sm:px-8 py-4 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div class="relative flex-1 min-w-[220px] max-w-xl">
+          <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+          <input id="global-user-search" type="search" onfocus="toggleDropdown(&#39;user-search-dropdown&#39;, true)" oninput="filterSearchQuickJump(this.value)" aria-label="Search opportunities, skills, people or projects" placeholder="Search opportunities, skills, people or projects..." class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div id="user-search-dropdown" class="hidden absolute left-0 right-0 top-12 z-40 bg-card-surface border border-border-beige rounded-md p-3 shadow-sm flex flex-col gap-2">
+            <div class="flex items-center justify-between px-2">
+              <span class="font-label text-label-sm text-muted-brown">Search Categories: Opportunities · Skills · Businesses · People · Projects</span>
+              <button type="button" onclick="toggleDropdown(&#39;user-search-dropdown&#39;, false)" class="font-label text-label-sm text-primary">Close</button>
+            </div>
+            <a href="#opportunities-feed" onclick="toggleDropdown(&#39;user-search-dropdown&#39;, false)" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>Fleet Temperature Dashboard UI · Vardhan Cold Chain</span><span class="font-label text-label-sm text-muted-brown">Project</span></a>
+            <a href="#opportunities-feed" onclick="toggleDropdown(&#39;user-search-dropdown&#39;, false)" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>UI/UX Design &amp; React Retainer · Kaveri Retail</span><span class="font-label text-label-sm text-muted-brown">Contract</span></a>
+            <a href="#social-feed" onclick="toggleDropdown(&#39;user-search-dropdown&#39;, false)" class="px-2.5 py-2 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso flex items-center justify-between"><span>Priya Sharma · Full Stack Developer</span><span class="font-label text-label-sm text-muted-brown">People</span></a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 sm:gap-3 relative">
+          <!-- Persistent Credit Balance Widget -->
+          <a href="../contributor-dashboard/ContributorDashboard.html" aria-label="Available Wallet Balance: 260 Credits" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card-surface border border-antique-bronze hover:border-primary text-deep-espresso shadow-sm transition-colors">
+            <span class="material-symbols-outlined text-[17px] text-primary">account_balance_wallet</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">260 Credits</span>
+            <span class="hidden sm:inline font-label text-label-sm text-muted-brown border-l border-border-beige pl-2">Available</span>
+          </a>
+
+          <!-- Notifications Icon -->
+          <button type="button" onclick="toggleDropdown(&#39;notif-dropdown&#39;)" aria-label="Notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </button>
+
+          <!-- Notifications Dropdown -->
+          <div id="notif-dropdown" class="hidden absolute right-20 top-12 z-40 w-80 bg-card-surface border border-border-beige rounded-md p-4 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-deep-espresso">Notifications (3)</span>
+              <button type="button" onclick="toggleDropdown(&#39;notif-dropdown&#39;, false)" class="font-label text-label-sm text-primary">Close</button>
+            </div>
+            <div class="divide-y divide-border-beige text-body-sm">
+              <div class="py-2">
+                <p class="font-label text-label-sm text-deep-espresso">New Skill-Matched Opportunity</p>
+                <p class="text-label-sm text-muted-brown">TechNova Solutions posted a 65 Credits Instant Task · 20m ago</p>
+              </div>
+              <div class="py-2">
+                <p class="font-label text-label-sm text-deep-espresso">Application Shortlisted</p>
+                <p class="text-label-sm text-muted-brown">Kaveri Retail viewed your portfolio · 2h ago</p>
+              </div>
+              <div class="py-2">
+                <p class="font-label text-label-sm text-deep-espresso">Wallet Credited — 120 Credits</p>
+                <p class="text-label-sm text-muted-brown">Landing Page Audit approved · Yesterday</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Messages Icon -->
+          <button type="button" onclick="toggleDropdown(&#39;messages-dropdown&#39;)" aria-label="Messages" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">chat_bubble_outline</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary font-label text-label-sm flex items-center justify-center">2</span>
+          </button>
+
+          <!-- Messages Panel -->
+          <div id="messages-dropdown" class="hidden absolute right-10 top-12 z-40 w-80 bg-card-surface border border-border-beige rounded-md p-4 shadow-sm flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-deep-espresso">Messages</span>
+              <button type="button" onclick="toggleDropdown(&#39;messages-dropdown&#39;, false)" class="font-label text-label-sm text-primary">Close</button>
+            </div>
+            <div class="divide-y divide-border-beige text-body-sm">
+              <div class="py-2">
+                <p class="font-label text-label-sm text-deep-espresso">Ananya Kulkarni · TechNova</p>
+                <p class="text-label-sm text-muted-brown">&#34;Can you share the Figma link by Friday?&#34; · 1h ago</p>
+              </div>
+              <div class="py-2">
+                <p class="font-label text-label-sm text-deep-espresso">Priya Sharma</p>
+                <p class="text-label-sm text-muted-brown">&#34;Loved your design system breakdown!&#34; · 4h ago</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- User Avatar & Account Dropdown -->
+          <button type="button" onclick="toggleDropdown(&#39;user-account-dropdown&#39;)" aria-label="Account menu" class="flex items-center gap-2 pl-1 pr-2.5 py-1 rounded-full bg-card-surface border border-border-beige hover:border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-7 h-7 rounded-full object-cover">
+            <span class="font-label text-label-sm text-deep-espresso hidden sm:inline">Divyansh</span>
+            <span class="material-symbols-outlined text-[16px] text-muted-brown">expand_more</span>
+          </button>
+
+          <div id="user-account-dropdown" class="hidden absolute right-0 top-12 z-40 w-56 bg-card-surface border border-border-beige rounded-md p-2 shadow-sm flex flex-col gap-1">
+            <div class="px-3 py-2 border-b border-border-beige">
+              <p class="font-label text-label-sm text-deep-espresso">Divyansh Rao</p>
+              <p class="font-body text-label-sm text-muted-brown">260 Credits · Level 2</p>
+            </div>
+            <button type="button" onclick="openModal(&#39;modal-verification&#39;); toggleDropdown(&#39;user-account-dropdown&#39;, false)" class="text-left px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Verification Status (2/5)</button>
+            <a href="../contributor-dashboard/ContributorDashboard.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Earnings &amp; Wallet</a>
+            <a href="../shared-disputes-support/DisputesSupport.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-body text-body-sm text-deep-espresso">Settings &amp; Support</a>
+            <a href="../01-04-login/Login.html" class="px-3 py-1.5 rounded hover:bg-warm-ivory font-label text-label-sm text-error">Logout</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- TWO-COLUMN BODY (Center Area + Right Sidebar) -->
+      <div class="flex-1 px-4 sm:px-8 py-6 max-w-7xl mx-auto w-full flex flex-col xl:flex-row gap-6 items-start">
+        <!-- CENTER AREA: Welcome + Opportunities Feed + Social Feed -->
+        <main class="flex-1 min-w-0 w-full flex flex-col gap-6">
+          <!-- Status Toast -->
+          <div id="user-toast" class="hidden px-4 py-2.5 rounded bg-success-container text-on-success-container font-label text-label-sm items-center justify-between" role="status">
+            <span id="user-toast-text">Action recorded.</span>
+            <button type="button" onclick="document.getElementById(&#39;user-toast&#39;).classList.add(&#39;hidden&#39;)" class="font-label text-label-sm underline ml-4">Dismiss</button>
+          </div>
+
+          <!-- 5. WELCOME / PROFILE OVERVIEW SECTION -->
+          <section id="profile-overview" class="bg-card-surface border border-border-beige rounded-md p-6 flex flex-col gap-4 shadow-sm">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <h1 class="font-display text-display-lg-mobile sm:text-headline-lg text-deep-espresso">Good morning, Divyansh!</h1>
+                <p class="font-body text-body-md text-muted-brown text-pretty">Discover opportunities, showcase your skills and turn your work into earnings.</p>
+              </div>
+              <button type="button" onclick="openModal(&#39;modal-verification&#39;)" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm whitespace-nowrap">Complete Your Profile</button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 border-t border-border-beige">
+              <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">Profile Completion</span>
+                <p class="font-metric text-title-md text-deep-espresso tabular-nums">78%</p>
+              </div>
+              <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">Verification Status</span>
+                <p class="font-label text-label-md text-warning mt-0.5">2/5 Stages Done</p>
+              </div>
+              <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">Skill Level</span>
+                <p class="font-label text-label-md text-deep-espresso mt-0.5">Level 2 · Intermediate</p>
+              </div>
+              <div class="p-3 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">Availability</span>
+                <p class="font-label text-label-md text-success mt-0.5">Available · 25 hrs/wk</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <div class="flex-1 h-2 rounded-full bg-soft-beige overflow-hidden">
+                <div class="h-full bg-primary rounded-full" style="width: 78%;"></div>
+              </div>
+              <span class="font-label text-label-sm text-muted-brown tabular-nums whitespace-nowrap">78% complete</span>
+            </div>
+          </section>
+
+          <!-- 7. OPPORTUNITIES FEED — MOST IMPORTANT FEATURE -->
+          <section id="opportunities-feed" class="flex flex-col gap-4">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <h2 class="font-headline text-headline-md text-deep-espresso">Opportunities For You</h2>
+                <p class="font-body text-body-sm text-deep-espresso">Discover work that matches your skills and interests — no endless bidding.</p>
+              </div>
+              <a href="../contributor-work-hub/ContributorWorkHub.html" class="px-3.5 py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">
+                <span>View All Opportunities</span><span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+              </a>
+            </div>
+
+            <!-- Search, Filter Drawer Trigger & Sort -->
+            <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col gap-3 shadow-sm">
+              <div class="flex flex-wrap items-center gap-3">
+                <div class="relative flex-1 min-w-[200px]">
+                  <span class="material-symbols-outlined text-[17px] text-muted-brown absolute left-3 top-1/2 -translate-y-1/2">search</span>
+                  <input id="opp-search" type="search" oninput="filterOpportunities()" placeholder="Search opportunities by title, skill, or business..." aria-label="Search Opportunities" class="w-full rounded border border-border-beige bg-warm-ivory pl-9 pr-3 py-1.5 font-body text-body-sm text-deep-espresso">
+                </div>
+                <button type="button" onclick="openModal(&#39;drawer-filters&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[16px]">tune</span><span>Filter</span>
+                </button>
+                <select id="opp-sort" onchange="showUserToast(&#39;Sorted by &#39; + this.value)" aria-label="Sort opportunities" class="rounded border border-border-beige bg-warm-ivory px-3 py-1.5 font-body text-body-sm text-deep-espresso">
+                  <option value="Recommended">Sort By Recommended</option>
+                  <option value="Latest">Sort By Latest</option>
+                </select>
+              </div>
+
+              <!-- Opportunity Type Filter Tabs -->
+              <div class="flex flex-wrap gap-2">
+                <button type="button" onclick="setOppType(&#39;all&#39;, this)" class="opp-tab px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">All Opportunities (3)</button>
+                <button type="button" onclick="setOppType(&#39;instant&#39;, this)" class="opp-tab px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Instant Earning</button>
+                <button type="button" onclick="setOppType(&#39;project&#39;, this)" class="opp-tab px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Project Based</button>
+                <button type="button" onclick="setOppType(&#39;contract&#39;, this)" class="opp-tab px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Contract Based</button>
+              </div>
+            </div>
+
+            <!-- Opportunity Cards -->
+            <div id="opp-list" class="flex flex-col gap-4">
+              <!-- A. INSTANT EARNING CARD -->
+              <article data-type="instant" class="opp-card bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-col gap-3 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-8 h-8 rounded object-cover border border-border-beige">
+                    <span class="font-label text-label-md text-deep-espresso">TechNova Solutions</span>
+                    <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+                      <span class="material-symbols-outlined text-[13px]">verified</span><span>Verified Business</span>
+                    </span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">INSTANT EARNING</span>
+                </div>
+
+                <div>
+                  <h3 class="font-headline text-headline-sm text-deep-espresso">Design 3 LinkedIn Carousel Banners for B2B Launch</h3>
+                  <p class="font-body text-body-sm text-muted-brown mt-1 text-pretty">Create 3 editorial-style carousel slides (1080×1350px) highlighting our Tally Prime GST sync workflow using brand typography.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Figma</span>
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Brand Copy</span>
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Social Design</span>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 p-3 rounded bg-warm-ivory border border-border-beige text-label-sm">
+                  <div><span class="text-muted-brown block">Fixed Reward</span><strong class="font-metric text-deep-espresso tabular-nums">65 Credits</strong></div>
+                  <div><span class="text-muted-brown block">Est. Time</span><strong class="text-deep-espresso tabular-nums">3 Hours</strong></div>
+                  <div><span class="text-muted-brown block">Slots</span><strong class="text-deep-espresso tabular-nums">2 of 3 Left</strong></div>
+                  <div><span class="text-muted-brown block">Deadline</span><strong class="text-deep-espresso tabular-nums">07 Dec 2026</strong></div>
+                  <div><span class="text-muted-brown block">Difficulty</span><strong class="text-deep-espresso">Intermediate</strong></div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                  <span class="font-label text-label-sm text-muted-brown inline-flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-[16px] text-primary">auto_awesome</span>
+                    <span>AI Verification Required (Human review appeal available)</span>
+                  </span>
+                  <div class="flex gap-2">
+                    <button type="button" onclick="openOppDetail(&#39;Design 3 LinkedIn Carousel Banners&#39;, &#39;Instant Earning · 65 Credits&#39;, &#39;Discover Task → Accept Task → Complete Task → Submit Work → AI Verification → Approval → Wallet Credit.&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">View Details</button>
+                    <button type="button" onclick="showUserToast(&#39;Task preview opened — sign in with verified skills to accept live tasks.&#39;)" class="px-4 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Start Task</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- B. PROJECT BASED CARD -->
+              <article data-type="project" class="opp-card bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-label text-label-sm">VC</span>
+                    <span class="font-label text-label-md text-deep-espresso">Vardhan Cold Chain</span>
+                    <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+                      <span class="material-symbols-outlined text-[13px]">verified</span><span>Verified Business</span>
+                    </span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">PROJECT BASED</span>
+                </div>
+
+                <div>
+                  <h3 class="font-headline text-headline-sm text-deep-espresso">Fleet Temperature Monitoring Dashboard UI</h3>
+                  <p class="font-body text-body-sm text-muted-brown mt-1 text-pretty">Design and build responsive frontend views for 40+ cold-storage trucks with alert thresholds and dispatch logs.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">React</span>
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">UI/UX Design</span>
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Tailwind CSS</span>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 p-3 rounded bg-warm-ivory border border-border-beige text-label-sm">
+                  <div><span class="text-muted-brown block">Project Budget</span><strong class="font-metric text-deep-espresso tabular-nums">420 Credits</strong></div>
+                  <div><span class="text-muted-brown block">Duration</span><strong class="text-deep-espresso tabular-nums">3 Weeks</strong></div>
+                  <div><span class="text-muted-brown block">Experience</span><strong class="text-deep-espresso">1–3 Years</strong></div>
+                  <div><span class="text-muted-brown block">Positions</span><strong class="text-deep-espresso tabular-nums">1 Open</strong></div>
+                  <div><span class="text-muted-brown block">Deadline</span><strong class="text-deep-espresso tabular-nums">12 Dec 2026</strong></div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                  <span class="font-label text-label-sm text-success">Status: Open · Skill-Matched (No Bidding)</span>
+                  <div class="flex gap-2">
+                    <button type="button" onclick="openOppDetail(&#39;Fleet Temperature Monitoring Dashboard UI&#39;, &#39;Project Based · 420 Credits&#39;, &#39;Discover Project → View Details → Apply → Business Reviews Profile → Selection → Workspace → Approval → Payment. Unselected proposals can be converted into a portfolio case study with permission.&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">View Project</button>
+                    <button type="button" onclick="showUserToast(&#39;Interest draft opened (demo mode — no live application sent).&#39;)" class="px-4 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Apply / Express Interest</button>
+                  </div>
+                </div>
+              </article>
+
+              <!-- C. CONTRACT BASED CARD -->
+              <article data-type="contract" class="opp-card bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded bg-soft-beige border border-border-beige text-deep-espresso flex items-center justify-center font-label text-label-sm">KR</span>
+                    <span class="font-label text-label-md text-deep-espresso">Kaveri Retail Pvt. Ltd.</span>
+                    <span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
+                      <span class="material-symbols-outlined text-[13px]">verified</span><span>Verified Business</span>
+                    </span>
+                  </div>
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">CONTRACT BASED</span>
+                </div>
+
+                <div>
+                  <h3 class="font-headline text-headline-sm text-deep-espresso">Part-Time UI/UX &amp; Frontend Specialist</h3>
+                  <p class="font-body text-body-sm text-muted-brown mt-1 text-pretty">Ongoing design system maintenance, storefront checkout optimization, and weekly sprint releases for our B2B portal.</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Figma</span>
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">React</span>
+                  <span class="px-2.5 py-0.5 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Design Systems</span>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 p-3 rounded bg-warm-ivory border border-border-beige text-label-sm">
+                  <div><span class="text-muted-brown block">Monthly Value</span><strong class="font-metric text-deep-espresso tabular-nums">680 Credits/mo</strong></div>
+                  <div><span class="text-muted-brown block">Duration</span><strong class="text-deep-espresso tabular-nums">6 Months</strong></div>
+                  <div><span class="text-muted-brown block">Arrangement</span><strong class="text-deep-espresso">Remote</strong></div>
+                  <div><span class="text-muted-brown block">Commitment</span><strong class="text-deep-espresso tabular-nums">20 hrs/wk</strong></div>
+                  <div><span class="text-muted-brown block">Level</span><strong class="text-deep-espresso">Mid-Level</strong></div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                  <span class="font-label text-label-sm text-muted-brown">Contract Type: Monthly Retainer</span>
+                  <div class="flex gap-2">
+                    <button type="button" onclick="openOppDetail(&#39;Part-Time UI/UX &amp; Frontend Specialist&#39;, &#39;Contract Based · 680 Credits/mo&#39;, &#39;Discover Contract → View Details → Apply → Business Review → Discussion → Agreement → Active Contract → Scheduled Payments.&#39;)" class="px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">View Details</button>
+                    <button type="button" onclick="showUserToast(&#39;Contract application draft opened (demo mode).&#39;)" class="px-4 py-1.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Apply Now</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 6 & 10. CREATE POST + SOCIAL FEED -->
+          <section id="social-feed" class="flex flex-col gap-4 pt-2 border-t border-border-beige">
+            <h2 class="font-headline text-headline-md text-deep-espresso">Community &amp; Work Showcases</h2>
+
+            <!-- Create Post Card -->
+            <div class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3.5 shadow-sm">
+              <div class="flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-10 h-10 rounded-full object-cover shrink-0">
+                <button type="button" onclick="openModal(&#39;modal-create-post&#39;)" class="flex-1 text-left rounded-full border border-border-beige bg-warm-ivory px-4 py-2 font-body text-body-sm text-muted-brown hover:border-primary">
+                  Share something with the CyGenix community...
+                </button>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" onclick="openModal(&#39;modal-create-post&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">image</span><span>Add Photo</span></button>
+                  <button type="button" onclick="openModal(&#39;modal-create-post&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">videocam</span><span>Add Video</span></button>
+                  <button type="button" onclick="openModal(&#39;modal-create-post&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">work</span><span>Add Project</span></button>
+                  <button type="button" onclick="openModal(&#39;modal-create-post&#39;)" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-primary">emoji_events</span><span>Share Achievement</span></button>
+                </div>
+                <button type="button" onclick="openModal(&#39;modal-create-post&#39;)" class="px-4 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Create Post</button>
+              </div>
+            </div>
+
+            <!-- Social Feed Post 1 -->
+            <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Sharma" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <div class="flex items-center gap-1.5">
+                      <span class="font-label text-label-md text-deep-espresso">Priya Sharma</span>
+                      <span class="material-symbols-outlined text-[15px] text-success" title="Email, Mobile &amp; Skills Verified">verified</span>
+                    </div>
+                    <p class="font-body text-label-sm text-muted-brown">Full Stack Developer · Project Showcase · 2h ago</p>
+                  </div>
+                </div>
+                <button type="button" onclick="toggleSavePost(this)" aria-label="Save post" class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Save</button>
+              </div>
+              <p class="font-body text-body-md text-deep-espresso text-pretty">Just wrapped up a 3-week B2B supplier portal build on CyGenix. Structuring clear milestone acceptance criteria upfront saved 6 hours of revisions.</p>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBSmYaPkmpIVe9Chw7Prlm74wOYMaajJ5F8Wb5ZNkWVqjjX1K04pIv3zM6_-zw0rOFqgJdaLgqA2ClcytfQlgoXWMDhNFeQFcWIqUB2ALvE41OBhLtt6eN18bTSBuZZg1ujrnRAAA7N_x-W_fRwxsJ8Wd9c6hnCv3e1v6X6fKbi4qIoRKe0ndjev0hgV8DhnSF1PLTTB5O1vp14AMHjsoyXc3wa0vyyZARcewRcOpUg5XFD4a5DzdnTso2-zOR" alt="B2B supplier portal project showcase" class="w-full h-52 object-cover rounded border border-border-beige">
+              <div class="flex items-center gap-5 pt-2 border-t border-border-beige">
+                <button type="button" onclick="toggleLike(this)" class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 hover:text-primary"><span class="material-symbols-outlined text-[17px]">thumb_up</span><span>Like (24)</span></button>
+                <button type="button" onclick="showUserToast(&#39;Comments drawer opened (demo).&#39;)" class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 hover:text-primary"><span class="material-symbols-outlined text-[17px]">comment</span><span>Comment (6)</span></button>
+                <button type="button" onclick="showUserToast(&#39;Post link copied.&#39;)" class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 hover:text-primary"><span class="material-symbols-outlined text-[17px]">share</span><span>Share</span></button>
+              </div>
+            </article>
+
+            <!-- Social Feed Post 2 -->
+            <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9EYx8F_53JTa--q32pUlKy8kika9_hTtHOW5Ucf907FMMJ7GHYQz4JEFS1gZWe0t12_zuyw9OeFySZBZnk8C4Ua6FjNPkGOWlWplT-poa7M0Hi3gqDQHe7Us4gwpZhNBwJclJyk8UKMnc9oz4MLAQT8OLpnC2CcXQcy5RqPBydkYVyYoZe6qQAUsiQRwHlUvD6biLKDd8mhGtfAHVMeLrKld6dx_S559bVlcZF9CPR3y3vxR5duQa" alt="Vikram Joshi" class="w-10 h-10 rounded-full object-cover">
+                  <div>
+                    <p class="font-label text-label-md text-deep-espresso">Vikram Joshi</p>
+                    <p class="font-body text-label-sm text-muted-brown">Automation Engineer · Learning Update · 5h ago</p>
+                  </div>
+                </div>
+                <button type="button" onclick="toggleSavePost(this)" aria-label="Save post" class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Save</button>
+              </div>
+              <p class="font-body text-body-md text-deep-espresso text-pretty">Completed my Tally Prime XML reconciliation case study from a recent project demo. Turning rejected or sample proposals into verified case studies is a great way to build credibility.</p>
+              <div class="flex items-center gap-5 pt-2 border-t border-border-beige">
+                <button type="button" onclick="toggleLike(this)" class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 hover:text-primary"><span class="material-symbols-outlined text-[17px]">thumb_up</span><span>Like (18)</span></button>
+                <button type="button" onclick="showUserToast(&#39;Comments drawer opened (demo).&#39;)" class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 hover:text-primary"><span class="material-symbols-outlined text-[17px]">comment</span><span>Comment (3)</span></button>
+                <button type="button" onclick="showUserToast(&#39;Post link copied.&#39;)" class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1.5 hover:text-primary"><span class="material-symbols-outlined text-[17px]">share</span><span>Share</span></button>
+              </div>
+            </article>
+          </section>
+        </main>
+
+        <!-- 9. RIGHT SIDEBAR: Personalized User Information -->
+        <aside class="w-full xl:w-80 shrink-0 flex flex-col gap-5">
+          <!-- A. Profile Completion -->
+          <section class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+            <div class="flex items-center gap-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-11 h-11 rounded-full object-cover border border-border-beige">
+              <div>
+                <p class="font-label text-label-md text-deep-espresso">Divyansh Rao</p>
+                <p class="font-body text-label-sm text-muted-brown">78% Profile Complete</p>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-2 text-center p-2.5 rounded bg-warm-ivory border border-border-beige">
+              <div><span class="font-metric text-label-md text-deep-espresso tabular-nums block">6</span><span class="font-label text-label-sm text-muted-brown">Skills</span></div>
+              <div><span class="font-metric text-label-md text-deep-espresso tabular-nums block">2</span><span class="font-label text-label-sm text-muted-brown">Portfolio</span></div>
+              <div><span class="font-metric text-label-md text-warning tabular-nums block">2/5</span><span class="font-label text-label-sm text-muted-brown">Verified</span></div>
+            </div>
+            <button type="button" onclick="openModal(&#39;modal-verification&#39;)" class="w-full py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">Complete Profile</button>
+          </section>
+
+          <!-- B. Earnings Overview -->
+          <section class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Earnings Overview</h2>
+            <div class="grid grid-cols-2 gap-2.5">
+              <div class="p-2.5 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">Total Earnings</span>
+                <p class="font-metric text-title-sm text-deep-espresso tabular-nums">1,420 Cr</p>
+              </div>
+              <div class="p-2.5 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">This Month</span>
+                <p class="font-metric text-title-sm text-deep-espresso tabular-nums">340 Cr</p>
+              </div>
+              <div class="p-2.5 rounded bg-warm-ivory border border-border-beige">
+                <span class="font-label text-label-sm text-muted-brown">Pending</span>
+                <p class="font-metric text-title-sm text-warning tabular-nums">120 Cr</p>
+              </div>
+              <div class="p-2.5 rounded bg-primary-container border border-antique-bronze">
+                <span class="font-label text-label-sm text-on-primary-container">Wallet</span>
+                <p class="font-metric text-title-sm text-deep-espresso tabular-nums">260 Cr</p>
+              </div>
+            </div>
+            <a href="../contributor-dashboard/ContributorDashboard.html" class="w-full py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso text-center">View Wallet →</a>
+          </section>
+
+          <!-- C. Recommended Opportunities -->
+          <section class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Recommended For You</h2>
+            <div class="divide-y divide-border-beige">
+              <a href="#opportunities-feed" class="block py-2.5 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">Landing Page UX Audit</p>
+                <p class="font-body text-label-sm text-muted-brown">Instant Task · 45 Credits · 2h</p>
+              </a>
+              <a href="#opportunities-feed" class="block py-2.5 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">Tally Sync UI Prototype</p>
+                <p class="font-body text-label-sm text-muted-brown">Project · 280 Credits · 2 wks</p>
+              </a>
+              <a href="#opportunities-feed" class="block py-2.5 hover:bg-warm-ivory rounded px-1">
+                <p class="font-label text-label-sm text-deep-espresso">Product Launch Reels</p>
+                <p class="font-body text-label-sm text-muted-brown">Instant Task · 90 Credits · 1d</p>
+              </a>
+            </div>
+          </section>
+
+          <!-- D. Trending Skills -->
+          <section class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Trending Skills</h2>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">UI/UX Design</span>
+              <span class="px-2.5 py-1 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Python</span>
+              <span class="px-2.5 py-1 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">React</span>
+              <span class="px-2.5 py-1 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">AI Automation</span>
+              <span class="px-2.5 py-1 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Video Editing</span>
+              <span class="px-2.5 py-1 rounded bg-soft-beige font-label text-label-sm text-deep-espresso">Digital Marketing</span>
+            </div>
+          </section>
+
+          <!-- E. Community Highlights -->
+          <section class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-3 shadow-sm">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Community Highlights</h2>
+            <div class="flex flex-col gap-2.5 text-body-sm">
+              <div class="p-2.5 rounded bg-warm-ivory border border-border-beige">
+                <p class="font-label text-label-sm text-deep-espresso">Neha Deshmukh</p>
+                <p class="text-label-sm text-muted-brown">Earned Skills Verified badge in AI Automation</p>
+              </div>
+              <div class="p-2.5 rounded bg-warm-ivory border border-border-beige">
+                <p class="font-label text-label-sm text-deep-espresso">Rohan Verma</p>
+                <p class="text-label-sm text-muted-brown">Published Tally XML Case Study (42 likes)</p>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALS & DRAWERS -->
+  <!-- Create Post Modal -->
+  <div id="modal-create-post" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="cp-title">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-lg w-full p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h2 id="cp-title" class="font-headline text-headline-sm text-deep-espresso">Create Community Post</h2>
+        <button type="button" onclick="closeModal(&#39;modal-create-post&#39;)" class="font-label text-label-sm text-muted-brown">Close</button>
+      </div>
+      <select aria-label="Post category" class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm">
+        <option>Project Showcase</option><option>Work Achievement</option><option>Skill &amp; Learning Update</option><option>Certificate</option><option>Professional Insight</option><option>Portfolio Update</option><option>General Update</option>
+      </select>
+      <textarea id="cp-body" rows="4" placeholder="Share a milestone, insight, or project link with the CyGenix community..." aria-label="Post text" class="w-full rounded border border-border-beige bg-warm-ivory p-3 font-body text-body-sm"></textarea>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal(&#39;modal-create-post&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Cancel</button>
+        <button type="button" onclick="closeModal(&#39;modal-create-post&#39;); showUserToast(&#39;Post preview created (demo mode).&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Publish Post</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Advanced Filter Drawer -->
+  <div id="drawer-filters" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex justify-end" role="dialog" aria-modal="true" aria-labelledby="flt-title">
+    <div class="bg-card-surface border-l border-border-beige w-full max-w-sm p-6 flex flex-col gap-4 overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-border-beige pb-3">
+        <h2 id="flt-title" class="font-headline text-headline-sm text-deep-espresso">Filter Opportunities</h2>
+        <button type="button" onclick="closeModal(&#39;drawer-filters&#39;)" class="font-label text-label-sm text-muted-brown">Close</button>
+      </div>
+      <div class="flex flex-col gap-3 text-body-sm">
+        <div><label class="block font-label text-label-sm mb-1">Opportunity Type</label><select class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-1.5"><option>All Types</option><option>Instant Earning</option><option>Project Based</option><option>Contract Based</option></select></div>
+        <div><label class="block font-label text-label-sm mb-1">Skill Category</label><select class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-1.5"><option>All Skills</option><option>UI/UX Design</option><option>Frontend &amp; React</option><option>AI Automation</option></select></div>
+        <div><label class="block font-label text-label-sm mb-1">Compensation Range</label><select class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-1.5"><option>Any Credits</option><option>50–150 Credits</option><option>150–500 Credits</option><option>500+ Credits</option></select></div>
+        <div><label class="block font-label text-label-sm mb-1">Experience Level</label><select class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-1.5"><option>Any Level</option><option>Beginner / Student</option><option>Intermediate</option><option>Senior</option></select></div>
+        <div><label class="block font-label text-label-sm mb-1">Work Arrangement</label><select class="w-full rounded border border-border-beige bg-warm-ivory px-3 py-1.5"><option>Remote / On-site / Hybrid</option><option>Remote</option><option>Hybrid</option><option>On-site</option></select></div>
+        <label class="flex items-center gap-2 pt-1"><input type="checkbox" checked><span>Verified Businesses Only</span></label>
+      </div>
+      <div class="flex justify-end gap-2 pt-3 border-t border-border-beige">
+        <button type="button" onclick="closeModal(&#39;drawer-filters&#39;); showUserToast(&#39;Filters reset.&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Reset Filters</button>
+        <button type="button" onclick="closeModal(&#39;drawer-filters&#39;); showUserToast(&#39;Filters applied.&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Apply Filters</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Opportunity Detail Modal -->
+  <div id="modal-opp-detail" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-lg w-full p-6 flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h2 id="od-title" class="font-headline text-headline-sm text-deep-espresso">Opportunity Details</h2>
+        <button type="button" onclick="closeModal(&#39;modal-opp-detail&#39;)" class="font-label text-label-sm text-muted-brown">Close</button>
+      </div>
+      <p id="od-meta" class="font-label text-label-md text-primary"></p>
+      <p id="od-flow" class="font-body text-body-sm text-muted-brown"></p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-opp-detail&#39;)" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige font-label text-label-sm">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- User Verification Status Modal (Honest Partial State) -->
+  <div id="modal-verification" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-card-surface border border-border-beige rounded-md max-w-md w-full p-6 flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-sm text-deep-espresso">Profile &amp; Verification Progress</h2>
+        <button type="button" onclick="closeModal(&#39;modal-verification&#39;)" class="font-label text-label-sm text-muted-brown">Close</button>
+      </div>
+      <div class="divide-y divide-border-beige text-body-sm">
+        <div class="py-2 flex justify-between"><span>1. Email Verified</span><span class="font-label text-success">Completed</span></div>
+        <div class="py-2 flex justify-between"><span>2. Mobile Verified</span><span class="font-label text-success">Completed</span></div>
+        <div class="py-2 flex justify-between"><span>3. Identity Verification</span><span class="font-label text-warning">Pending Upload</span></div>
+        <div class="py-2 flex justify-between"><span>4. Skills Verified</span><span class="font-label text-muted-brown">Not Started</span></div>
+        <div class="py-2 flex justify-between"><span>5. Portfolio Reviewed</span><span class="font-label text-muted-brown">Not Started</span></div>
+      </div>
+      <div class="flex justify-end pt-2">
+        <button type="button" onclick="closeModal(&#39;modal-verification&#39;)" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      var sb = document.getElementById('user-sidebar');
+      if (sb) sb.classList.toggle('hidden');
+    }
+    function toggleDropdown(id, force) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      if (force === true) el.classList.remove('hidden');
+      else if (force === false) el.classList.add('hidden');
+      else el.classList.toggle('hidden');
+    }
+    function openModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.remove('hidden');
+    }
+    function closeModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.classList.add('hidden');
+    }
+    function showUserToast(msg) {
+      var t = document.getElementById('user-toast');
+      var txt = document.getElementById('user-toast-text');
+      if (t && txt) {
+        txt.textContent = msg;
+        t.classList.remove('hidden');
+        t.classList.add('flex');
+      }
+    }
+    var currentOppType = 'all';
+    function setOppType(type, btn) {
+      currentOppType = type;
+      document.querySelectorAll('.opp-tab').forEach(function (b) {
+        b.className = 'opp-tab px-3.5 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso';
+      });
+      btn.className = 'opp-tab px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm';
+      filterOpportunities();
+    }
+    function filterOpportunities() {
+      var q = (document.getElementById('opp-search').value || '').toLowerCase();
+      document.querySelectorAll('#opp-list .opp-card').forEach(function (card) {
+        var matchType = currentOppType === 'all' || card.getAttribute('data-type') === currentOppType;
+        var matchQ = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+        card.classList.toggle('hidden', !(matchType && matchQ));
+      });
+    }
+    function openOppDetail(title, meta, flow) {
+      document.getElementById('od-title').textContent = title;
+      document.getElementById('od-meta').textContent = meta;
+      document.getElementById('od-flow').textContent = 'Workflow: ' + flow;
+      openModal('modal-opp-detail');
+    }
+    function toggleLike(btn) {
+      btn.classList.toggle('text-primary');
+    }
+    function toggleSavePost(btn) {
+      btn.textContent = btn.textContent === 'Save' ? 'Saved' : 'Save';
+    }
+    function filterSearchQuickJump() {}
+  </script>
+
+
+</body></html>

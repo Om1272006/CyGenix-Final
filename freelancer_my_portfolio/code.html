@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>07. My Portfolio — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper { background-color: #F5F0E7; background-image: linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+    .archival-paper-beige { background-color: #E9DFD0; background-image: linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)), url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7"); background-size: cover, 340px 340px; background-blend-mode: normal, luminosity; }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2"><span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span><span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span></a>
+      <button type="button" onclick="document.getElementById(&#39;sb&#39;).classList.toggle(&#39;hidden&#39;)" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">Menu</button>
+    </header>
+
+    <aside id="sb" class="hidden lg:flex w-64 shrink-0 min-h-[1024px] lg:sticky lg:top-0 lg:self-start bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <div><span class="font-headline text-headline-sm text-deep-espresso block leading-none">CyGenix</span><span class="font-label text-label-sm text-deep-espresso">Talent Portal</span></div>
+        </a>
+        <nav aria-label="Freelancer Portal Navigation" class="flex flex-col gap-1">
+          <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">home</span><span>Home</span></a>
+          <a href="../user-03-analytics/FreelancerAnalyticsDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">analytics</span><span>Dashboard</span></a>
+          <a href="../user-04-explore-opportunities/ExploreOpportunities.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">explore</span><span>Explore Opportunities</span></a>
+          <a href="../user-05-my-applications/MyApplications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">fact_check</span><span>My Applications</span></a>
+          <a href="../user-06-my-work/MyWork.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">work_outline</span><span>My Work</span></a>
+          <a href="MyPortfolio.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm"><span class="material-symbols-outlined text-[17px] text-primary">collections_bookmark</span><span>My Portfolio</span></a>
+          <a href="../user-08-my-templates/MyTemplates.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">layers</span><span>My Templates</span></a>
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">account_balance_wallet</span><span>Earnings &amp; Wallet</span></a>
+          <a href="../user-10-my-profile/MyProfile.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">person</span><span>My Profile</span></a>
+          <a href="../user-11-notifications/UserNotifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">notifications</span><span>Notifications</span></a>
+          <a href="../user-12-settings-support/UserSettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm"><span class="material-symbols-outlined text-[17px]">settings</span><span>Settings &amp; Support</span></a>
+        </nav>
+      </div>
+      <div class="pt-4 border-t border-border-beige flex flex-col gap-2.5">
+        <div class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgPLuU06u1RR0NigT2sssb5zMjXPyJV4QgeTv2aXd8zVWF5AIHr5MoEKhru5ZZwHtTQYobP3k1UlnZ2-izxRFOIxHA1w28aLewwqozrsPDkhX0hTDsKTgLJ_kUFttr6n1o6ReKRblNXrf579MYWbs0L9mGxyZg3OMMcVKvGs-4iVcQu9gXDZCbh2eSeT-wCA0X9AyYtZK-mHksbBlN2Fp7nkFo1FHcYjuh2Lbbfecz8IFxvGqc_w" alt="Divyansh Rao" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0 flex-1"><p class="font-label text-label-sm text-deep-espresso truncate">Divyansh Rao</p><p class="font-body text-label-sm text-muted-brown truncate">UI/UX &amp; Frontend</p></div>
+        </div>
+        <a href="../01-04-login/Login.html" class="flex items-center gap-2 px-3 py-2 rounded bg-error-container text-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-[16px]">logout</span><span>Logout</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 min-w-0 flex flex-col">
+      <header class="px-4 sm:px-8 py-5 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-lg text-deep-espresso">My Portfolio</h1>
+          <p class="font-body text-body-sm text-deep-espresso">Editable showcase of verified work history, task-calibrated skills, and professionalism metrics.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <a href="../user-09-earnings-wallet/EarningsWallet.html" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-card-surface border border-antique-bronze text-deep-espresso shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">account_balance_wallet</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">260 Credits</span>
+          </a>
+          <button type="button" id="toggle-edit-btn" onclick="togglePortfolioEditMode()" class="px-3.5 py-2 rounded bg-card-surface border border-border-beige hover:bg-soft-beige font-label text-label-sm text-deep-espresso">Edit Portfolio</button>
+          <button type="button" onclick="toggleAddCaseStudy()" class="px-4 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm">+ Add Case Study</button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-8 py-6 max-w-7xl mx-auto w-full flex flex-col gap-7">
+        <!-- Quick Add Case Study Drawer (Hidden by default) -->
+        <section id="add-case-panel" class="hidden bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-col gap-3 shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="font-headline text-headline-sm text-deep-espresso">Add Verified Case Study</h2>
+            <button type="button" onclick="toggleAddCaseStudy()" class="font-label text-label-sm text-muted-brown hover:text-deep-espresso">Close</button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <input id="new-cs-title" type="text" placeholder="Project title (e.g. GST Reconciliation UI)" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">
+            <input id="new-cs-client" type="text" placeholder="Client &amp; outcome summary" class="px-3 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">
+            <div class="flex gap-2">
+              <input id="new-cs-proof" type="text" placeholder="Proof ID (e.g. PROOF-901)" class="flex-1 px-3 py-2 rounded bg-warm-ivory border border-border-beige font-body text-body-sm text-deep-espresso">
+              <button type="button" onclick="addCaseStudyNote()" class="px-4 py-2 rounded bg-primary text-on-primary font-label text-label-sm whitespace-nowrap">Save Draft</button>
+            </div>
+          </div>
+          <p id="new-cs-saved" class="hidden font-label text-label-sm text-success">Draft case study queued for portfolio showcase.</p>
+        </section>
+
+        <!-- Section 1: Professionalism Summary & Experience Tracking -->
+        <section aria-labelledby="professionalism-heading" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-2.5">
+            <div>
+              <h2 id="professionalism-heading" class="font-headline text-headline-md text-deep-espresso">Professionalism &amp; Experience</h2>
+              <p class="font-body text-body-sm text-deep-espresso">Verified reliability metrics, client trust signals, and editable positioning statement.</p>
+            </div>
+            <span class="font-label text-label-sm text-deep-espresso">Verified Contributor · Tier A</span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+            <!-- Editable Professionalism Summary Card -->
+            <article class="lg:col-span-7 bg-card-surface border border-antique-bronze rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">IDENTITY &amp; WORK ETHIC VERIFIED</span>
+                  <button type="button" onclick="toggleBioEditor()" class="font-label text-label-sm text-primary hover:underline">Edit Summary</button>
+                </div>
+                <h3 class="font-headline text-headline-sm text-deep-espresso">Divyansh Rao — Senior UI/UX &amp; Frontend Specialist</h3>
+                <p id="bio-display" class="font-body text-body-sm text-deep-espresso text-balance">Designing high-clarity B2B portals, ERP reconciliation workflows, and responsive Tailwind systems for Indian logistics and retail teams. Every deliverable ships with tokenized specs and AI QA sign-off.</p>
+                <div id="bio-editor" class="hidden flex flex-col gap-2">
+                  <textarea id="bio-input" rows="3" class="w-full px-3 py-2 rounded bg-warm-ivory border border-antique-bronze font-body text-body-sm text-deep-espresso">Designing high-clarity B2B portals, ERP reconciliation workflows, and responsive Tailwind systems for Indian logistics and retail teams. Every deliverable ships with tokenized specs and AI QA sign-off.</textarea>
+                  <div class="flex justify-end gap-2">
+                    <button type="button" onclick="toggleBioEditor()" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Cancel</button>
+                    <button type="button" onclick="saveBio()" class="px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Save Summary</button>
+                  </div>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-border-beige flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">100% On-Time Delivery</span>
+                <span class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">4.96 ★ Avg Client Rating</span>
+                <span class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">98% First-Pass QA</span>
+                <span class="px-2.5 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">0 Disputes</span>
+              </div>
+            </article>
+
+            <!-- Experience Tracking Metrics -->
+            <div class="lg:col-span-5 grid grid-cols-2 gap-3.5">
+              <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col justify-between gap-1 shadow-sm">
+                <span class="font-label text-label-sm text-muted-brown">Experience Tracked</span>
+                <span class="font-headline text-headline-md text-deep-espresso tabular-nums">3.4 Years</span>
+                <span class="font-body text-label-sm text-deep-espresso tabular-nums">34 completed engagements</span>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col justify-between gap-1 shadow-sm">
+                <span class="font-label text-label-sm text-muted-brown">Verified Deliverables</span>
+                <span class="font-headline text-headline-md text-deep-espresso tabular-nums">112 Files</span>
+                <span class="font-body text-label-sm text-success">AI &amp; client signed</span>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col justify-between gap-1 shadow-sm">
+                <span class="font-label text-label-sm text-muted-brown">Median Turnaround</span>
+                <span class="font-headline text-headline-md text-deep-espresso tabular-nums">18 hrs</span>
+                <span class="font-body text-label-sm text-muted-brown">Instant task SLA</span>
+              </div>
+              <div class="bg-card-surface border border-border-beige rounded-md p-4 flex flex-col justify-between gap-1 shadow-sm">
+                <span class="font-label text-label-sm text-muted-brown">Repeat Client Rate</span>
+                <span class="font-headline text-headline-md text-deep-espresso tabular-nums">74%</span>
+                <span class="font-body text-label-sm text-primary tabular-nums">8 returning businesses</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Featured Case Studies -->
+        <section aria-labelledby="featured-cases-heading" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-2.5">
+            <div>
+              <h2 id="featured-cases-heading" class="font-headline text-headline-md text-deep-espresso">Featured Case Studies</h2>
+              <p class="font-body text-body-sm text-deep-espresso">Editable project spotlights linked to verified client deliveries.</p>
+            </div>
+            <span class="font-label text-label-sm text-deep-espresso">3 Published</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
+            <article class="bg-card-surface border border-border-beige rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBSmYaPkmpIVe9Chw7Prlm74wOYMaajJ5F8Wb5ZNkWVqjjX1K04pIv3zM6_-zw0rOFqgJdaLgqA2ClcytfQlgoXWMDhNFeQFcWIqUB2ALvE41OBhLtt6eN18bTSBuZZg1ujrnRAAA7N_x-W_fRwxsJ8Wd9c6hnCv3e1v6X6fKbi4qIoRKe0ndjev0hgV8DhnSF1PLTTB5O1vp14AMHjsoyXc3wa0vyyZARcewRcOpUg5XFD4a5DzdnTso2-zOR" alt="B2B Supplier Portal" class="w-full h-44 object-cover border-b border-border-beige">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2"><span class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Verified Work</span><span class="font-label text-label-sm text-muted-brown tabular-nums">482 views</span></div>
+                  <h3 class="font-headline text-headline-sm text-deep-espresso">B2B Supplier Portal Redesign</h3>
+                  <p class="font-body text-body-sm text-muted-brown text-balance">End-to-end editorial design system and React checkout flow for Kaveri Retail.</p>
+                </div>
+              </div>
+              <div class="px-5 py-3 border-t border-border-beige flex items-center justify-between font-label text-label-sm">
+                <button type="button" onclick="showProofModal(&#39;PROOF-KR-884&#39;, &#39;B2B Supplier Portal Redesign&#39;, &#39;Kaveri Retail · 18 Screens + Component Kit · Approved 24 Nov 2026&#39;)" class="text-primary hover:underline">Proof: PROOF-KR-884</button>
+                <button type="button" onclick="toggleBioEditor()" class="text-deep-espresso hover:text-primary">Edit</button>
+              </div>
+            </article>
+
+            <article class="bg-card-surface border border-border-beige rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw" alt="Cold Chain Telemetry UI" class="w-full h-44 object-cover border-b border-border-beige">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2"><span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Case Study</span><span class="font-label text-label-sm text-muted-brown tabular-nums">318 views</span></div>
+                  <h3 class="font-headline text-headline-sm text-deep-espresso">Cold-Chain Telemetry UI</h3>
+                  <p class="font-body text-body-sm text-muted-brown text-balance">Real-time dispatch dashboard with threshold alerts across 40+ refrigerated trucks.</p>
+                </div>
+              </div>
+              <div class="px-5 py-3 border-t border-border-beige flex items-center justify-between font-label text-label-sm">
+                <button type="button" onclick="showProofModal(&#39;PROOF-VCC-712&#39;, &#39;Cold-Chain Telemetry UI&#39;, &#39;Vardhan Cold Chain · Live Fleet Map + Alert Specs · Approved 12 Nov 2026&#39;)" class="text-primary hover:underline">Proof: PROOF-VCC-712</button>
+                <button type="button" onclick="toggleBioEditor()" class="text-deep-espresso hover:text-primary">Edit</button>
+              </div>
+            </article>
+
+            <article class="bg-card-surface border border-border-beige rounded-md overflow-hidden flex flex-col justify-between shadow-sm">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR" alt="Tally XML Bridge" class="w-full h-44 object-cover border-b border-border-beige">
+                <div class="p-5 flex flex-col gap-2">
+                  <div class="flex items-center justify-between gap-2"><span class="px-2 py-0.5 rounded-full bg-soft-beige text-deep-espresso font-label text-label-sm">Achievement</span><span class="font-label text-label-sm text-muted-brown tabular-nums">195 views</span></div>
+                  <h3 class="font-headline text-headline-sm text-deep-espresso">Tally Prime Sync Audit</h3>
+                  <p class="font-body text-body-sm text-muted-brown text-balance">UX audit and error-recovery patterns reducing invoice reconciliation time by 42%.</p>
+                </div>
+              </div>
+              <div class="px-5 py-3 border-t border-border-beige flex items-center justify-between font-label text-label-sm">
+                <button type="button" onclick="showProofModal(&#39;PROOF-LF-650&#39;, &#39;Tally Prime Sync Audit&#39;, &#39;LedgerFlow · Heuristic Audit + Prototype · Approved 02 Nov 2026&#39;)" class="text-primary hover:underline">Proof: PROOF-LF-650</button>
+                <button type="button" onclick="toggleBioEditor()" class="text-deep-espresso hover:text-primary">Edit</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Section 3: Dynamic Task-Calibrated Skills -->
+        <section aria-labelledby="skills-heading" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-2.5">
+            <div>
+              <h2 id="skills-heading" class="font-headline text-headline-md text-deep-espresso">Dynamic Skills &amp; Task Calibration</h2>
+              <p class="font-body text-body-sm text-deep-espresso">Skill proficiency automatically updates as completed tasks pass AI and client verification.</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" onclick="filterSkills(&#39;all&#39;, this)" class="skill-filter px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-sm">All Skills</button>
+              <button type="button" onclick="filterSkills(&#39;design&#39;, this)" class="skill-filter px-3 py-1 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Design Systems</button>
+              <button type="button" onclick="filterSkills(&#39;frontend&#39;, this)" class="skill-filter px-3 py-1 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Frontend &amp; ERP</button>
+            </div>
+          </div>
+
+          <div class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col gap-4 shadow-sm">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div data-skill-cat="design" class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-deep-espresso">B2B Design Systems</span>
+                  <span class="font-metric text-label-sm text-primary tabular-nums">94% · 14 tasks</span>
+                </div>
+                <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 94%;"></div></div>
+                <p class="font-body text-label-sm text-muted-brown">Auto-updated from Kaveri Retail &amp; Meridian Logistics approvals.</p>
+              </div>
+
+              <div data-skill-cat="frontend" class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-deep-espresso">Interactive HTML &amp; Tailwind</span>
+                  <span class="font-metric text-label-sm text-primary tabular-nums">91% · 11 tasks</span>
+                </div>
+                <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 91%;"></div></div>
+                <p class="font-body text-label-sm text-muted-brown">Calibrated from responsive handoffs and zero-defect QA passes.</p>
+              </div>
+
+              <div data-skill-cat="frontend" class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-deep-espresso">ERP &amp; Tally UX Architecture</span>
+                  <span class="font-metric text-label-sm text-primary tabular-nums">88% · 9 tasks</span>
+                </div>
+                <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 88%;"></div></div>
+                <p class="font-body text-label-sm text-muted-brown">Verified via LedgerFlow reconciliation and Apex Freight milestones.</p>
+              </div>
+
+              <div data-skill-cat="design" class="p-4 rounded bg-warm-ivory border border-border-beige flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-deep-espresso">Telemetry &amp; Data Visualization</span>
+                  <span class="font-metric text-label-sm text-primary tabular-nums">85% · 7 tasks</span>
+                </div>
+                <div class="h-2 rounded-full bg-soft-beige overflow-hidden"><div class="h-full bg-primary rounded-full" style="width: 85%;"></div></div>
+                <p class="font-body text-label-sm text-muted-brown">Updated after Vardhan Cold Chain live sensor dashboard sign-off.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 4: Detailed Verified Work History & Proof Ledger -->
+        <section aria-labelledby="work-history-heading" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-2.5">
+            <div>
+              <h2 id="work-history-heading" class="font-headline text-headline-md text-deep-espresso">Verified Work History &amp; Proofs</h2>
+              <p class="font-body text-body-sm text-deep-espresso">Complete archive of completed projects and instant tasks linked to verification proofs.</p>
+            </div>
+            <span class="font-label text-label-sm text-deep-espresso">5 Recent Records</span>
+          </div>
+
+          <div id="proof-banner" class="hidden px-4 py-3 rounded bg-card-surface border border-antique-bronze flex flex-wrap items-center justify-between gap-3 shadow-sm">
+            <div>
+              <p id="proof-banner-title" class="font-label text-label-md text-deep-espresso"></p>
+              <p id="proof-banner-detail" class="font-body text-label-sm text-muted-brown"></p>
+            </div>
+            <button type="button" onclick="document.getElementById(&#39;proof-banner&#39;).classList.add(&#39;hidden&#39;)" class="px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Dismiss</button>
+          </div>
+
+          <div class="bg-card-surface border border-border-beige rounded-md overflow-hidden shadow-sm">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-soft-beige/70 border-b border-border-beige font-label text-label-sm text-deep-espresso">
+                  <th class="py-3 px-4">Project / Task</th>
+                  <th class="py-3 px-4 hidden md:table-cell">Deliverables</th>
+                  <th class="py-3 px-4 hidden sm:table-cell">Completed</th>
+                  <th class="py-3 px-4 text-right whitespace-nowrap">Verification Proof</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border-beige font-body text-body-sm text-deep-espresso">
+                <tr class="hover:bg-warm-ivory/60">
+                  <td class="py-3.5 px-4">
+                    <p class="font-label text-label-md text-deep-espresso">Landing Page UX Audit</p>
+                    <p class="font-body text-label-sm text-muted-brown">Meridian Logistics · Instant Task · ★ 5.0</p>
+                    <p class="font-body text-label-sm text-deep-espresso text-balance md:hidden mt-1">14-Point Heuristic PDF · 01 Dec 2026</p>
+                  </td>
+                  <td class="py-3.5 px-4 hidden md:table-cell text-muted-brown">14-Point Heuristic PDF, Annotated Flow</td>
+                  <td class="py-3.5 px-4 hidden sm:table-cell whitespace-nowrap text-muted-brown">01 Dec 2026</td>
+                  <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                    <button type="button" onclick="showProofModal(&#39;PROOF-ML-509&#39;, &#39;Landing Page UX Audit&#39;, &#39;Meridian Logistics · AI QA + Client Signed · 45 Cr Settled&#39;)" class="px-2.5 py-1 rounded bg-success-container text-on-success-container font-label text-label-sm hover:opacity-90">PROOF-ML-509</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-warm-ivory/60">
+                  <td class="py-3.5 px-4">
+                    <p class="font-label text-label-md text-deep-espresso">B2B Supplier Portal Redesign</p>
+                    <p class="font-body text-label-sm text-muted-brown">Kaveri Retail · Milestone Project · ★ 5.0</p>
+                    <p class="font-body text-label-sm text-deep-espresso text-balance md:hidden mt-1">18 Responsive Screens, Kit · 24 Nov 2026</p>
+                  </td>
+                  <td class="py-3.5 px-4 hidden md:table-cell text-muted-brown">18 Responsive Screens, Component Kit</td>
+                  <td class="py-3.5 px-4 hidden sm:table-cell whitespace-nowrap text-muted-brown">24 Nov 2026</td>
+                  <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                    <button type="button" onclick="showProofModal(&#39;PROOF-KR-884&#39;, &#39;B2B Supplier Portal Redesign&#39;, &#39;Kaveri Retail · AI QA + Client Signed · 610 Cr Settled&#39;)" class="px-2.5 py-1 rounded bg-success-container text-on-success-container font-label text-label-sm hover:opacity-90">PROOF-KR-884</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-warm-ivory/60">
+                  <td class="py-3.5 px-4">
+                    <p class="font-label text-label-md text-deep-espresso">Cold-Chain Telemetry UI</p>
+                    <p class="font-body text-label-sm text-muted-brown">Vardhan Cold Chain · Milestone Project · ★ 4.9</p>
+                    <p class="font-body text-label-sm text-deep-espresso text-balance md:hidden mt-1">Live Fleet Map, Alert Specs · 12 Nov 2026</p>
+                  </td>
+                  <td class="py-3.5 px-4 hidden md:table-cell text-muted-brown">Live Fleet Map, Alert Drawer Specs</td>
+                  <td class="py-3.5 px-4 hidden sm:table-cell whitespace-nowrap text-muted-brown">12 Nov 2026</td>
+                  <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                    <button type="button" onclick="showProofModal(&#39;PROOF-VCC-712&#39;, &#39;Cold-Chain Telemetry UI&#39;, &#39;Vardhan Cold Chain · AI QA + Client Signed · 380 Cr Settled&#39;)" class="px-2.5 py-1 rounded bg-success-container text-on-success-container font-label text-label-sm hover:opacity-90">PROOF-VCC-712</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-warm-ivory/60">
+                  <td class="py-3.5 px-4">
+                    <p class="font-label text-label-md text-deep-espresso">GST &amp; Invoice Reconciliation Flow</p>
+                    <p class="font-body text-label-sm text-muted-brown">LedgerFlow · Milestone Project · ★ 5.0</p>
+                    <p class="font-body text-label-sm text-deep-espresso text-balance md:hidden mt-1">Interactive Prototype, Matrix · 02 Nov 2026</p>
+                  </td>
+                  <td class="py-3.5 px-4 hidden md:table-cell text-muted-brown">Interactive Prototype, Error Matrix</td>
+                  <td class="py-3.5 px-4 hidden sm:table-cell whitespace-nowrap text-muted-brown">02 Nov 2026</td>
+                  <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                    <button type="button" onclick="showProofModal(&#39;PROOF-LF-650&#39;, &#39;GST &amp; Invoice Reconciliation Flow&#39;, &#39;LedgerFlow · AI QA + Client Signed · 385 Cr Settled&#39;)" class="px-2.5 py-1 rounded bg-success-container text-on-success-container font-label text-label-sm hover:opacity-90">PROOF-LF-650</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-warm-ivory/60">
+                  <td class="py-3.5 px-4">
+                    <p class="font-label text-label-md text-deep-espresso">SaaS Pricing Table Redesign</p>
+                    <p class="font-body text-label-sm text-muted-brown">TechNova Solutions · Instant Task · ★ 5.0</p>
+                    <p class="font-body text-label-sm text-deep-espresso text-balance md:hidden mt-1">3 Responsive Breakpoints · 21 Oct 2026</p>
+                  </td>
+                  <td class="py-3.5 px-4 hidden md:table-cell text-muted-brown">3 Responsive Breakpoints, Figma Tokens</td>
+                  <td class="py-3.5 px-4 hidden sm:table-cell whitespace-nowrap text-muted-brown">21 Oct 2026</td>
+                  <td class="py-3.5 px-4 text-right whitespace-nowrap">
+                    <button type="button" onclick="showProofModal(&#39;PROOF-TN-492&#39;, &#39;SaaS Pricing Table Redesign&#39;, &#39;TechNova Solutions · AI QA + Client Signed · 55 Cr Settled&#39;)" class="px-2.5 py-1 rounded bg-success-container text-on-success-container font-label text-label-sm hover:opacity-90">PROOF-TN-492</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Section 5: Client Reviews & Feedback -->
+        <section aria-labelledby="reviews-heading" class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border-beige pb-2.5">
+            <div>
+              <h2 id="reviews-heading" class="font-headline text-headline-md text-deep-espresso">Client Reviews &amp; Feedback</h2>
+              <p class="font-body text-body-sm text-deep-espresso">Verified client testimonials from completed CyGenix engagements.</p>
+            </div>
+            <span class="font-label text-label-sm text-deep-espresso tabular-nums">4.96 ★ Average · 28 Reviews</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+            <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">★★★★★ 5.0</span>
+                  <span class="font-label text-label-sm text-muted-brown">24 Nov 2026</span>
+                </div>
+                <p class="font-label text-label-sm text-primary">B2B Supplier Portal Redesign</p>
+                <p class="font-body text-body-sm text-deep-espresso text-balance">“Divyansh translated our dense procurement spreadsheets into an effortless editorial portal. Every screen arrived tokenized and ready for engineering handoff.”</p>
+              </div>
+              <div class="pt-3 border-t border-border-beige flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Nair" class="w-9 h-9 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <p class="font-label text-label-sm text-deep-espresso truncate">Priya Nair</p>
+                  <p class="font-body text-label-sm text-muted-brown truncate">VP Product · Kaveri Retail</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">★★★★★ 4.9</span>
+                  <span class="font-label text-label-sm text-muted-brown">12 Nov 2026</span>
+                </div>
+                <p class="font-label text-label-sm text-primary">Cold-Chain Telemetry UI</p>
+                <p class="font-body text-body-sm text-deep-espresso text-balance">“Our dispatchers caught temperature breaches twice as fast after his alert drawer redesign. Clear communication across every milestone.”</p>
+              </div>
+              <div class="pt-3 border-t border-border-beige flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9EYx8F_53JTa--q32pUlKy8kika9_hTtHOW5Ucf907FMMJ7GHYQz4JEFS1gZWe0t12_zuyw9OeFySZBZnk8C4Ua6FjNPkGOWlWplT-poa7M0Hi3gqDQHe7Us4gwpZhNBwJclJyk8UKMnc9oz4MLAQT8OLpnC2CcXQcy5RqPBydkYVyYoZe6qQAUsiQRwHlUvD6biLKDd8mhGtfAHVMeLrKld6dx_S559bVlcZF9CPR3y3vxR5duQa" alt="Vikram Deshmukh" class="w-9 h-9 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <p class="font-label text-label-sm text-deep-espresso truncate">Vikram Deshmukh</p>
+                  <p class="font-body text-label-sm text-muted-brown truncate">Head of Ops · Vardhan Cold Chain</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="bg-card-surface border border-border-beige rounded-md p-5 flex flex-col justify-between gap-4 shadow-sm">
+              <div class="flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm tabular-nums">★★★★★ 5.0</span>
+                  <span class="font-label text-label-sm text-muted-brown">02 Nov 2026</span>
+                </div>
+                <p class="font-label text-label-sm text-primary">GST &amp; Invoice Reconciliation Flow</p>
+                <p class="font-body text-body-sm text-deep-espresso text-balance">“Rare combination of ERP domain understanding and crisp visual craft. Reduced our invoice exception resolution time by over 40%.”</p>
+              </div>
+              <div class="pt-3 border-t border-border-beige flex items-center gap-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAquzhQaXjPL9VPCMma3kKbIeMc-kmlRfl7PIGfAJ5-QR47xCt7EWmL3JDtpvWB0KbUyqaS0s7UTYX5AIS2NxgFi9RwIwEoLconaOEk7m1ak7SerBg7Q7QQfE_vj7BdnwsJkSjODLIWkM8TzPWIFhwseLnAUTQ61uTdLurb1nFGy7KQVsrBpvHQjR2bcDuWsHuvY-mvALXdrtAT9goUHqsHUzP7LDFFdY2eSQfCZLDNFKwdlDWZ5A" alt="Meera Kulkarni" class="w-9 h-9 rounded-full object-cover shrink-0 border border-border-beige">
+                <div class="min-w-0">
+                  <p class="font-label text-label-sm text-deep-espresso truncate">Meera Kulkarni</p>
+                  <p class="font-body text-label-sm text-muted-brown truncate">Finance Lead · LedgerFlow</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    function togglePortfolioEditMode() {
+      const btn = document.getElementById('toggle-edit-btn');
+      const isEditing = btn.dataset.editing === 'true';
+      btn.dataset.editing = isEditing ? 'false' : 'true';
+      btn.textContent = isEditing ? 'Edit Portfolio' : 'Done Editing';
+      toggleBioEditor(!isEditing);
+    }
+
+    function toggleBioEditor(forceOpen) {
+      const editor = document.getElementById('bio-editor');
+      const display = document.getElementById('bio-display');
+      const open = typeof forceOpen === 'boolean' ? forceOpen : editor.classList.contains('hidden');
+      editor.classList.toggle('hidden', !open);
+      display.classList.toggle('hidden', open);
+    }
+
+    function saveBio() {
+      const val = document.getElementById('bio-input').value.trim();
+      if (val) document.getElementById('bio-display').textContent = val;
+      toggleBioEditor(false);
+    }
+
+    function toggleAddCaseStudy() {
+      document.getElementById('add-case-panel').classList.toggle('hidden');
+    }
+
+    function addCaseStudyNote() {
+      document.getElementById('new-cs-saved').classList.remove('hidden');
+    }
+
+    function filterSkills(cat, btn) {
+      document.querySelectorAll('.skill-filter').forEach(b => {
+        b.className = 'skill-filter px-3 py-1 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm';
+      });
+      btn.className = 'skill-filter px-3 py-1 rounded-full bg-primary text-on-primary font-label text-label-sm';
+      document.querySelectorAll('[data-skill-cat]').forEach(card => {
+        card.classList.toggle('hidden', cat !== 'all' && card.dataset.skillCat !== cat);
+      });
+    }
+
+    function showProofModal(id, title, detail) {
+      const banner = document.getElementById('proof-banner');
+      document.getElementById('proof-banner-title').textContent = id + ' · ' + title;
+      document.getElementById('proof-banner-detail').textContent = detail;
+      banner.classList.remove('hidden');
+      banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+
+
+</body></html>

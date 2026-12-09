@@ -1,0 +1,450 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12c. Team &amp; Members Management (Mobile) — CyGenix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image: radial-gradient(circle at 20% 10%, rgba(167, 123, 80, 0.05) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 90%, rgba(125, 86, 47, 0.04) 0%, transparent 50%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body text-deep-espresso antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile App Bar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5">
+      <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" aria-label="Back to Settings" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path></svg>
+      </a>
+      <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-md bg-deep-espresso text-warm-ivory flex items-center justify-center font-display font-bold text-lg">C</span>
+        <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight">CyGenix</span>
+      </a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="../biz-08-credits-billing-mobile/CreditsBillingMobile.html" class="h-9 px-2.5 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-xs font-semibold flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span>240 Cr</span>
+      </a>
+      <button type="button" onclick="showTeamToast(&#39;3 unread workspace notifications&#39;)" aria-label="Notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0"></path></svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-warm-ivory text-[10px] font-bold flex items-center justify-center">3</span>
+      </button>
+      <div class="w-9 h-9 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold flex items-center justify-center">T</div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 px-4 pt-5 pb-8 space-y-5">
+
+    <!-- Editorial Header -->
+    <section class="flex items-end justify-between gap-3">
+      <div class="space-y-1">
+        <span class="text-[11px] font-semibold uppercase tracking-widest text-primary">Settings · 12c</span>
+        <h1 class="font-display font-bold text-3xl text-deep-espresso leading-tight">Team &amp; Members</h1>
+      </div>
+      <button type="button" id="tm-invite-toggle" onclick="toggleInviteCard()" class="shrink-0 min-h-10 px-3.5 rounded-xl bg-deep-espresso text-warm-ivory text-xs font-semibold">+ Invite</button>
+    </section>
+
+    <!-- Feedback Toast -->
+    <div id="tm-toast" class="hidden rounded-xl bg-success-container border border-success px-4 py-3 flex items-center justify-between gap-2">
+      <span id="tm-toast-text" class="text-xs font-semibold text-on-success-container">Invitation sent.</span>
+      <button type="button" onclick="document.getElementById(&#39;tm-toast&#39;).classList.add(&#39;hidden&#39;)" class="text-xs font-semibold text-on-success-container underline">Dismiss</button>
+    </div>
+
+    <!-- Summary Metrics -->
+    <section class="grid grid-cols-3 gap-2.5">
+      <div class="bg-card-surface border border-border-beige rounded-2xl p-3">
+        <span class="block text-[11px] font-semibold uppercase tracking-wider text-deep-espresso/75">Total</span>
+        <p class="font-display font-bold text-2xl text-deep-espresso tabular-nums mt-0.5">5</p>
+      </div>
+      <div class="bg-card-surface border border-border-beige rounded-2xl p-3">
+        <span class="block text-[11px] font-semibold uppercase tracking-wider text-deep-espresso/75">Active</span>
+        <p class="font-display font-bold text-2xl text-success tabular-nums mt-0.5">4</p>
+      </div>
+      <div class="bg-card-surface border border-border-beige rounded-2xl p-3">
+        <span class="block text-[11px] font-semibold uppercase tracking-wider text-deep-espresso/75">Pending</span>
+        <p class="font-display font-bold text-2xl text-warning tabular-nums mt-0.5">1</p>
+      </div>
+    </section>
+
+    <!-- Collapsible Invite Member Card -->
+    <section id="tm-invite-card" class="hidden bg-card-surface border border-primary/40 rounded-2xl p-4 space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-display font-bold text-xl text-deep-espresso">Invite Team Member</h2>
+        <button type="button" onclick="toggleInviteCard()" class="text-xs font-semibold text-deep-espresso/75 underline">Close</button>
+      </div>
+      <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+        <label for="tm-invite-email" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Work Email</label>
+        <input id="tm-invite-email" type="email" placeholder="colleague@technova.in" class="w-full bg-transparent text-sm font-medium text-deep-espresso placeholder:text-deep-espresso/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+      </div>
+      <div class="bg-warm-ivory border border-border-beige rounded-xl px-3.5 py-2.5 space-y-1">
+        <label for="tm-invite-role" class="block text-[11px] font-semibold uppercase tracking-wider text-primary">Assigned Role</label>
+        <select id="tm-invite-role" class="w-full bg-transparent text-xs font-medium text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <option value="Admin">Admin</option>
+          <option value="Finance Manager">Finance Manager</option>
+          <option value="Project Manager">Project Manager</option>
+          <option value="Viewer" selected>Viewer</option>
+        </select>
+      </div>
+      <button type="button" onclick="sendInvite()" class="w-full min-h-11 rounded-xl bg-primary text-on-primary text-sm font-semibold">Send Invitation</button>
+    </section>
+
+    <!-- Search & Status Filter -->
+    <section class="space-y-2.5">
+      <div class="bg-card-surface border border-border-beige rounded-xl px-3.5 py-2.5 flex items-center gap-2">
+        <svg class="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"></path></svg>
+        <input id="tm-search" type="search" oninput="filterMembers()" placeholder="Search by name or email..." aria-label="Search team members" class="w-full bg-transparent text-xs font-medium text-deep-espresso placeholder:text-deep-espresso/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+      </div>
+      <div class="flex items-center gap-2 overflow-x-auto pb-0.5">
+        <button type="button" onclick="setStatusFilter(&#39;all&#39;, this)" class="tm-filter-pill min-h-9 px-3.5 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold shrink-0">All (5)</button>
+        <button type="button" onclick="setStatusFilter(&#39;Active&#39;, this)" class="tm-filter-pill min-h-9 px-3.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso text-xs font-medium shrink-0">Active (4)</button>
+        <button type="button" onclick="setStatusFilter(&#39;Pending&#39;, this)" class="tm-filter-pill min-h-9 px-3.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso text-xs font-medium shrink-0">Pending (1)</button>
+      </div>
+    </section>
+
+    <!-- Team Members List -->
+    <section id="tm-list" class="space-y-3">
+
+      <!-- Member 1: Owner -->
+      <article class="tm-card bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3" data-name="ananya kulkarni ananya@technova.in" data-status="Active">
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Ananya Kulkarni" class="w-11 h-11 rounded-full object-cover border border-border-beige shrink-0">
+            <div class="min-w-0">
+              <h2 class="font-display font-bold text-lg text-deep-espresso truncate">Ananya Kulkarni</h2>
+              <p class="text-xs text-deep-espresso/75 truncate">Founder &amp; MD · ananya@technova.in</p>
+            </div>
+          </div>
+          <span class="shrink-0 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container text-[11px] font-semibold">Active</span>
+        </div>
+        <div class="flex items-center justify-between gap-2 pt-2 border-t border-border-beige">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container text-[11px] font-semibold">Owner</span>
+            <span class="text-[11px] text-deep-espresso/75 tabular-nums">Just now</span>
+          </div>
+          <span class="text-[11px] font-semibold text-primary">Primary Owner</span>
+        </div>
+      </article>
+
+      <!-- Member 2: Admin -->
+      <article class="tm-card bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3" data-name="vikram joshi vikram@technova.in" data-status="Active">
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9EYx8F_53JTa--q32pUlKy8kika9_hTtHOW5Ucf907FMMJ7GHYQz4JEFS1gZWe0t12_zuyw9OeFySZBZnk8C4Ua6FjNPkGOWlWplT-poa7M0Hi3gqDQHe7Us4gwpZhNBwJclJyk8UKMnc9oz4MLAQT8OLpnC2CcXQcy5RqPBydkYVyYoZe6qQAUsiQRwHlUvD6biLKDd8mhGtfAHVMeLrKld6dx_S559bVlcZF9CPR3y3vxR5duQa" alt="Vikram Joshi" class="w-11 h-11 rounded-full object-cover border border-border-beige shrink-0">
+            <div class="min-w-0">
+              <h2 class="font-display font-bold text-lg text-deep-espresso truncate">Vikram Joshi</h2>
+              <p class="text-xs text-deep-espresso/75 truncate">Operations Lead · vikram@technova.in</p>
+            </div>
+          </div>
+          <span class="shrink-0 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container text-[11px] font-semibold">Active</span>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso text-[11px] font-semibold whitespace-nowrap">Admin</span>
+            <span class="text-[11px] text-deep-espresso/75 tabular-nums whitespace-nowrap">2h ago</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="showTeamToast(&#39;Editing role for Vikram Joshi&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-deep-espresso whitespace-nowrap">Edit Role</button>
+            <button type="button" onclick="showTeamToast(&#39;Remove confirmation opened for Vikram&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-error whitespace-nowrap">Remove</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Member 3: Finance Manager -->
+      <article class="tm-card bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3" data-name="meera nair meera@technova.in" data-status="Active">
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAquzhQaXjPL9VPCMma3kKbIeMc-kmlRfl7PIGfAJ5-QR47xCt7EWmL3JDtpvWB0KbUyqaS0s7UTYX5AIS2NxgFi9RwIwEoLconaOEk7m1ak7SerBg7Q7QQfE_vj7BdnwsJkSjODLIWkM8TzPWIFhwseLnAUTQ61uTdLurb1nFGy7KQVsrBpvHQjR2bcDuWsHuvY-mvALXdrtAT9goUHqsHUzP7LDFFdY2eSQfCZLDNFKwdlDWZ5A" alt="Meera Nair" class="w-11 h-11 rounded-full object-cover border border-border-beige shrink-0">
+            <div class="min-w-0">
+              <h2 class="font-display font-bold text-lg text-deep-espresso truncate">Meera Nair</h2>
+              <p class="text-xs text-deep-espresso/75 truncate">Finance Controller · meera@technova.in</p>
+            </div>
+          </div>
+          <span class="shrink-0 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container text-[11px] font-semibold">Active</span>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso text-[11px] font-semibold whitespace-nowrap">Finance Manager</span>
+            <span class="text-[11px] text-deep-espresso/75 tabular-nums whitespace-nowrap">Yesterday</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="showTeamToast(&#39;Editing role for Meera Nair&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-deep-espresso whitespace-nowrap">Edit Role</button>
+            <button type="button" onclick="showTeamToast(&#39;Remove confirmation opened for Meera&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-error whitespace-nowrap">Remove</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Member 4: Project Manager -->
+      <article class="tm-card bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3" data-name="neha deshmukh neha@technova.in" data-status="Active">
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKAJgAfLW-doilDJ3yUm5pNnIFvCDIOa2TuvE3Vvd7L-vG1hSP8E6n6Bqoey-tpyPioLUF1GCbpx0GjPRa-2CECiN3eISoJDWlA3I_jqE8ORx35sVA1me_E6TxUWQKUUi8YRiMyUGEwGUI1_WdIj41rFtTF0vu0OJ-It9adD0s3jasK_OMjVR0L7bUJjzgg34qJ6tj_IfFbtGq8x9IC6tgFOJAX40TtwJhhNXkenABEHyqzNk" alt="Neha Deshmukh" class="w-11 h-11 rounded-full object-cover border border-border-beige shrink-0">
+            <div class="min-w-0">
+              <h2 class="font-display font-bold text-lg text-deep-espresso truncate">Neha Deshmukh</h2>
+              <p class="text-xs text-deep-espresso/75 truncate">Delivery Manager · neha@technova.in</p>
+            </div>
+          </div>
+          <span class="shrink-0 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container text-[11px] font-semibold">Active</span>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso text-[11px] font-semibold whitespace-nowrap">Project Manager</span>
+            <span class="text-[11px] text-deep-espresso/75 tabular-nums whitespace-nowrap">3d ago</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="showTeamToast(&#39;Editing role for Neha Deshmukh&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-deep-espresso whitespace-nowrap">Edit Role</button>
+            <button type="button" onclick="showTeamToast(&#39;Remove confirmation opened for Neha&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-error whitespace-nowrap">Remove</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Member 5: Pending Viewer -->
+      <article class="tm-card bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3" data-name="karan mehta karan@technova.in" data-status="Pending">
+        <div class="flex items-start justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-full bg-soft-beige border border-border-beige text-deep-espresso font-display font-bold text-base flex items-center justify-center shrink-0">KM</div>
+            <div class="min-w-0">
+              <h2 class="font-display font-bold text-lg text-deep-espresso truncate">Karan Mehta</h2>
+              <p class="text-xs text-deep-espresso/75 truncate">Strategy Analyst · karan@technova.in</p>
+            </div>
+          </div>
+          <span class="shrink-0 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container text-[11px] font-semibold">Pending</span>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border-beige">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-soft-beige text-deep-espresso text-[11px] font-semibold whitespace-nowrap">Viewer</span>
+            <span class="text-[11px] text-deep-espresso/75 tabular-nums whitespace-nowrap">Invited 1d ago</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="showTeamToast(&#39;Invite resent to karan@technova.in&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-deep-espresso whitespace-nowrap">Resend</button>
+            <button type="button" onclick="showTeamToast(&#39;Invitation revoked for Karan Mehta&#39;)" class="min-h-8 px-2.5 rounded-lg bg-warm-ivory border border-border-beige text-xs font-semibold text-error whitespace-nowrap">Revoke</button>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Role Permissions Summary -->
+    <section class="bg-card-surface border border-border-beige rounded-2xl p-4 space-y-3">
+      <h2 class="font-display font-bold text-xl text-deep-espresso">Role Permissions</h2>
+      <div class="divide-y divide-border-beige text-xs">
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <span class="font-semibold text-deep-espresso shrink-0">Owner</span>
+          <span class="text-deep-espresso/75 text-right">Full workspace, billing, escrow &amp; ownership control</span>
+        </div>
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <span class="font-semibold text-deep-espresso shrink-0">Admin</span>
+          <span class="text-deep-espresso/75 text-right">Manage members, briefs, projects &amp; security</span>
+        </div>
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <span class="font-semibold text-deep-espresso shrink-0">Finance</span>
+          <span class="text-deep-espresso/75 text-right">Credits, GST invoices &amp; milestone payouts</span>
+        </div>
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <span class="font-semibold text-deep-espresso shrink-0">Project</span>
+          <span class="text-deep-espresso/75 text-right">Post briefs, review proposals &amp; approve milestones</span>
+        </div>
+        <div class="py-2.5 flex items-start justify-between gap-3">
+          <span class="font-semibold text-deep-espresso shrink-0">Viewer</span>
+          <span class="text-deep-espresso/75 text-right">Read-only access to projects &amp; reports</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Governance Actions -->
+    <section class="space-y-2.5">
+      <h2 class="text-[11px] font-semibold uppercase tracking-widest text-primary px-1">Governance</h2>
+      <div class="bg-card-surface border border-border-beige rounded-2xl divide-y divide-border-beige">
+        <button type="button" onclick="showTeamToast(&#39;Team activity logs opened&#39;)" class="w-full min-h-12 px-4 py-3 flex items-center justify-between text-left">
+          <span class="text-sm font-semibold text-deep-espresso">Team Activity Logs</span>
+          <svg class="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+        <button type="button" onclick="showTeamToast(&#39;Ownership transfer requires OTP verification&#39;)" class="w-full min-h-12 px-4 py-3 flex items-center justify-between text-left">
+          <span class="text-sm font-semibold text-error">Transfer Workspace Ownership</span>
+          <svg class="w-4 h-4 text-error shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar (Settings Active) -->
+  <nav aria-label="Primary Mobile Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"></path></svg>
+      <span class="text-[11px] font-medium">Dashboard</span>
+    </a>
+    <a href="../biz-09-my-requirements-mobile/MyRequirementsMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+      <span class="text-[11px] font-medium">Projects</span>
+    </a>
+    <a href="../biz-13-messages-mobile/BizMessagingMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <span class="text-[11px] font-medium">Messages</span>
+    </a>
+    <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-primary">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+      <span class="text-[11px] font-semibold">Settings</span>
+    </a>
+  </nav>
+
+  <script>
+    let currentStatus = 'all';
+
+    function toggleInviteCard() {
+      const card = document.getElementById('tm-invite-card');
+      card.classList.toggle('hidden');
+    }
+
+    function sendInvite() {
+      const emailInput = document.getElementById('tm-invite-email');
+      const roleSelect = document.getElementById('tm-invite-role');
+      const email = emailInput.value.trim() || 'new.member@technova.in';
+      showTeamToast(`Invitation sent to ${email} as ${roleSelect.value}`);
+      emailInput.value = '';
+      document.getElementById('tm-invite-card').classList.add('hidden');
+    }
+
+    function showTeamToast(msg) {
+      document.getElementById('tm-toast-text').textContent = msg;
+      document.getElementById('tm-toast').classList.remove('hidden');
+    }
+
+    function setStatusFilter(status, btn) {
+      currentStatus = status;
+      document.querySelectorAll('.tm-filter-pill').forEach(pill => {
+        pill.className = 'tm-filter-pill min-h-9 px-3.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso text-xs font-medium shrink-0';
+      });
+      btn.className = 'tm-filter-pill min-h-9 px-3.5 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold shrink-0';
+      filterMembers();
+    }
+
+    function filterMembers() {
+      const q = document.getElementById('tm-search').value.trim().toLowerCase();
+      document.querySelectorAll('.tm-card').forEach(card => {
+        const name = card.dataset.name || '';
+        const status = card.dataset.status || '';
+        const matchesQuery = !q || name.includes(q);
+        const matchesStatus = currentStatus === 'all' || status === currentStatus;
+        card.classList.toggle('hidden', !(matchesQuery && matchesStatus));
+      });
+    }
+  </script>
+
+
+</body></html>

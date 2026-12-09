@@ -1,0 +1,485 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03d. Templates Gallery (Editorial Masonry) — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-03b-subcategories/SubcategoryListing.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Subcategories</a>
+    </header>
+
+    <!-- Left Sidebar (Identical to BusinessDashboard.html) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">
+            Buy Credits<br>(240 left)
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-6">
+      <!-- Top Search & Utility Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="relative flex-1 max-w-md">
+          <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+          <input type="search" oninput="filterGallery(this.value)" aria-label="Search visual templates" placeholder="Search for solutions, contributors or categories...  (Ctrl + K)" class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="h-9 px-3.5 rounded-full bg-card-surface border border-border-beige hover:border-primary inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+            <span class="font-label text-label-sm text-muted-brown">Credits</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" aria-label="TechNova account" class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</a>
+        </div>
+      </div>
+
+      <!-- Minimal Editorial Gallery Header -->
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-label text-label-sm text-deep-espresso">
+            <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="underline hover:text-primary">Explore Categories</a>
+            <span>/</span>
+            <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=sales" class="underline hover:text-primary">Sales</a>
+            <span>/</span>
+            <span>Solution Gallery</span>
+          </nav>
+          <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Curated Solution Gallery</h1>
+        </div>
+
+        <!-- Minimal Filter Pills -->
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="filterDomain(&#39;all&#39;, this)" class="gal-pill px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm">All</button>
+          <button type="button" onclick="filterDomain(&#39;sales&#39;, this)" class="gal-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Sales</button>
+          <button type="button" onclick="filterDomain(&#39;finance&#39;, this)" class="gal-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Finance</button>
+          <button type="button" onclick="filterDomain(&#39;operations&#39;, this)" class="gal-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Operations</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Editorial Masonry Grid -->
+      <section aria-label="Templates Inspiration Gallery" class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+        <!-- First Item: Custom Made Solution -->
+        <a href="../biz-06-post-requirement/PostRequirement.html" data-dom="all" class="gal-card break-inside-avoid block rounded-md bg-warm-ivory border-2 border-dashed border-antique-bronze hover:border-primary p-6 shadow-sm transition-colors">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-primary">
+                <span class="material-symbols-outlined text-[16px] text-antique-bronze">auto_awesome</span>
+                <span>Custom Request</span>
+              </span>
+              <span class="px-2.5 py-0.5 rounded-full bg-antique-bronze text-warm-ivory font-label text-label-sm">Bespoke</span>
+            </div>
+            <h2 class="font-headline text-title-md text-deep-espresso">Custom Made Solution</h2>
+            <p class="font-body text-body-sm text-muted-brown">Don&#39;t see a template that fits your exact workflow? Post a custom requirement and get matched with verified contributors.</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-dashed border-antique-bronze/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-sm text-muted-brown">Free to post</span>
+            <span class="font-label text-label-sm text-primary inline-flex items-center gap-1">Post Requirement <span class="material-symbols-outlined text-[15px]">arrow_forward</span></span>
+          </div>
+        </a>
+
+        <!-- Card 1 (Tall 3:4) -->
+        <article data-dom="sales" class="gal-card break-inside-avoid group relative overflow-hidden rounded-md bg-card-surface border border-border-beige hover:border-antique-bronze shadow-sm transition-colors">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLOTTeuc6U8KXCrcVwr5Cr7CQZtcTIdpg8uVEuoJdhMG_VPAI03zKMOuCQn8WR0dptoDXZ1bUOgvZGBtA9MEm0mgG9bHFdnmUnUpgDNpVDO20BSQfYtIoDqjuFvaKbdRvHa4iL_grTZU2TsmWjrsmAP0fPQRwTS39IcvsfOhT_MgDKy_3-LiAIOJKHy27xdShfT3wD7K_dVERjAKZUpA6YMPcz93sA7HvI_qqK_pYr3PXWftsqJB1exNM" alt="1-Page UPI Checkout &amp; Conversion Audit preview" class="w-full aspect-[3/4] object-cover transition-transform duration-300 group-hover:scale-105">
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-espresso text-warm-ivory font-label text-label-sm">30 Credits</span>
+
+            <!-- Hover Reveal Overlay -->
+            <div class="absolute inset-0 bg-deep-espresso/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Sales · 5 Days</span>
+                <span class="font-metric text-label-md text-warm-ivory tabular-nums">165 Credits</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div>
+                  <h2 class="font-headline text-title-md text-warm-ivory truncate">1-Page UPI Checkout &amp; Audit</h2>
+                  <p class="font-body text-label-sm text-soft-beige mt-1">by Priya Sharma · Full Stack &amp; CRO</p>
+                </div>
+                <div class="flex gap-2">
+                  <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">Use Template</a>
+                  <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-warm-ivory text-deep-espresso font-label text-label-sm text-center">Custom</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Minimal Resting Footer -->
+          <div class="px-4 py-3 flex items-center justify-between gap-2 bg-card-surface">
+            <span class="font-headline text-title-sm text-deep-espresso truncate">1-Page UPI Checkout &amp; Audit</span>
+            <span class="font-body text-label-sm text-muted-brown shrink-0">Priya Sharma</span>
+          </div>
+        </article>
+
+        <!-- Card 2 (Landscape 4:3) -->
+        <article data-dom="sales" class="gal-card break-inside-avoid group relative overflow-hidden rounded-md bg-card-surface border border-border-beige hover:border-antique-bronze shadow-sm transition-colors">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI" alt="WhatsApp Cart Recovery &amp; Reorder Bot preview" class="w-full aspect-[4/3] object-cover transition-transform duration-300 group-hover:scale-105">
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-espresso text-warm-ivory font-label text-label-sm">25 Credits</span>
+
+            <div class="absolute inset-0 bg-deep-espresso/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Sales · 4 Days</span>
+                <span class="font-metric text-label-md text-warm-ivory tabular-nums">140 Credits</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div>
+                  <h2 class="font-headline text-title-md text-warm-ivory truncate">WhatsApp Dealer Reorder Bot</h2>
+                  <p class="font-body text-label-sm text-soft-beige mt-1">by Arjun Kapoor · Automation</p>
+                </div>
+                <div class="flex gap-2">
+                  <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">Use Template</a>
+                  <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-warm-ivory text-deep-espresso font-label text-label-sm text-center">Custom</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-4 py-3 flex items-center justify-between gap-2 bg-card-surface">
+            <span class="font-headline text-title-sm text-deep-espresso truncate">WhatsApp Dealer Reorder Bot</span>
+            <span class="font-body text-label-sm text-muted-brown shrink-0">Arjun Kapoor</span>
+          </div>
+        </article>
+
+        <!-- Card 3 (Square 1:1) -->
+        <article data-dom="sales" class="gal-card break-inside-avoid group relative overflow-hidden rounded-md bg-card-surface border border-border-beige hover:border-antique-bronze shadow-sm transition-colors">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRJD8WqRZtObjJpi93p3tHJvLYlTDEPeB36V0IHjDTQqTaRVJWmP9A1oy13cLb5W4UVSQx4qH9SXIenmgJIlKVwTzEMHhQB-vfEsy-fd3GYFEuuLYai3p1cz8MDTDGaKd7qqhxdJxNu9oU4utOHFQtVXLPPKrZB3XeB6lmFhwrfQlzdDlcgHO-JuudDofjWuwVBrefeydoM4Ss-LUnbw2rYqtNZBRmen_fY2eT9JU1blE3R8XBS9evOAMo" alt="Sales Pipeline &amp; 15-Min Quote Engine preview" class="w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105">
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-espresso text-warm-ivory font-label text-label-sm">35 Credits</span>
+
+            <div class="absolute inset-0 bg-deep-espresso/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Sales · 6 Days</span>
+                <span class="font-metric text-label-md text-warm-ivory tabular-nums">195 Credits</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div>
+                  <h2 class="font-headline text-title-md text-warm-ivory truncate">15-Min GST Quote Engine</h2>
+                  <p class="font-body text-label-sm text-soft-beige mt-1">by Rohan Verma · CRM &amp; Tally</p>
+                </div>
+                <div class="flex gap-2">
+                  <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">Use Template</a>
+                  <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-warm-ivory text-deep-espresso font-label text-label-sm text-center">Custom</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-4 py-3 flex items-center justify-between gap-2 bg-card-surface">
+            <span class="font-headline text-title-sm text-deep-espresso truncate">15-Min GST Quote Engine</span>
+            <span class="font-body text-label-sm text-muted-brown shrink-0">Rohan Verma</span>
+          </div>
+        </article>
+
+        <!-- Card 4 (Tall 3:4) -->
+        <article data-dom="operations" class="gal-card break-inside-avoid group relative overflow-hidden rounded-md bg-card-surface border border-border-beige hover:border-antique-bronze shadow-sm transition-colors">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw" alt="Cold-Room Telemetry &amp; Shift Log preview" class="w-full aspect-[3/4] object-cover transition-transform duration-300 group-hover:scale-105">
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-espresso text-warm-ivory font-label text-label-sm">40 Credits</span>
+
+            <div class="absolute inset-0 bg-deep-espresso/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Operations · 6 Days</span>
+                <span class="font-metric text-label-md text-warm-ivory tabular-nums">240 Credits</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div>
+                  <h2 class="font-headline text-title-md text-warm-ivory truncate">Cold-Room Telemetry &amp; SOP</h2>
+                  <p class="font-body text-label-sm text-soft-beige mt-1">by Meera Iyer · IoT &amp; Ops</p>
+                </div>
+                <div class="flex gap-2">
+                  <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">Use Template</a>
+                  <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-warm-ivory text-deep-espresso font-label text-label-sm text-center">Custom</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-4 py-3 flex items-center justify-between gap-2 bg-card-surface">
+            <span class="font-headline text-title-sm text-deep-espresso truncate">Cold-Room Telemetry &amp; SOP</span>
+            <span class="font-body text-label-sm text-muted-brown shrink-0">Meera Iyer</span>
+          </div>
+        </article>
+
+        <!-- Card 5 (Landscape 4:3) -->
+        <article data-dom="sales" class="gal-card break-inside-avoid group relative overflow-hidden rounded-md bg-card-surface border border-border-beige hover:border-antique-bronze shadow-sm transition-colors">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8wdVxbxI_Z0UXVn863CEDDqy6iReqaiWKIqZEZ1tcY0n20rPa1LrmVvGkEGjApwbYZK98s6SJkkWfPELUzWiiA4bbvhyp0GA5ZUibhUvmFaiHBsX_gfB1zzJ563hUccGqJKnjlbs33__QC1t-65UcPT6K8zvECr6qZ2j8QVbMSbs741NE6uaHySPFNjlM1gNkHOmRzZ161RHUd_LOuQyD70szjNrUe0-TlK4bjPu_mqJctKehBd7gKA" alt="Wholesale B2B Ordering Portal preview" class="w-full aspect-[4/3] object-cover transition-transform duration-300 group-hover:scale-105">
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-espresso text-warm-ivory font-label text-label-sm">45 Credits</span>
+
+            <div class="absolute inset-0 bg-deep-espresso/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Sales · 10 Days</span>
+                <span class="font-metric text-label-md text-warm-ivory tabular-nums">320 Credits</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div>
+                  <h2 class="font-headline text-title-md text-warm-ivory truncate">B2B Wholesale Order Portal</h2>
+                  <p class="font-body text-label-sm text-soft-beige mt-1">by Sarah Tech Solutions</p>
+                </div>
+                <div class="flex gap-2">
+                  <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">Use Template</a>
+                  <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-warm-ivory text-deep-espresso font-label text-label-sm text-center">Custom</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-4 py-3 flex items-center justify-between gap-2 bg-card-surface">
+            <span class="font-headline text-title-sm text-deep-espresso truncate">B2B Wholesale Order Portal</span>
+            <span class="font-body text-label-sm text-muted-brown shrink-0">Sarah Tech</span>
+          </div>
+        </article>
+
+        <!-- Card 6 (Square 1:1) -->
+        <article data-dom="finance" class="gal-card break-inside-avoid group relative overflow-hidden rounded-md bg-card-surface border border-border-beige hover:border-antique-bronze shadow-sm transition-colors">
+          <div class="relative overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR" alt="GST E-Way Bill &amp; GSTR-2B Sync preview" class="w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105">
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-espresso text-warm-ivory font-label text-label-sm">30 Credits</span>
+
+            <div class="absolute inset-0 bg-deep-espresso/90 opacity-0 group-hover:opacity-100 transition-opacity duration-200 p-5 flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Finance · 4 Days</span>
+                <span class="font-metric text-label-md text-warm-ivory tabular-nums">165 Credits</span>
+              </div>
+              <div class="flex flex-col gap-3">
+                <div>
+                  <h2 class="font-headline text-title-md text-warm-ivory truncate">GST E-Way &amp; GSTR-2B Sync</h2>
+                  <p class="font-body text-label-sm text-soft-beige mt-1">by Rohan Verma · GST Architect</p>
+                </div>
+                <div class="flex gap-2">
+                  <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">Use Template</a>
+                  <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-warm-ivory text-deep-espresso font-label text-label-sm text-center">Custom</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-4 py-3 flex items-center justify-between gap-2 bg-card-surface">
+            <span class="font-headline text-title-sm text-deep-espresso truncate">GST E-Way &amp; GSTR-2B Sync</span>
+            <span class="font-body text-label-sm text-muted-brown shrink-0">Rohan Verma</span>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function filterDomain(dom, btn) {
+      document.querySelectorAll('.gal-pill').forEach(p => {
+        p.className = 'gal-pill px-3.5 py-1.5 rounded-full bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm';
+      });
+      btn.className = 'gal-pill px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm';
+      document.querySelectorAll('.gal-card').forEach(c => {
+        c.classList.toggle('hidden', dom !== 'all' && c.dataset.dom !== dom);
+      });
+    }
+    function filterGallery(q) {
+      const term = q.toLowerCase();
+      document.querySelectorAll('.gal-card').forEach(c => {
+        c.classList.toggle('hidden', !c.textContent.toLowerCase().includes(term));
+      });
+    }
+  </script>
+
+
+</body></html>

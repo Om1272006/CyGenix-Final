@@ -1,0 +1,13 @@
+{
+  "name": "cygenix-platform-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Connected CyGenix business and contributor workflow MVP",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test_server.js"
+  }
+}

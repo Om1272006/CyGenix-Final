@@ -1,0 +1,401 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03b. Subcategory Listing — CyGenix</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        linear-gradient(rgba(245, 240, 231, 0.78), rgba(245, 240, 231, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+    .archival-paper-beige {
+      background-color: #E9DFD0;
+      background-image:
+        linear-gradient(rgba(233, 223, 208, 0.78), rgba(233, 223, 208, 0.78)),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n2'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.04' numOctaves='4' seed='7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n2)' opacity='0.05'/%3E%3C/svg%3E"),
+        url("https://lh3.googleusercontent.com/aida/ALJJyrD1bn2CMba51uOlVu9m2TnifuDlJV6IdsrKd9xOqWb5vxLh4vBt_dKnVNNsxhR2Ftr0oPN7zKlPCjvcLkXBwRk8ZRTTTxAok_WNLmLaIaeJzOO5lZPhZXfDVIPwS6B7NQU14xWhcp5w6hLSI_RQu92LoGCIx1C1GaR6v0gtUmkJ_723harKJ5Q6vM8ZHpad8vqZM2SkIPHOaz-RoQMC0kJa_OXuDx3F6xjXnUS8OaoQ5y_Iotc9SQndtJG7");
+      background-size: cover, 360px 360px, 340px 340px;
+      background-blend-mode: normal, multiply, luminosity;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-deep-espresso font-body antialiased archival-paper">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Mobile Top Bar -->
+    <header class="lg:hidden bg-soft-beige border-b border-border-beige px-4 py-3 flex items-center justify-between archival-paper-beige">
+      <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+        <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+      </a>
+      <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="px-3 py-1.5 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso">← Categories</a>
+    </header>
+
+    <!-- Left Sidebar (Identical to BusinessDashboard.html) -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] bg-soft-beige border-r border-border-beige flex-col justify-between p-5 archival-paper-beige" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-5">
+        <a href="../01-03-welcome-landing/WelcomeLanding.html" class="flex items-center gap-3 px-1">
+          <span class="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-headline text-title-md">C</span>
+          <span class="font-headline text-headline-sm text-deep-espresso">CyGenix</span>
+        </a>
+
+        <nav aria-label="Business Portal Navigation" class="flex flex-col gap-1">
+          <a href="../biz-01-dashboard/BusinessDashboard.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">home</span><span>Dashboard Overview</span>
+          </a>
+          <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">psychology</span><span>AI Problem Analysis</span>
+          </a>
+          <a href="../biz-03-catalogue/SolutionsCatalogue.html" aria-current="page" class="flex items-center gap-2.5 px-3 py-2 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-md shadow-sm">
+            <span class="material-symbols-outlined text-[17px] text-primary">category</span><span>Explore Categories</span>
+          </a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">bolt</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">post_add</span><span>Post Requirement</span>
+          </a>
+          <a href="../biz-09-my-requirements/MyRequirements.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">assignment</span><span>My Requirements</span>
+          </a>
+          <a href="../biz-07-workspace/BusinessWorkspace.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">work_outline</span><span>My Workspace</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">payments</span><span>Credits &amp; Billing</span>
+          </a>
+          <a href="../biz-10-reviews-feedback/ReviewsFeedback.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">reviews</span><span>Reviews &amp; Feedback</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">notifications</span><span>Notifications</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-2.5 px-3 py-2 rounded hover:bg-warm-ivory text-deep-espresso font-body text-body-sm">
+            <span class="material-symbols-outlined text-[17px] text-deep-espresso">settings</span><span>Settings &amp; Support</span>
+          </a>
+        </nav>
+
+        <div class="pt-3 border-t border-border-beige flex flex-col gap-2">
+          <span class="font-label text-label-sm text-deep-espresso">Quick Actions</span>
+          <a href="../biz-06-post-requirement/PostRequirement.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory">+ Post a Requirement</a>
+          <a href="../biz-05-instant-connect/InstantConnect.html" class="px-3 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso text-center hover:bg-warm-ivory inline-flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">schedule</span><span>Instant Connect</span>
+          </a>
+          <a href="../biz-08-credits-billing/CreditsBilling.html" class="px-3 py-2.5 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center leading-tight">
+            Buy Credits<br>(240 left)
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-border-beige">
+        <a href="../biz-12-settings-support/SettingsSupport.html" class="flex items-center gap-3 p-2.5 rounded bg-card-surface border border-border-beige hover:border-primary">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2FwyzUSfiyBunCP4lL_vJDNOULnxasOcgD7m019xqVvlNKuViwGJc07HInHUTWM7Q-c62LhzVweYTHhizyrPJcKSUyJ77Pp1pevnpEyoXPw8hbFb2VKZLV3zputoi_FK5uY-t8mqgGsnHa6WtSjLfeYMf0eov50Q29eT8g_XuLMScKJJEZkfEbxwRaY5_4f2PXPB67Y4y0ddtQ7-vPi77sy1p5OL_yUNnA9zP5DvV_4tAAJXsVM5d-A" alt="TechNova Solutions" class="w-9 h-9 rounded-full object-cover shrink-0">
+          <div class="min-w-0">
+            <p class="font-label text-label-sm text-deep-espresso truncate">TechNova Solutions</p>
+            <p class="font-body text-label-sm text-muted-brown truncate">Business Account</p>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-4 sm:px-8 py-5 max-w-6xl mx-auto w-full flex flex-col gap-6">
+      <!-- Top Search & Utility Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div class="relative flex-1 max-w-md">
+          <span class="material-symbols-outlined text-[18px] text-muted-brown absolute left-3.5 top-1/2 -translate-y-1/2">search</span>
+          <input type="search" oninput="filterSubs(this.value)" aria-label="Search problem subcategories" placeholder="Search for solutions, contributors or categories...  (Ctrl + K)" class="w-full rounded-full border border-border-beige bg-card-surface pl-10 pr-4 py-2 font-body text-body-sm text-deep-espresso placeholder:text-muted-brown focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../biz-08-credits-billing/CreditsBilling.html" aria-label="240 Credits remaining" class="h-9 px-3.5 rounded-full bg-card-surface border border-border-beige hover:border-primary inline-flex items-center gap-1.5 transition-colors shrink-0">
+            <span class="material-symbols-outlined text-[17px] text-antique-bronze">monetization_on</span>
+            <span class="font-metric text-label-md text-deep-espresso tabular-nums">240</span>
+            <span class="font-label text-label-sm text-muted-brown">Credits</span>
+          </a>
+          <a href="../biz-11-notifications/Notifications.html" aria-label="3 unread notifications" class="relative w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:border-primary">
+            <span class="material-symbols-outlined text-[19px]">notifications</span>
+            <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-error text-on-error font-label text-label-sm flex items-center justify-center">3</span>
+          </a>
+          <a href="../biz-12-settings-support/SettingsSupport.html" aria-label="TechNova account" class="w-9 h-9 rounded-full bg-primary text-on-primary font-label text-label-md flex items-center justify-center">T</a>
+        </div>
+      </div>
+
+      <!-- Breadcrumb + Header -->
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="flex flex-col gap-1.5">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-label text-label-sm text-deep-espresso">
+            <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="underline hover:text-primary">Explore Categories</a>
+            <span>/</span>
+            <span id="domain-crumb">Sales</span>
+          </nav>
+          <h1 id="domain-title" class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Sales — Problems &amp; Subcategories</h1>
+          <p id="domain-subtitle" class="font-body text-body-md text-deep-espresso">Choose the specific sales bottleneck you want to solve to view tailored templates.</p>
+        </div>
+        <a href="../biz-03-catalogue/SolutionsCatalogue.html" class="px-4 py-2 rounded bg-card-surface border border-border-beige font-label text-label-sm text-deep-espresso hover:border-primary">← All Categories</a>
+      </div>
+
+      <!-- Domain Switcher Pills -->
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Switch Business Domain">
+        <button type="button" onclick="selectDomain(&#39;sales&#39;)" data-dom="sales" class="dom-pill px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm">Sales</button>
+        <button type="button" onclick="selectDomain(&#39;marketing&#39;)" data-dom="marketing" class="dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Marketing</button>
+        <button type="button" onclick="selectDomain(&#39;finance&#39;)" data-dom="finance" class="dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Finance</button>
+        <button type="button" onclick="selectDomain(&#39;development&#39;)" data-dom="development" class="dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Development</button>
+        <button type="button" onclick="selectDomain(&#39;management&#39;)" data-dom="management" class="dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Management</button>
+        <button type="button" onclick="selectDomain(&#39;hr&#39;)" data-dom="hr" class="dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">HR</button>
+        <button type="button" onclick="selectDomain(&#39;operations&#39;)" data-dom="operations" class="dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm">Operations</button>
+      </div>
+
+      <!-- Subcategory / Problem Cards Grid -->
+      <section id="sub-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></section>
+    </main>
+  </div>
+
+  <script>
+    const domainData = {
+      sales: {
+        label: 'Sales',
+        items: [
+          { slug: 'conversion-dropoff', title: 'Lead Conversion & Funnel Drop-off', desc: 'Visitors or inquiries fail to convert into paying orders due to quote delays or checkout friction.', count: '4 templates', roi: 'Est. +22% conversion' },
+          { slug: 'dealer-reorders', title: 'Slow Repeat & Dealer Reorders', desc: 'Regional distributors reorder infrequently because price lists and stock sheets are manual PDFs.', count: '3 templates', roi: '2x faster reorders' },
+          { slug: 'pipeline-visibility', title: 'Unstructured Sales Pipeline & Follow-ups', desc: 'Sales reps miss follow-ups across WhatsApp, calls, and spreadsheets with no deal-stage tracking.', count: '4 templates', roi: '-40% missed leads' },
+          { slug: 'quote-turnaround', title: 'Slow Quotation & Proposal Turnaround', desc: 'Custom B2B quotes take 12–24 hours to prepare and send, losing urgent buyers.', count: '3 templates', roi: 'Under 15-min quotes' },
+          { slug: 'sales-forecasting', title: 'Revenue Forecasting & Target Tracking', desc: 'Leadership lacks weekly visibility into rep-wise quotas, margin, and regional demand.', count: '2 templates', roi: 'Weekly executive view' },
+          { slug: 'churn-retention', title: 'Customer Churn & Dormant Accounts', desc: 'Existing buyers quietly stop ordering without automated 30-day inactivity alerts.', count: '2 templates', roi: '+18% retention' }
+        ]
+      },
+      marketing: {
+        label: 'Marketing',
+        items: [
+          { slug: 'lead-qualification', title: 'Low-Quality Inbound Leads', desc: 'Ad campaigns bring clicks but few qualified B2B buyers matching order size or city.', count: '4 templates', roi: '+35% qualified SQLs' },
+          { slug: 'whatsapp-campaigns', title: 'WhatsApp Broadcast & Catalogues', desc: 'Product launches and seasonal offers fail to reach dealers cleanly on WhatsApp.', count: '3 templates', roi: '3x open rate' },
+          { slug: 'local-seo', title: 'Weak Google Business & Search Presence', desc: 'Competitors outrank your brand in regional search and map listings.', count: '3 templates', roi: '+50% inbound calls' },
+          { slug: 'landing-pages', title: 'Low-Converting Product Landing Pages', desc: 'Campaign pages lack social proof, GST trust signals, and instant inquiry capture.', count: '3 templates', roi: '2.1x form fills' },
+          { slug: 'brand-assets', title: 'Inconsistent Brand & Pitch Decks', desc: 'Sales teams use outdated brochures and mismatched product sheets.', count: '2 templates', roi: 'Ready in 4 days' }
+        ]
+      },
+      finance: {
+        label: 'Finance',
+        items: [
+          { slug: 'gst-tally', title: 'GST E-Way Bill & GSTR-2B Mismatches', desc: 'Manual invoice entry causes reconciliation errors and delayed input tax credits.', count: '5 templates', roi: 'Zero filing penalties' },
+          { slug: 'receivables', title: 'Overdue Receivables & Payment Chasing', desc: 'Invoices stay unpaid past 45 days without structured, polite automated reminders.', count: '4 templates', roi: '-14 days DSO' },
+          { slug: 'cashflow-forecast', title: 'Cash Flow & Expense Visibility', desc: 'Founders lack a real-time view of payables, GST liabilities, and hub-wise burn.', count: '4 templates', roi: 'Daily cash pulse' },
+          { slug: 'vendor-payouts', title: 'Vendor & Transporter Payout Reconciliation', desc: 'Trip sheets, PODs, and TDS deductions are verified manually in spreadsheets.', count: '4 templates', roi: '8 hrs/wk saved' }
+        ]
+      },
+      development: {
+        label: 'Development',
+        items: [
+          { slug: 'b2b-portal', title: 'Custom B2B Ordering & Dealer Portal', desc: 'Replace WhatsApp order taking with a clean web portal synced to inventory.', count: '4 templates', roi: 'Launch in 2 weeks' },
+          { slug: 'api-integrations', title: 'Tally, Zoho & WhatsApp API Bridges', desc: 'Connect legacy accounting software with modern alerts and e-commerce.', count: '5 templates', roi: 'Automated sync' },
+          { slug: 'website-speed', title: 'Website Performance & Checkout UX', desc: 'Slow mobile load times and clunky forms hurt buyer trust.', count: '4 templates', roi: '< 1.5s load time' },
+          { slug: 'internal-tools', title: 'Internal Ops & Admin Dashboards', desc: 'Consolidate scattered Google Sheets into a role-based web tool.', count: '3 templates', roi: 'Single source of truth' }
+        ]
+      },
+      management: {
+        label: 'Management',
+        items: [
+          { slug: 'executive-kpi', title: 'Weekly Executive KPI Scorecards', desc: 'Combine sales, ops, and finance metrics into one Monday morning brief.', count: '3 templates', roi: '100% clarity' },
+          { slug: 'sop-playbooks', title: 'Department SOPs & Delegation Playbooks', desc: 'Document repeatable workflows so teams execute without founder bottlenecks.', count: '3 templates', roi: '10+ hrs/wk freed' },
+          { slug: 'vendor-sla', title: 'Vendor & Agency SLA Tracking', desc: 'Track deliverables, deadlines, and milestone approvals across external partners.', count: '3 templates', roi: 'On-time delivery' },
+          { slug: 'branch-audits', title: 'Multi-Branch Performance Reviews', desc: 'Compare unit economics and compliance across warehouses or stores.', count: '3 templates', roi: 'Unified governance' }
+        ]
+      },
+      hr: {
+        label: 'HR',
+        items: [
+          { slug: 'attendance-payroll', title: 'Shift Attendance & Advance Tracking', desc: 'Floor staff attendance, overtime, and salary advances tracked on paper.', count: '3 templates', roi: 'Error-free payroll' },
+          { slug: 'hiring-onboarding', title: 'Structured Hiring & 30-Day Onboarding', desc: 'New hires lack role checklists, training docs, and week-1 milestones.', count: '3 templates', roi: '2x faster ramp' },
+          { slug: 'kra-reviews', title: 'Quarterly KRA & Incentive Tracking', desc: 'Sales and ops bonuses calculated manually without transparent targets.', count: '3 templates', roi: 'Clear accountability' },
+          { slug: 'compliance-docs', title: 'PF, ESIC & Offer Letter Templates', desc: 'Standardized Indian HR documentation and digital employee records.', count: '2 templates', roi: 'Audit-ready' }
+        ]
+      },
+      operations: {
+        label: 'Operations',
+        items: [
+          { slug: 'cold-chain-iot', title: 'Cold-Room Telemetry & Shift Logs', desc: 'Temperature excursions and manual chamber logs caught too late.', count: '5 templates', roi: 'Zero spoilage' },
+          { slug: 'inventory-qr', title: 'Batch QR, Expiry & Bin Tracking', desc: 'Stockouts and expired batches due to unindexed warehouse shelves.', count: '5 templates', roi: '99.2% stock accuracy' },
+          { slug: 'dispatch-pod', title: 'Fleet Dispatch & Digital POD Capture', desc: 'Drivers lose paper delivery challans, delaying customer billing.', count: '5 templates', roi: 'Instant invoicing' },
+          { slug: 'qc-checklists', title: 'Shop-Floor QC & Rejection Logs', desc: 'Defect trends go unnoticed until customer returns arrive.', count: '4 templates', roi: '-30% rework' }
+        ]
+      }
+    };
+
+    function selectDomain(key) {
+      const data = domainData[key] || domainData.sales;
+      document.getElementById('domain-crumb').textContent = data.label;
+      document.getElementById('domain-title').textContent = `${data.label} — Problems & Subcategories`;
+      document.getElementById('domain-subtitle').textContent = `Choose the specific ${data.label.toLowerCase()} bottleneck you want to solve to view tailored templates.`;
+
+      document.querySelectorAll('.dom-pill').forEach(p => {
+        if (p.dataset.dom === key) {
+          p.className = 'dom-pill px-3.5 py-1.5 rounded bg-primary text-on-primary font-label text-label-sm';
+        } else {
+          p.className = 'dom-pill px-3.5 py-1.5 rounded bg-card-surface border border-border-beige text-deep-espresso font-label text-label-sm hover:border-primary';
+        }
+      });
+
+      const grid = document.getElementById('sub-grid');
+      grid.innerHTML = `
+        <a href="../biz-06-post-requirement/PostRequirement.html" class="sub-card bg-warm-ivory border-2 border-dashed border-antique-bronze hover:border-primary rounded-md p-6 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-primary">
+                <span class="material-symbols-outlined text-[16px] text-antique-bronze">auto_awesome</span>
+                <span>Custom Request</span>
+              </span>
+              <span class="px-2.5 py-0.5 rounded-full bg-antique-bronze text-warm-ivory font-label text-label-sm">Bespoke</span>
+            </div>
+            <h2 class="font-headline text-title-sm text-deep-espresso">Custom Made Solution</h2>
+            <p class="font-body text-body-sm text-muted-brown">Don't see your exact ${data.label.toLowerCase()} bottleneck? Post a custom requirement and get matched with verified contributors.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-dashed border-antique-bronze/60">
+            <span class="font-label text-label-sm text-muted-brown">Tailored scope &amp; escrow</span>
+            <span class="font-label text-label-sm text-primary inline-flex items-center gap-1">Post Requirement <span class="material-symbols-outlined text-[15px]">arrow_forward</span></span>
+          </div>
+        </a>
+      ` + data.items.map(item => `
+        <a href="../biz-03c-templates/TemplatesListing.html?cat=${key}&sub=${item.slug}" class="sub-card bg-card-surface border border-border-beige hover:border-primary rounded-md p-6 flex flex-col justify-between gap-4 shadow-sm transition-colors">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-primary">${data.label}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-soft-beige font-label text-label-sm text-deep-espresso">${item.count}</span>
+            </div>
+            <h2 class="font-headline text-title-sm text-deep-espresso">${item.title}</h2>
+            <p class="font-body text-body-sm text-muted-brown">${item.desc}</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-border-beige">
+            <span class="font-label text-label-sm text-success">${item.roi}</span>
+            <span class="font-label text-label-sm text-deep-espresso inline-flex items-center gap-1">Explore Templates <span class="material-symbols-outlined text-[15px]">arrow_forward</span></span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    function filterSubs(q) {
+      const term = q.toLowerCase();
+      document.querySelectorAll('.sub-card').forEach(c => {
+        c.classList.toggle('hidden', !c.textContent.toLowerCase().includes(term));
+      });
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    selectDomain(params.get('cat') || 'sales');
+  </script>
+
+
+</body></html>

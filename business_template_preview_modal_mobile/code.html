@@ -1,0 +1,371 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03e. Template Preview Modal (Mobile) — CyGenix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image: radial-gradient(circle at 20% 10%, rgba(167, 123, 80, 0.05) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 90%, rgba(125, 86, 47, 0.04) 0%, transparent 50%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body text-deep-espresso antialiased min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile App Bar -->
+  <header class="bg-warm-ivory border-b border-border-beige px-4 py-3.5 flex items-center justify-between gap-2">
+    <div class="flex items-center gap-2.5">
+      <a href="../biz-03d-templates-gallery-mobile/TemplatesGalleryMobile.html" aria-label="Back to Gallery" class="w-9 h-9 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso hover:bg-soft-beige transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path></svg>
+      </a>
+      <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-md bg-deep-espresso text-warm-ivory flex items-center justify-center font-display font-bold text-lg">C</span>
+        <span class="font-display font-bold text-title-sm text-deep-espresso tracking-tight">CyGenix</span>
+      </a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="../biz-08-credits-billing-mobile/CreditsBillingMobile.html" class="h-9 px-2.5 rounded-full bg-primary-container border border-soft-champagne text-on-primary-container text-xs font-semibold flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-primary"></span>
+        <span>240 Cr</span>
+      </a>
+      <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" aria-label="Account" class="w-9 h-9 rounded-full bg-deep-espresso text-warm-ivory text-xs font-semibold flex items-center justify-center">T</a>
+    </div>
+  </header>
+
+  <!-- Dimmed Scrim + Mobile Template Preview Sheet -->
+  <main class="flex-1 bg-deep-espresso/50 px-3.5 py-5 flex flex-col justify-center">
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-tpl-title" class="w-full rounded-2xl bg-warm-ivory border border-antique-bronze shadow-xl overflow-hidden">
+
+      <!-- Preview Media Area -->
+      <div class="bg-soft-beige/80 p-4 space-y-3 border-b border-border-beige">
+        <div class="flex items-center justify-between gap-2">
+          <span id="modal-delivery" class="px-3 py-1 rounded-full bg-card-surface border border-border-beige text-[11px] font-semibold text-deep-espresso">Ready Template · 5-Day Delivery</span>
+          <a href="../biz-03d-templates-gallery-mobile/TemplatesGalleryMobile.html" aria-label="Close template preview" class="w-8 h-8 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
+          </a>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-card-surface border border-border-beige">
+          <img id="modal-tpl-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBLOTTeuc6U8KXCrcVwr5Cr7CQZtcTIdpg8uVEuoJdhMG_VPAI03zKMOuCQn8WR0dptoDXZ1bUOgvZGBtA9MEm0mgG9bHFdnmUnUpgDNpVDO20BSQfYtIoDqjuFvaKbdRvHa4iL_grTZU2TsmWjrsmAP0fPQRwTS39IcvsfOhT_MgDKy_3-LiAIOJKHy27xdShfT3wD7K_dVERjAKZUpA6YMPcz93sA7HvI_qqK_pYr3PXWftsqJB1exNM" alt="1-Page UPI Checkout &amp; Audit preview" class="w-full aspect-[4/3] object-cover">
+        </div>
+
+        <!-- Thumbnail Switcher -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-0.5">
+          <button type="button" onclick="switchTemplate(0, this)" class="tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border-2 border-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLOTTeuc6U8KXCrcVwr5Cr7CQZtcTIdpg8uVEuoJdhMG_VPAI03zKMOuCQn8WR0dptoDXZ1bUOgvZGBtA9MEm0mgG9bHFdnmUnUpgDNpVDO20BSQfYtIoDqjuFvaKbdRvHa4iL_grTZU2TsmWjrsmAP0fPQRwTS39IcvsfOhT_MgDKy_3-LiAIOJKHy27xdShfT3wD7K_dVERjAKZUpA6YMPcz93sA7HvI_qqK_pYr3PXWftsqJB1exNM" alt="UPI Checkout" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(1, this)" class="tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border border-border-beige opacity-75">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI" alt="WhatsApp Bot" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(2, this)" class="tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border border-border-beige opacity-75">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRJD8WqRZtObjJpi93p3tHJvLYlTDEPeB36V0IHjDTQqTaRVJWmP9A1oy13cLb5W4UVSQx4qH9SXIenmgJIlKVwTzEMHhQB-vfEsy-fd3GYFEuuLYai3p1cz8MDTDGaKd7qqhxdJxNu9oU4utOHFQtVXLPPKrZB3XeB6lmFhwrfQlzdDlcgHO-JuudDofjWuwVBrefeydoM4Ss-LUnbw2rYqtNZBRmen_fY2eT9JU1blE3R8XBS9evOAMo" alt="Quote Engine" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(3, this)" class="tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border border-border-beige opacity-75">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw" alt="Cold-Room Telemetry" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(4, this)" class="tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border border-border-beige opacity-75">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8wdVxbxI_Z0UXVn863CEDDqy6iReqaiWKIqZEZ1tcY0n20rPa1LrmVvGkEGjApwbYZK98s6SJkkWfPELUzWiiA4bbvhyp0GA5ZUibhUvmFaiHBsX_gfB1zzJ563hUccGqJKnjlbs33__QC1t-65UcPT6K8zvECr6qZ2j8QVbMSbs741NE6uaHySPFNjlM1gNkHOmRzZ161RHUd_LOuQyD70szjNrUe0-TlK4bjPu_mqJctKehBd7gKA" alt="B2B Wholesale Portal" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="switchTemplate(5, this)" class="tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border border-border-beige opacity-75">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR" alt="GST E-Way Sync" class="w-full h-full object-cover">
+          </button>
+        </div>
+      </div>
+
+      <!-- Details & Actions -->
+      <div class="p-4 space-y-4">
+        <div class="space-y-1.5">
+          <span id="modal-cat" class="inline-block px-2.5 py-0.5 rounded-full bg-soft-beige border border-border-beige text-[11px] font-semibold text-deep-espresso">Sales · Conversion</span>
+          <h1 id="modal-tpl-title" class="font-display font-bold text-2xl text-deep-espresso leading-tight">1-Page UPI Checkout &amp; Audit</h1>
+          <p id="modal-tpl-desc" class="text-xs text-deep-espresso/85 leading-relaxed">Streamlines multi-step B2B &amp; D2C buyer forms into a single high-converting UPI + GSTIN checkout with verified trust signals.</p>
+        </div>
+
+        <!-- Required Credits & Fixed Price -->
+        <div class="rounded-xl bg-card-surface border border-border-beige p-3.5 flex items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] text-deep-espresso/75 block">Required Credits</span>
+            <span id="modal-credits" class="font-display font-bold text-xl text-deep-espresso tabular-nums">30 Credits</span>
+          </div>
+          <div class="text-right">
+            <span class="text-[11px] text-deep-espresso/75 block">Escrow Fixed</span>
+            <span id="modal-price" class="font-display font-bold text-lg text-deep-espresso tabular-nums">165 Credits</span>
+          </div>
+        </div>
+
+        <!-- Included Scope -->
+        <div class="space-y-1.5">
+          <p class="text-xs font-semibold text-deep-espresso">What&#39;s Included</p>
+          <ul class="space-y-1.5 text-xs text-deep-espresso/90">
+            <li class="flex items-start gap-2"><span class="w-2 h-2 rounded-full bg-primary mt-1.5 shrink-0"></span><span id="modal-inc-1">Mobile &amp; web checkout UX teardown</span></li>
+            <li class="flex items-start gap-2"><span class="w-2 h-2 rounded-full bg-primary mt-1.5 shrink-0"></span><span id="modal-inc-2">Instant UPI intent &amp; GSTIN validation</span></li>
+            <li class="flex items-start gap-2"><span class="w-2 h-2 rounded-full bg-primary mt-1.5 shrink-0"></span><span id="modal-inc-3">Milestone escrow protection included</span></li>
+          </ul>
+        </div>
+
+        <!-- Creator Profile Card -->
+        <div class="rounded-xl bg-card-surface border border-border-beige p-3 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <img id="modal-avatar" src="https://lh3.googleusercontent.com/aida/ALJJyrBDtBi8SYfKc5vanyMobUrDanU8nlHyh-FoasVRuL3FJcTnGKa6kCPcEEQIOnBen3ZuQZtctfYSxKxJishWESGP6TMNn6nG2c-AvgCKDZbkJSwqnJSamQi_tak5Uk7_sniWvXITcln53vyQz8jJGzlEhUGBOILHlvaQT3thS6skLN-yFo6qOMb_flHjzLw89qo_a1cNbdfHWQ1r8y_wUbiFLziW0b00JtzqHMqOQsMmeSpvwnZV2Q" alt="Priya Sharma" class="w-9 h-9 rounded-full object-cover shrink-0 border border-border-beige">
+            <div class="min-w-0">
+              <p id="modal-creator" class="text-xs font-semibold text-deep-espresso truncate">Priya Sharma</p>
+              <p id="modal-role" class="text-[11px] text-deep-espresso/75 truncate">Full Stack &amp; CRO · 4.9 ★ (120)</p>
+            </div>
+          </div>
+          <a href="../biz-05b-contributor-profile-mobile/ContributorProfileMobile.html" class="text-xs font-semibold text-primary underline shrink-0">Profile</a>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="space-y-2 pt-2 border-t border-border-beige">
+          <a href="../biz-04-template-activation/TemplateActivation.html" class="w-full min-h-11 px-4 rounded-xl bg-primary hover:bg-primary-hover text-on-primary text-sm font-semibold flex items-center justify-center transition-colors">Use This Template</a>
+          <a href="../biz-06-post-requirement-mobile/PostRequirementMobile.html" class="w-full min-h-10 px-4 rounded-xl bg-card-surface border border-border-beige text-deep-espresso text-xs font-semibold flex items-center justify-center transition-colors">Customize Template</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Persistent Bottom Navigation Bar -->
+  <nav aria-label="Primary Mobile Navigation" class="mt-auto bg-card-surface border-t border-border-beige px-2 py-2.5 grid grid-cols-4 gap-1">
+    <a href="../biz-01-dashboard-mobile/BusinessDashboardMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z"></path></svg>
+      <span class="text-[11px] font-medium">Dashboard</span>
+    </a>
+    <a href="../biz-09-my-requirements-mobile/MyRequirementsMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+      <span class="text-[11px] font-medium">Projects</span>
+    </a>
+    <a href="../biz-13-messages/BusinessMessagingCentre.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m8-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+      <span class="text-[11px] font-medium">Messages</span>
+    </a>
+    <a href="../biz-12-settings-support-mobile/SettingsSupportMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-deep-espresso/75 hover:text-deep-espresso">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+      <span class="text-[11px] font-medium">Settings</span>
+    </a>
+  </nav>
+
+  <script data-stitch-original-script="79264c28e891d13e===../../images/tpl_upi_checkout.jpg|||bdb3a940b65c08a2===../../images/tpl_whatsapp_bot.jpg|||f52bcc975b5fb849===../../images/tpl_quote_engine.jpg|||d8d381f5610d9e5b===../../images/tpl_cold_chain.jpg|||b35300bb3b7602fd===../../images/tpl_b2b_portal.jpg|||b3a0fc5b419e0ef4===../../images/tpl_tally_sync.jpg">
+    const templates = [
+      {
+        title: "1-Page UPI Checkout & Audit",
+        desc: "Streamlines multi-step B2B & D2C buyer forms into a single high-converting UPI + GSTIN checkout with verified trust signals.",
+        cat: "Sales · Conversion",
+        delivery: "Ready Template · 5-Day Delivery",
+        credits: "30 Credits",
+        price: "165 Credits",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBLOTTeuc6U8KXCrcVwr5Cr7CQZtcTIdpg8uVEuoJdhMG_VPAI03zKMOuCQn8WR0dptoDXZ1bUOgvZGBtA9MEm0mgG9bHFdnmUnUpgDNpVDO20BSQfYtIoDqjuFvaKbdRvHa4iL_grTZU2TsmWjrsmAP0fPQRwTS39IcvsfOhT_MgDKy_3-LiAIOJKHy27xdShfT3wD7K_dVERjAKZUpA6YMPcz93sA7HvI_qqK_pYr3PXWftsqJB1exNM",
+        creator: "Priya Sharma",
+        role: "Full Stack & CRO · 4.9 ★ (120)",
+        inc1: "Mobile & web checkout UX teardown",
+        inc2: "Instant UPI intent & GSTIN validation",
+        inc3: "Milestone escrow protection included"
+      },
+      {
+        title: "WhatsApp Dealer Reorder Bot",
+        desc: "Automated 15-minute follow-up sequence with instant quote PDFs, 2-tap dealer reorder menus, and UPI payment links.",
+        cat: "Sales · Automation",
+        delivery: "Ready Template · 4-Day Delivery",
+        credits: "25 Credits",
+        price: "140 Credits",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrD3rG8i9VaJzFxH4Sw9o0jbcgCRcN35npDiu8e2LHxLL_8XME7AQTQK775F7laDvdsVtl7CyrHUqouuicQWcVYPBYWJaMubIz9gep9OFZprdI0wmheSkRIin2ZY29DmnKQu7QwuVfYoizxqQr99mBGE_c8ARAN5FZ9THkF86OVZYI9rq15a3__vPpIMii9DF1BtPy0TihODcUBb93jcL-ZcOohq-iKgUUquLM7qGvPtqgiVpBhtaQOt1PI",
+        creator: "Arjun Kapoor",
+        role: "WhatsApp API Architect · 4.8 ★ (84)",
+        inc1: "15-min drop-off recovery trigger",
+        inc2: "2-tap regional dealer reorder menu",
+        inc3: "Automated GST invoice PDF dispatch"
+      },
+      {
+        title: "15-Min GST Quote Engine",
+        desc: "Unified lead pipeline tracker with auto-generated branded GST quotations synced directly to Tally Prime.",
+        cat: "Sales · CRM & Tally",
+        delivery: "Expert Setup · 6-Day Delivery",
+        credits: "35 Credits",
+        price: "195 Credits",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBRJD8WqRZtObjJpi93p3tHJvLYlTDEPeB36V0IHjDTQqTaRVJWmP9A1oy13cLb5W4UVSQx4qH9SXIenmgJIlKVwTzEMHhQB-vfEsy-fd3GYFEuuLYai3p1cz8MDTDGaKd7qqhxdJxNu9oU4utOHFQtVXLPPKrZB3XeB6lmFhwrfQlzdDlcgHO-JuudDofjWuwVBrefeydoM4Ss-LUnbw2rYqtNZBRmen_fY2eT9JU1blE3R8XBS9evOAMo",
+        creator: "Rohan Verma",
+        role: "CRM & Tally Specialist · 4.9 ★ (96)",
+        inc1: "Deal stage & rep SLA alerts",
+        inc2: "Branded PDF quotation generator",
+        inc3: "Direct Tally Prime SKU sync"
+      },
+      {
+        title: "Cold-Room Telemetry & SOP",
+        desc: "Real-time temperature & humidity threshold alerts with digital shift handover logs for cold-chain warehouses.",
+        cat: "Operations · IoT",
+        delivery: "Expert Setup · 6-Day Delivery",
+        credits: "40 Credits",
+        price: "240 Credits",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrAjUHs8ScfSxMOW_pq_zO_KX_1ZXhdN9giwhuZzYm6D3u4GEH45MBIMSgjRRZrh4kfhoBL9yxgDYd0mQWHYP8zvUoekiDXvOXzfskqcrD9YrKdocNW2gbhDH9E-x013s6aThC5nCCYs5iheVTDfwGRAxGBpT63JrfdP3Bus9xVVbAp0vQF3sJI2Fzj2UpH4tgtlMdkg8gXe-RITqqfj3AJTnlA_vxJSYNBwm9DaSIH7XAO88hc6g4vOEw",
+        creator: "Meera Iyer",
+        role: "IoT & Cold-Chain Ops · 4.9 ★ (62)",
+        inc1: "24/7 sensor threshold SMS/WhatsApp alerts",
+        inc2: "Digital shift & compliance audit logs",
+        inc3: "Energy consumption trend dashboard"
+      },
+      {
+        title: "B2B Wholesale Order Portal",
+        desc: "Private tiered-pricing catalog for regional distributors with MOQ rules, credit-limit checks, and repeat order lists.",
+        cat: "Sales · B2B Portal",
+        delivery: "Custom Build · 10-Day Delivery",
+        credits: "45 Credits",
+        price: "320 Credits",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrD8wdVxbxI_Z0UXVn863CEDDqy6iReqaiWKIqZEZ1tcY0n20rPa1LrmVvGkEGjApwbYZK98s6SJkkWfPELUzWiiA4bbvhyp0GA5ZUibhUvmFaiHBsX_gfB1zzJ563hUccGqJKnjlbs33__QC1t-65UcPT6K8zvECr6qZ2j8QVbMSbs741NE6uaHySPFNjlM1gNkHOmRzZ161RHUd_LOuQyD70szjNrUe0-TlK4bjPu_mqJctKehBd7gKA",
+        creator: "Sarah Tech Solutions",
+        role: "Enterprise Web Studio · 4.8 ★ (110)",
+        inc1: "Distributor tier & MOQ pricing rules",
+        inc2: "Net-30 credit limit & ledger view",
+        inc3: "1-click CSV & bulk cart upload"
+      },
+      {
+        title: "GST E-Way & GSTR-2B Sync",
+        desc: "Automated daily reconciliation between Tally Prime ledgers, E-Way bills, and GSTR-2B supplier filings.",
+        cat: "Finance · Compliance",
+        delivery: "Ready Template · 4-Day Delivery",
+        credits: "30 Credits",
+        price: "165 Credits",
+        img: "https://lh3.googleusercontent.com/aida/ALJJyrBocfgTbG-G08hmGZgr_mReCPH3cBWV5mJnF8HE-GMkNdWgV2O-NZhGL0m5p12DMpSFQoszTRCQQ2nQNlWtbGp4-wjkOztADgVlNDWiCfs1kXPySHaVqvWr2XXYSc0MnTgqgq7BuF8a1D9QWmPHnB21gFFPvGKqgpWjZhsg2qiYQWd_yWXcsQ9s4hATJdNJN1mG9bJfXSW13wyuSjS_lhfE8clWbi5vhY4NNjr_jzqSkcC8RlBMa5fR",
+        creator: "Rohan Verma",
+        role: "GST & FinOps Architect · 4.9 ★ (96)",
+        inc1: "Automated GSTR-2B mismatch flags",
+        inc2: "E-Way bill expiry & status tracker",
+        inc3: "CA-ready monthly export pack"
+      }
+    ];
+
+    function switchTemplate(idx, btn) {
+      const t = templates[idx];
+      document.getElementById('modal-tpl-title').textContent = t.title;
+      document.getElementById('modal-tpl-desc').textContent = t.desc;
+      document.getElementById('modal-cat').textContent = t.cat;
+      document.getElementById('modal-delivery').textContent = t.delivery;
+      document.getElementById('modal-credits').textContent = t.credits;
+      document.getElementById('modal-price').textContent = t.price;
+      const img = document.getElementById('modal-tpl-img');
+      img.src = t.img;
+      img.alt = t.title + ' preview';
+      document.getElementById('modal-creator').textContent = t.creator;
+      document.getElementById('modal-role').textContent = t.role;
+      document.getElementById('modal-inc-1').textContent = t.inc1;
+      document.getElementById('modal-inc-2').textContent = t.inc2;
+      document.getElementById('modal-inc-3').textContent = t.inc3;
+      document.querySelectorAll('.tpl-thumb').forEach(b => {
+        b.className = 'tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border border-border-beige opacity-75';
+      });
+      btn.className = 'tpl-thumb shrink-0 w-14 h-10 rounded-lg overflow-hidden border-2 border-primary';
+    }
+  </script>
+
+
+</body></html>

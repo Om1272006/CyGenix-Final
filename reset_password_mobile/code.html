@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01.08 Reset Password — CyGenix Mobile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F0E7',
+        'soft-beige': '#E9DFD0',
+        'card-surface': '#FCFAF6',
+        'deep-espresso': '#38251B',
+        'muted-brown': '#786657',
+        'antique-bronze': '#A77B50',
+        'soft-champagne': '#D8C3A5',
+        'border-beige': '#D9CCBA',
+        'muted-sage': '#71816A',
+        'muted-amber': '#B78A4B',
+        'primary': '#7D562F',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#623F19',
+        'primary-container': '#FFEEE1',
+        'on-primary-container': '#482905',
+        'secondary': '#E9DFD0',
+        'on-secondary': '#38251B',
+        'surface': '#F5F0E7',
+        'on-surface': '#38251B',
+        'surface-container-low': '#FCFAF6',
+        'surface-container': '#E9DFD0',
+        'surface-container-high': '#DFD3C1',
+        'on-surface-variant': '#786657',
+        'outline': '#786657',
+        'outline-variant': '#D9CCBA',
+        'success': '#53634D',
+        'on-success': '#FFFFFF',
+        'success-container': '#E5F6DA',
+        'on-success-container': '#263422',
+        'warning': '#7D571D',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEEDC',
+        'on-warning-container': '#452B00',
+        'error': '#9A4436',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#5D170D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'xl': '18px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'metric': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'metric-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'metric-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .archival-paper {
+      background-color: #F5F0E7;
+      background-image:
+        radial-gradient(at 20% 15%, rgba(216, 195, 165, 0.3) 0px, transparent 55%),
+        radial-gradient(at 80% 85%, rgba(167, 123, 80, 0.14) 0px, transparent 55%);
+    }
+  </style>
+</head>
+<body class="archival-paper font-body text-deep-espresso min-h-[884px] flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Native Mobile Top App Bar -->
+  <header class="px-5 pt-5 pb-3 flex items-center justify-between">
+    <a href="../01-03-welcome-landing-mobile/WelcomeLandingMobile.html" class="flex items-center gap-2.5">
+      <div class="w-9 h-9 rounded-md bg-deep-espresso flex items-center justify-center shadow-sm">
+        <svg class="w-4 h-4 text-warm-ivory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+        </svg>
+      </div>
+      <span class="font-display font-bold text-title-md text-deep-espresso tracking-tight">CyGenix</span>
+    </a>
+    <a href="../01-07-forgot-password-mobile/ForgotPasswordMobile.html" aria-label="Back to Forgot Password" class="w-10 h-10 rounded-full bg-card-surface border border-border-beige flex items-center justify-center text-deep-espresso shadow-sm hover:bg-soft-beige transition-colors">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"></path>
+      </svg>
+    </a>
+  </header>
+
+  <main class="flex-1 flex flex-col px-5 pt-6 pb-8">
+    <div class="mb-7 space-y-2">
+      <span class="inline-block px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-label-sm font-semibold">01.08 · Set New Password</span>
+      <h1 class="font-display font-bold text-display-lg-mobile text-deep-espresso leading-tight">Reset Password</h1>
+      <p class="text-body-md text-deep-espresso/85 leading-relaxed">
+        Create a new password for <strong class="font-semibold text-deep-espresso">ananya@kavericoldchain.in</strong>.
+      </p>
+    </div>
+
+    <form onsubmit="handleReset(event)" class="space-y-5">
+      <div>
+        <label for="rp-pw" class="block text-label-md font-semibold text-deep-espresso mb-2">
+          New Password <span class="text-error">*</span>
+        </label>
+        <input id="rp-pw" type="password" required minlength="8" oninput="checkStr(this.value)" placeholder="Minimum 8 characters" class="w-full h-12 px-4 rounded-md bg-card-surface border border-border-beige text-body-md text-deep-espresso placeholder:text-deep-espresso/55 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary shadow-sm">
+        <div class="flex items-center gap-2.5 pt-2">
+          <div class="flex-1 h-2 rounded-full bg-soft-beige overflow-hidden">
+            <div id="rp-bar" class="h-full w-1/3 bg-warning transition-colors"></div>
+          </div>
+          <span id="rp-label" class="text-label-sm font-semibold text-deep-espresso/80">Fair</span>
+        </div>
+      </div>
+
+      <div>
+        <label for="rp-confirm" class="block text-label-md font-semibold text-deep-espresso mb-2">
+          Confirm Password <span class="text-error">*</span>
+        </label>
+        <input id="rp-confirm" type="password" required minlength="8" placeholder="Re-enter password" class="w-full h-12 px-4 rounded-md bg-card-surface border border-border-beige text-body-md text-deep-espresso placeholder:text-deep-espresso/55 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-primary shadow-sm">
+      </div>
+
+      <p id="rp-err" class="hidden p-3.5 rounded-xl bg-error-container text-on-error-container text-body-sm">
+        Passwords do not match. Please verify both fields.
+      </p>
+
+      <div class="space-y-3 pt-2">
+        <button type="submit" class="w-full h-12 rounded-md bg-primary hover:bg-primary-hover text-on-primary text-label-lg font-semibold transition-colors shadow-sm flex items-center justify-center gap-2">
+          <span>Update Password</span>
+        </button>
+        <a href="../01-07-forgot-password-mobile/ForgotPasswordMobile.html" class="w-full h-12 rounded-md bg-card-surface border border-border-beige text-deep-espresso text-label-lg font-semibold hover:bg-soft-beige transition-colors flex items-center justify-center">
+          Back
+        </a>
+      </div>
+    </form>
+  </main>
+
+  <!-- Success Modal -->
+  <div id="rp-modal" class="hidden fixed inset-0 bg-deep-espresso/45 flex items-center justify-center p-5 z-50">
+    <div class="bg-card-surface border border-antique-bronze rounded-2xl p-6 max-w-sm w-full flex flex-col items-center text-center gap-4 shadow-xl">
+      <div class="w-12 h-12 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+        </svg>
+      </div>
+      <h2 class="font-display font-bold text-2xl text-deep-espresso">Password Updated</h2>
+      <p class="text-body-sm text-deep-espresso/85">Your password has been changed. Sign in with your new credentials.</p>
+      <a href="../01-04-login-mobile/LoginMobile.html" class="w-full h-12 rounded-md bg-primary text-on-primary text-label-lg font-semibold flex items-center justify-center">Return to Login</a>
+    </div>
+  </div>
+
+  <script>
+    function checkStr(v) {
+      const b = document.getElementById('rp-bar');
+      const l = document.getElementById('rp-label');
+      if (v.length >= 12 && /[0-9]/.test(v)) { b.className = 'h-full w-full bg-success transition-colors'; l.textContent = 'Strong'; }
+      else if (v.length >= 8) { b.className = 'h-full w-2/3 bg-primary transition-colors'; l.textContent = 'Good'; }
+      else { b.className = 'h-full w-1/3 bg-warning transition-colors'; l.textContent = 'Weak'; }
+    }
+    function handleReset(e) {
+      e.preventDefault();
+      const a = document.getElementById('rp-pw').value;
+      const b = document.getElementById('rp-confirm').value;
+      if (a !== b) { document.getElementById('rp-err').classList.remove('hidden'); return; }
+      document.getElementById('rp-err').classList.add('hidden');
+      document.getElementById('rp-modal').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>
