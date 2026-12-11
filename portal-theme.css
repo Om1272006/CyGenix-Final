@@ -1,0 +1,14 @@
+html {
+  min-height: 100%;
+  background-color: #F5F0E7;
+}
+
+body,
+body[class],
+body[style] {
+  background-color: #F5F0E7 !important;
+  background-image: url("/portal-paper-texture-v2.png?v=2") !important;
+  background-repeat: repeat !important;
+  background-size: 334px 480px !important;
+  background-attachment: fixed !important;
+}

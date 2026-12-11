@@ -1,0 +1,5106 @@
+{
+  "categories": [
+    {
+      "id": "sales-and-revenue",
+      "name": "Sales & Revenue",
+      "icon": "chart-no-axes-combined",
+      "subcategories": [
+        {
+          "id": "sales-and-revenue--lead-generation",
+          "slug": "lead-generation",
+          "name": "Lead Generation",
+          "problems": [
+            {
+              "id": "sales-and-revenue--lead-generation--low-quality-leads",
+              "slug": "low-quality-leads",
+              "title": "Low-quality leads",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "sales-and-revenue--lead-generation--insufficient-leads",
+              "slug": "insufficient-leads",
+              "title": "Insufficient leads",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "sales-and-revenue--sales-conversion",
+          "slug": "sales-conversion",
+          "name": "Sales Conversion",
+          "problems": [
+            {
+              "id": "sales-and-revenue--sales-conversion--low-sales-conversion",
+              "slug": "low-sales-conversion",
+              "title": "Low sales conversion",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "sales-and-revenue--sales-conversion--leads-not-converting-into-customers",
+              "slug": "leads-not-converting-into-customers",
+              "title": "Leads not converting into customers",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "sales-and-revenue--sales-pipeline-management",
+          "slug": "sales-pipeline-management",
+          "name": "Sales Pipeline Management",
+          "problems": [
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--missed-sales-follow-ups",
+              "slug": "missed-sales-follow-ups",
+              "title": "Missed sales follow-ups",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--no-centralized-sales-tracking",
+              "slug": "no-centralized-sales-tracking",
+              "title": "No centralized sales tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--no-crm-system",
+              "slug": "no-crm-system",
+              "title": "No CRM system",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--sales-forecasting-problems",
+              "slug": "sales-forecasting-problems",
+              "title": "Sales forecasting problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--inefficient-sales-pipeline",
+              "slug": "inefficient-sales-pipeline",
+              "title": "Inefficient sales pipeline",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--long-sales-cycles",
+              "slug": "long-sales-cycles",
+              "title": "Long sales cycles",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "sales-and-revenue--sales-pipeline-management--unpredictable-revenue",
+              "slug": "unpredictable-revenue",
+              "title": "Unpredictable revenue",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "sales-and-revenue--sales-team-management",
+          "slug": "sales-team-management",
+          "name": "Sales Team Management",
+          "problems": [
+            {
+              "id": "sales-and-revenue--sales-team-management--poor-sales-performance",
+              "slug": "poor-sales-performance",
+              "title": "Poor sales performance",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "sales-and-revenue--sales-team-management--sales-targets-not-achieved",
+              "slug": "sales-targets-not-achieved",
+              "title": "Sales targets not achieved",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "sales-and-revenue--revenue-growth",
+          "slug": "revenue-growth",
+          "name": "Revenue Growth",
+          "problems": [
+            {
+              "id": "sales-and-revenue--revenue-growth--low-average-order-value",
+              "slug": "low-average-order-value",
+              "title": "Low average order value",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "sales-and-revenue--revenue-growth--revenue-stagnation",
+              "slug": "revenue-stagnation",
+              "title": "Revenue stagnation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "sales-and-revenue--revenue-growth--revenue-leakage",
+              "slug": "revenue-leakage",
+              "title": "Revenue leakage",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "sales-and-revenue--customer-acquisition",
+          "slug": "customer-acquisition",
+          "name": "Customer Acquisition",
+          "problems": [
+            {
+              "id": "sales-and-revenue--customer-acquisition--high-lead-acquisition-cost",
+              "slug": "high-lead-acquisition-cost",
+              "title": "High lead acquisition cost",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "sales-and-revenue--customer-acquisition--poor-customer-acquisition-strategy",
+              "slug": "poor-customer-acquisition-strategy",
+              "title": "Poor customer acquisition strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "sales-and-revenue--customer-retention",
+          "slug": "customer-retention",
+          "name": "Customer Retention",
+          "problems": [
+            {
+              "id": "sales-and-revenue--customer-retention--low-repeat-purchases",
+              "slug": "low-repeat-purchases",
+              "title": "Low repeat purchases",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "sales-and-revenue--business-partnerships",
+          "slug": "business-partnerships",
+          "name": "Business Partnerships",
+          "problems": [],
+          "position": 8
+        },
+        {
+          "id": "sales-and-revenue--distributor-and-dealer-management",
+          "slug": "distributor-and-dealer-management",
+          "name": "Distributor & Dealer Management",
+          "problems": [
+            {
+              "id": "sales-and-revenue--distributor-and-dealer-management--weak-distribution-network",
+              "slug": "weak-distribution-network",
+              "title": "Weak distribution network",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 1
+    },
+    {
+      "id": "marketing-and-branding",
+      "name": "Marketing & Branding",
+      "icon": "megaphone",
+      "subcategories": [
+        {
+          "id": "marketing-and-branding--digital-marketing",
+          "slug": "digital-marketing",
+          "name": "Digital Marketing",
+          "problems": [
+            {
+              "id": "marketing-and-branding--digital-marketing--ineffective-marketing-campaigns",
+              "slug": "ineffective-marketing-campaigns",
+              "title": "Ineffective marketing campaigns",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--digital-marketing--no-marketing-strategy",
+              "slug": "no-marketing-strategy",
+              "title": "No marketing strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "marketing-and-branding--social-media-marketing",
+          "slug": "social-media-marketing",
+          "name": "Social Media Marketing",
+          "problems": [
+            {
+              "id": "marketing-and-branding--social-media-marketing--low-social-media-engagement",
+              "slug": "low-social-media-engagement",
+              "title": "Low social media engagement",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--social-media-marketing--low-instagram-reach",
+              "slug": "low-instagram-reach",
+              "title": "Low Instagram reach",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "marketing-and-branding--social-media-marketing--low-linkedin-visibility",
+              "slug": "low-linkedin-visibility",
+              "title": "Low LinkedIn visibility",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "marketing-and-branding--seo-and-search-visibility",
+          "slug": "seo-and-search-visibility",
+          "name": "SEO & Search Visibility",
+          "problems": [
+            {
+              "id": "marketing-and-branding--seo-and-search-visibility--low-website-traffic",
+              "slug": "low-website-traffic",
+              "title": "Low website traffic",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--seo-and-search-visibility--poor-google-ranking",
+              "slug": "poor-google-ranking",
+              "title": "Poor Google ranking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "marketing-and-branding--seo-and-search-visibility--technical-seo-problems",
+              "slug": "technical-seo-problems",
+              "title": "Technical SEO problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "marketing-and-branding--paid-advertising",
+          "slug": "paid-advertising",
+          "name": "Paid Advertising",
+          "problems": [
+            {
+              "id": "marketing-and-branding--paid-advertising--high-advertising-expenditure",
+              "slug": "high-advertising-expenditure",
+              "title": "High advertising expenditure",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--paid-advertising--low-advertisement-conversion",
+              "slug": "low-advertisement-conversion",
+              "title": "Low advertisement conversion",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "marketing-and-branding--paid-advertising--high-cost-per-lead",
+              "slug": "high-cost-per-lead",
+              "title": "High cost per lead",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "marketing-and-branding--paid-advertising--poor-audience-targeting",
+              "slug": "poor-audience-targeting",
+              "title": "Poor audience targeting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "marketing-and-branding--content-marketing",
+          "slug": "content-marketing",
+          "name": "Content Marketing",
+          "problems": [
+            {
+              "id": "marketing-and-branding--content-marketing--poor-content-quality",
+              "slug": "poor-content-quality",
+              "title": "Poor content quality",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--content-marketing--inconsistent-content-publishing",
+              "slug": "inconsistent-content-publishing",
+              "title": "Inconsistent content publishing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "marketing-and-branding--brand-identity",
+          "slug": "brand-identity",
+          "name": "Brand Identity",
+          "problems": [
+            {
+              "id": "marketing-and-branding--brand-identity--low-brand-awareness",
+              "slug": "low-brand-awareness",
+              "title": "Low brand awareness",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--brand-identity--poor-brand-positioning",
+              "slug": "poor-brand-positioning",
+              "title": "Poor brand positioning",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "marketing-and-branding--brand-identity--weak-brand-identity",
+              "slug": "weak-brand-identity",
+              "title": "Weak brand identity",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "marketing-and-branding--public-relations",
+          "slug": "public-relations",
+          "name": "Public Relations",
+          "problems": [
+            {
+              "id": "marketing-and-branding--public-relations--poor-brand-reputation",
+              "slug": "poor-brand-reputation",
+              "title": "Poor brand reputation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "marketing-and-branding--influencer-marketing",
+          "slug": "influencer-marketing",
+          "name": "Influencer Marketing",
+          "problems": [],
+          "position": 8
+        },
+        {
+          "id": "marketing-and-branding--local-marketing",
+          "slug": "local-marketing",
+          "name": "Local Marketing",
+          "problems": [
+            {
+              "id": "marketing-and-branding--local-marketing--low-local-visibility",
+              "slug": "low-local-visibility",
+              "title": "Low local visibility",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        },
+        {
+          "id": "marketing-and-branding--marketing-analytics",
+          "slug": "marketing-analytics",
+          "name": "Marketing Analytics",
+          "problems": [
+            {
+              "id": "marketing-and-branding--marketing-analytics--no-marketing-analytics",
+              "slug": "no-marketing-analytics",
+              "title": "No marketing analytics",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "marketing-and-branding--marketing-analytics--no-competitor-marketing-analysis",
+              "slug": "no-competitor-marketing-analysis",
+              "title": "No competitor marketing analysis",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 10
+        }
+      ],
+      "position": 2
+    },
+    {
+      "id": "finance-and-accounting",
+      "name": "Finance & Accounting",
+      "icon": "wallet",
+      "subcategories": [
+        {
+          "id": "finance-and-accounting--accounting",
+          "slug": "accounting",
+          "name": "Accounting",
+          "problems": [
+            {
+              "id": "finance-and-accounting--accounting--manual-bookkeeping",
+              "slug": "manual-bookkeeping",
+              "title": "Manual bookkeeping",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--accounting--accounting-errors",
+              "slug": "accounting-errors",
+              "title": "Accounting errors",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "finance-and-accounting--billing-and-invoicing",
+          "slug": "billing-and-invoicing",
+          "name": "Billing & Invoicing",
+          "problems": [
+            {
+              "id": "finance-and-accounting--billing-and-invoicing--delayed-invoices",
+              "slug": "delayed-invoices",
+              "title": "Delayed invoices",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--billing-and-invoicing--payment-tracking-issues",
+              "slug": "payment-tracking-issues",
+              "title": "Payment tracking issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "finance-and-accounting--cash-flow-management",
+          "slug": "cash-flow-management",
+          "name": "Cash Flow Management",
+          "problems": [
+            {
+              "id": "finance-and-accounting--cash-flow-management--cash-flow-shortage",
+              "slug": "cash-flow-shortage",
+              "title": "Cash flow shortage",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--cash-flow-management--working-capital-shortage",
+              "slug": "working-capital-shortage",
+              "title": "Working capital shortage",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "finance-and-accounting--budgeting",
+          "slug": "budgeting",
+          "name": "Budgeting",
+          "problems": [
+            {
+              "id": "finance-and-accounting--budgeting--high-operational-expenses",
+              "slug": "high-operational-expenses",
+              "title": "High operational expenses",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--budgeting--poor-budget-management",
+              "slug": "poor-budget-management",
+              "title": "Poor budget management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "finance-and-accounting--budgeting--poor-expense-tracking",
+              "slug": "poor-expense-tracking",
+              "title": "Poor expense tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "finance-and-accounting--taxation-and-gst",
+          "slug": "taxation-and-gst",
+          "name": "Taxation & GST",
+          "problems": [
+            {
+              "id": "finance-and-accounting--taxation-and-gst--gst-filing-difficulties",
+              "slug": "gst-filing-difficulties",
+              "title": "GST filing difficulties",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--taxation-and-gst--tds-management",
+              "slug": "tds-management",
+              "title": "TDS management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "finance-and-accounting--taxation-and-gst--tax-calculation-errors",
+              "slug": "tax-calculation-errors",
+              "title": "Tax calculation errors",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "finance-and-accounting--financial-reporting",
+          "slug": "financial-reporting",
+          "name": "Financial Reporting",
+          "problems": [
+            {
+              "id": "finance-and-accounting--financial-reporting--no-profit-and-loss-visibility",
+              "slug": "no-profit-and-loss-visibility",
+              "title": "No profit and loss visibility",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--financial-reporting--no-financial-dashboard",
+              "slug": "no-financial-dashboard",
+              "title": "No financial dashboard",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "finance-and-accounting--financial-reporting--financial-reporting-delays",
+              "slug": "financial-reporting-delays",
+              "title": "Financial reporting delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "finance-and-accounting--accounts-payable",
+          "slug": "accounts-payable",
+          "name": "Accounts Payable",
+          "problems": [
+            {
+              "id": "finance-and-accounting--accounts-payable--delayed-vendor-payments",
+              "slug": "delayed-vendor-payments",
+              "title": "Delayed vendor payments",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "finance-and-accounting--accounts-receivable",
+          "slug": "accounts-receivable",
+          "name": "Accounts Receivable",
+          "problems": [
+            {
+              "id": "finance-and-accounting--accounts-receivable--outstanding-customer-payments",
+              "slug": "outstanding-customer-payments",
+              "title": "Outstanding customer payments",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "finance-and-accounting--financial-planning",
+          "slug": "financial-planning",
+          "name": "Financial Planning",
+          "problems": [
+            {
+              "id": "finance-and-accounting--financial-planning--poor-financial-forecasting",
+              "slug": "poor-financial-forecasting",
+              "title": "Poor financial forecasting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "finance-and-accounting--financial-planning--unclear-business-profitability",
+              "slug": "unclear-business-profitability",
+              "title": "Unclear business profitability",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 9
+        },
+        {
+          "id": "finance-and-accounting--fundraising-and-investment",
+          "slug": "fundraising-and-investment",
+          "name": "Fundraising & Investment",
+          "problems": [
+            {
+              "id": "finance-and-accounting--fundraising-and-investment--fundraising-documentation-issues",
+              "slug": "fundraising-documentation-issues",
+              "title": "Fundraising documentation issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 10
+        }
+      ],
+      "position": 3
+    },
+    {
+      "id": "technology-and-development",
+      "name": "Technology & Development",
+      "icon": "code-xml",
+      "subcategories": [
+        {
+          "id": "technology-and-development--website-development",
+          "slug": "website-development",
+          "name": "Website Development",
+          "problems": [
+            {
+              "id": "technology-and-development--website-development--no-business-website",
+              "slug": "no-business-website",
+              "title": "No business website",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "technology-and-development--website-development--outdated-website",
+              "slug": "outdated-website",
+              "title": "Outdated website",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "technology-and-development--website-development--poor-website-ui-ux",
+              "slug": "poor-website-ui-ux",
+              "title": "Poor website UI/UX",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "technology-and-development--website-development--slow-website-loading",
+              "slug": "slow-website-loading",
+              "title": "Slow website loading",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "technology-and-development--website-development--website-errors",
+              "slug": "website-errors",
+              "title": "Website errors",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "technology-and-development--web-application-development",
+          "slug": "web-application-development",
+          "name": "Web Application Development",
+          "problems": [],
+          "position": 2
+        },
+        {
+          "id": "technology-and-development--mobile-application-development",
+          "slug": "mobile-application-development",
+          "name": "Mobile Application Development",
+          "problems": [
+            {
+              "id": "technology-and-development--mobile-application-development--no-mobile-application",
+              "slug": "no-mobile-application",
+              "title": "No mobile application",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "technology-and-development--custom-software-development",
+          "slug": "custom-software-development",
+          "name": "Custom Software Development",
+          "problems": [
+            {
+              "id": "technology-and-development--custom-software-development--custom-software-required",
+              "slug": "custom-software-required",
+              "title": "Custom software required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "technology-and-development--custom-software-development--business-portal-required",
+              "slug": "business-portal-required",
+              "title": "Business portal required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "technology-and-development--custom-software-development--client-portal-required",
+              "slug": "client-portal-required",
+              "title": "Client portal required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "technology-and-development--custom-software-development--employee-portal-required",
+              "slug": "employee-portal-required",
+              "title": "Employee portal required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "technology-and-development--erp-and-crm-development",
+          "slug": "erp-and-crm-development",
+          "name": "ERP & CRM Development",
+          "problems": [
+            {
+              "id": "technology-and-development--erp-and-crm-development--crm-implementation-required",
+              "slug": "crm-implementation-required",
+              "title": "CRM implementation required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "technology-and-development--erp-and-crm-development--erp-implementation-required",
+              "slug": "erp-implementation-required",
+              "title": "ERP implementation required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "technology-and-development--erp-and-crm-development--hrms-implementation-required",
+              "slug": "hrms-implementation-required",
+              "title": "HRMS implementation required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "technology-and-development--erp-and-crm-development--inventory-software-required",
+              "slug": "inventory-software-required",
+              "title": "Inventory software required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "technology-and-development--api-integration",
+          "slug": "api-integration",
+          "name": "API Integration",
+          "problems": [
+            {
+              "id": "technology-and-development--api-integration--api-integration-problems",
+              "slug": "api-integration-problems",
+              "title": "API integration problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "technology-and-development--database-management",
+          "slug": "database-management",
+          "name": "Database Management",
+          "problems": [
+            {
+              "id": "technology-and-development--database-management--database-performance-issues",
+              "slug": "database-performance-issues",
+              "title": "Database performance issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "technology-and-development--cloud-infrastructure",
+          "slug": "cloud-infrastructure",
+          "name": "Cloud Infrastructure",
+          "problems": [
+            {
+              "id": "technology-and-development--cloud-infrastructure--server-downtime",
+              "slug": "server-downtime",
+              "title": "Server downtime",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "technology-and-development--cloud-infrastructure--hosting-problems",
+              "slug": "hosting-problems",
+              "title": "Hosting problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "technology-and-development--cloud-infrastructure--poor-application-scalability",
+              "slug": "poor-application-scalability",
+              "title": "Poor application scalability",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "technology-and-development--it-support",
+          "slug": "it-support",
+          "name": "IT Support",
+          "problems": [
+            {
+              "id": "technology-and-development--it-support--it-infrastructure-problems",
+              "slug": "it-infrastructure-problems",
+              "title": "IT infrastructure problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        },
+        {
+          "id": "technology-and-development--software-maintenance",
+          "slug": "software-maintenance",
+          "name": "Software Maintenance",
+          "problems": [
+            {
+              "id": "technology-and-development--software-maintenance--software-bugs",
+              "slug": "software-bugs",
+              "title": "Software bugs",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "technology-and-development--software-maintenance--legacy-software-migration",
+              "slug": "legacy-software-migration",
+              "title": "Legacy software migration",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 10
+        }
+      ],
+      "position": 4
+    },
+    {
+      "id": "management-and-business-strategy",
+      "name": "Management & Business Strategy",
+      "icon": "target",
+      "subcategories": [
+        {
+          "id": "management-and-business-strategy--business-planning",
+          "slug": "business-planning",
+          "name": "Business Planning",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--business-planning--unclear-business-model",
+              "slug": "unclear-business-model",
+              "title": "Unclear business model",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "management-and-business-strategy--business-planning--no-growth-roadmap",
+              "slug": "no-growth-roadmap",
+              "title": "No growth roadmap",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "management-and-business-strategy--business-planning--lack-of-business-planning",
+              "slug": "lack-of-business-planning",
+              "title": "Lack of business planning",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "management-and-business-strategy--strategic-management",
+          "slug": "strategic-management",
+          "name": "Strategic Management",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--strategic-management--no-clear-business-strategy",
+              "slug": "no-clear-business-strategy",
+              "title": "No clear business strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "management-and-business-strategy--strategic-management--poor-decision-making",
+              "slug": "poor-decision-making",
+              "title": "Poor decision-making",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "management-and-business-strategy--business-expansion",
+          "slug": "business-expansion",
+          "name": "Business Expansion",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--business-expansion--business-expansion-difficulties",
+              "slug": "business-expansion-difficulties",
+              "title": "Business expansion difficulties",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "management-and-business-strategy--business-expansion--poor-business-scalability",
+              "slug": "poor-business-scalability",
+              "title": "Poor business scalability",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "management-and-business-strategy--performance-management",
+          "slug": "performance-management",
+          "name": "Performance Management",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--performance-management--low-business-profitability",
+              "slug": "low-business-profitability",
+              "title": "Low business profitability",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "management-and-business-strategy--performance-management--no-performance-tracking",
+              "slug": "no-performance-tracking",
+              "title": "No performance tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "management-and-business-strategy--performance-management--poor-management-visibility",
+              "slug": "poor-management-visibility",
+              "title": "Poor management visibility",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "management-and-business-strategy--project-management",
+          "slug": "project-management",
+          "name": "Project Management",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--project-management--project-delays",
+              "slug": "project-delays",
+              "title": "Project delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "management-and-business-strategy--resource-management",
+          "slug": "resource-management",
+          "name": "Resource Management",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--resource-management--poor-department-coordination",
+              "slug": "poor-department-coordination",
+              "title": "Poor department coordination",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "management-and-business-strategy--resource-management--resource-allocation-problems",
+              "slug": "resource-allocation-problems",
+              "title": "Resource allocation problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "management-and-business-strategy--resource-management--unclear-responsibilities",
+              "slug": "unclear-responsibilities",
+              "title": "Unclear responsibilities",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "management-and-business-strategy--business-restructuring",
+          "slug": "business-restructuring",
+          "name": "Business Restructuring",
+          "problems": [],
+          "position": 7
+        },
+        {
+          "id": "management-and-business-strategy--startup-management",
+          "slug": "startup-management",
+          "name": "Startup Management",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--startup-management--startup-validation-issues",
+              "slug": "startup-validation-issues",
+              "title": "Startup validation issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "management-and-business-strategy--startup-management--investor-presentation-requirements",
+              "slug": "investor-presentation-requirements",
+              "title": "Investor presentation requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "management-and-business-strategy--startup-management--fundraising-preparation",
+              "slug": "fundraising-preparation",
+              "title": "Fundraising preparation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "management-and-business-strategy--franchise-management",
+          "slug": "franchise-management",
+          "name": "Franchise Management",
+          "problems": [
+            {
+              "id": "management-and-business-strategy--franchise-management--franchise-management-problems",
+              "slug": "franchise-management-problems",
+              "title": "Franchise management problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 5
+    },
+    {
+      "id": "human-resources-and-talent",
+      "name": "Human Resources & Talent",
+      "icon": "users-round",
+      "subcategories": [
+        {
+          "id": "human-resources-and-talent--recruitment-and-hiring",
+          "slug": "recruitment-and-hiring",
+          "name": "Recruitment & Hiring",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--recruitment-and-hiring--difficulty-finding-qualified-candidates",
+              "slug": "difficulty-finding-qualified-candidates",
+              "title": "Difficulty finding qualified candidates",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "human-resources-and-talent--recruitment-and-hiring--high-recruitment-costs",
+              "slug": "high-recruitment-costs",
+              "title": "High recruitment costs",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "human-resources-and-talent--recruitment-and-hiring--slow-hiring-process",
+              "slug": "slow-hiring-process",
+              "title": "Slow hiring process",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "human-resources-and-talent--recruitment-and-hiring--resume-screening-problems",
+              "slug": "resume-screening-problems",
+              "title": "Resume screening problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "human-resources-and-talent--recruitment-and-hiring--interview-scheduling-problems",
+              "slug": "interview-scheduling-problems",
+              "title": "Interview scheduling problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "human-resources-and-talent--employee-onboarding",
+          "slug": "employee-onboarding",
+          "name": "Employee Onboarding",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--employee-onboarding--employee-onboarding-delays",
+              "slug": "employee-onboarding-delays",
+              "title": "Employee onboarding delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "human-resources-and-talent--employee-management",
+          "slug": "employee-management",
+          "name": "Employee Management",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--employee-management--workforce-planning-issues",
+              "slug": "workforce-planning-issues",
+              "title": "Workforce planning issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "human-resources-and-talent--payroll-and-compensation",
+          "slug": "payroll-and-compensation",
+          "name": "Payroll & Compensation",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--payroll-and-compensation--payroll-calculation-errors",
+              "slug": "payroll-calculation-errors",
+              "title": "Payroll calculation errors",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "human-resources-and-talent--payroll-and-compensation--salary-management-problems",
+              "slug": "salary-management-problems",
+              "title": "Salary management problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "human-resources-and-talent--attendance-and-leave",
+          "slug": "attendance-and-leave",
+          "name": "Attendance & Leave",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--attendance-and-leave--employee-attendance-tracking",
+              "slug": "employee-attendance-tracking",
+              "title": "Employee attendance tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "human-resources-and-talent--attendance-and-leave--leave-management-problems",
+              "slug": "leave-management-problems",
+              "title": "Leave management problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "human-resources-and-talent--employee-performance",
+          "slug": "employee-performance",
+          "name": "Employee Performance",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--employee-performance--employee-performance-tracking",
+              "slug": "employee-performance-tracking",
+              "title": "Employee performance tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "human-resources-and-talent--training-and-development",
+          "slug": "training-and-development",
+          "name": "Training & Development",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--training-and-development--skill-gaps",
+              "slug": "skill-gaps",
+              "title": "Skill gaps",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "human-resources-and-talent--training-and-development--training-management-problems",
+              "slug": "training-management-problems",
+              "title": "Training management problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "human-resources-and-talent--hr-compliance",
+          "slug": "hr-compliance",
+          "name": "HR Compliance",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--hr-compliance--employee-record-management",
+              "slug": "employee-record-management",
+              "title": "Employee record management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "human-resources-and-talent--hr-compliance--hr-documentation-problems",
+              "slug": "hr-documentation-problems",
+              "title": "HR documentation problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "human-resources-and-talent--employee-engagement",
+          "slug": "employee-engagement",
+          "name": "Employee Engagement",
+          "problems": [
+            {
+              "id": "human-resources-and-talent--employee-engagement--high-employee-turnover",
+              "slug": "high-employee-turnover",
+              "title": "High employee turnover",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "human-resources-and-talent--employee-engagement--low-employee-engagement",
+              "slug": "low-employee-engagement",
+              "title": "Low employee engagement",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "human-resources-and-talent--employee-engagement--poor-internal-communication",
+              "slug": "poor-internal-communication",
+              "title": "Poor internal communication",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 6
+    },
+    {
+      "id": "operations-and-process-management",
+      "name": "Operations & Process Management",
+      "icon": "workflow",
+      "subcategories": [
+        {
+          "id": "operations-and-process-management--workflow-management",
+          "slug": "workflow-management",
+          "name": "Workflow Management",
+          "problems": [
+            {
+              "id": "operations-and-process-management--workflow-management--inefficient-workflows",
+              "slug": "inefficient-workflows",
+              "title": "Inefficient workflows",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "operations-and-process-management--workflow-management--process-duplication",
+              "slug": "process-duplication",
+              "title": "Process duplication",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "operations-and-process-management--workflow-management--no-workflow-tracking",
+              "slug": "no-workflow-tracking",
+              "title": "No workflow tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "operations-and-process-management--workflow-management--department-coordination-problems",
+              "slug": "department-coordination-problems",
+              "title": "Department coordination problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "operations-and-process-management--process-automation",
+          "slug": "process-automation",
+          "name": "Process Automation",
+          "problems": [
+            {
+              "id": "operations-and-process-management--process-automation--manual-repetitive-work",
+              "slug": "manual-repetitive-work",
+              "title": "Manual repetitive work",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "operations-and-process-management--process-automation--multiple-manual-reporting-processes",
+              "slug": "multiple-manual-reporting-processes",
+              "title": "Multiple manual reporting processes",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "operations-and-process-management--sop-and-documentation",
+          "slug": "sop-and-documentation",
+          "name": "SOP & Documentation",
+          "problems": [
+            {
+              "id": "operations-and-process-management--sop-and-documentation--no-standard-operating-procedures",
+              "slug": "no-standard-operating-procedures",
+              "title": "No standard operating procedures",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "operations-and-process-management--sop-and-documentation--lack-of-process-documentation",
+              "slug": "lack-of-process-documentation",
+              "title": "Lack of process documentation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "operations-and-process-management--quality-control",
+          "slug": "quality-control",
+          "name": "Quality Control",
+          "problems": [
+            {
+              "id": "operations-and-process-management--quality-control--poor-quality-control",
+              "slug": "poor-quality-control",
+              "title": "Poor quality control",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "operations-and-process-management--daily-operations",
+          "slug": "daily-operations",
+          "name": "Daily Operations",
+          "problems": [
+            {
+              "id": "operations-and-process-management--daily-operations--operational-delays",
+              "slug": "operational-delays",
+              "title": "Operational delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "operations-and-process-management--daily-operations--approval-delays",
+              "slug": "approval-delays",
+              "title": "Approval delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "operations-and-process-management--daily-operations--inconsistent-service-delivery",
+              "slug": "inconsistent-service-delivery",
+              "title": "Inconsistent service delivery",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "operations-and-process-management--productivity-management",
+          "slug": "productivity-management",
+          "name": "Productivity Management",
+          "problems": [
+            {
+              "id": "operations-and-process-management--productivity-management--poor-task-allocation",
+              "slug": "poor-task-allocation",
+              "title": "Poor task allocation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "operations-and-process-management--productivity-management--low-employee-productivity",
+              "slug": "low-employee-productivity",
+              "title": "Low employee productivity",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "operations-and-process-management--resource-utilization",
+          "slug": "resource-utilization",
+          "name": "Resource Utilization",
+          "problems": [
+            {
+              "id": "operations-and-process-management--resource-utilization--poor-resource-utilization",
+              "slug": "poor-resource-utilization",
+              "title": "Poor resource utilization",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "operations-and-process-management--facility-management",
+          "slug": "facility-management",
+          "name": "Facility Management",
+          "problems": [],
+          "position": 8
+        },
+        {
+          "id": "operations-and-process-management--operational-planning",
+          "slug": "operational-planning",
+          "name": "Operational Planning",
+          "problems": [
+            {
+              "id": "operations-and-process-management--operational-planning--high-operational-costs",
+              "slug": "high-operational-costs",
+              "title": "High operational costs",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "operations-and-process-management--operational-planning--no-operational-dashboard",
+              "slug": "no-operational-dashboard",
+              "title": "No operational dashboard",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "operations-and-process-management--operational-planning--poor-operational-scalability",
+              "slug": "poor-operational-scalability",
+              "title": "Poor operational scalability",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 7
+    },
+    {
+      "id": "customer-experience-and-support",
+      "name": "Customer Experience & Support",
+      "icon": "headset",
+      "subcategories": [
+        {
+          "id": "customer-experience-and-support--customer-service",
+          "slug": "customer-service",
+          "name": "Customer Service",
+          "problems": [
+            {
+              "id": "customer-experience-and-support--customer-service--slow-customer-response",
+              "slug": "slow-customer-response",
+              "title": "Slow customer response",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "customer-experience-and-support--customer-service--unanswered-customer-queries",
+              "slug": "unanswered-customer-queries",
+              "title": "Unanswered customer queries",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "customer-experience-and-support--customer-service--poor-after-sales-service",
+              "slug": "poor-after-sales-service",
+              "title": "Poor after-sales service",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "customer-experience-and-support--customer-relationship-management",
+          "slug": "customer-relationship-management",
+          "name": "Customer Relationship Management",
+          "problems": [
+            {
+              "id": "customer-experience-and-support--customer-relationship-management--no-centralized-customer-database",
+              "slug": "no-centralized-customer-database",
+              "title": "No centralized customer database",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "customer-experience-and-support--customer-relationship-management--no-customer-history-tracking",
+              "slug": "no-customer-history-tracking",
+              "title": "No customer history tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "customer-experience-and-support--complaint-management",
+          "slug": "complaint-management",
+          "name": "Complaint Management",
+          "problems": [
+            {
+              "id": "customer-experience-and-support--complaint-management--high-customer-complaints",
+              "slug": "high-customer-complaints",
+              "title": "High customer complaints",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "customer-experience-and-support--complaint-management--poor-complaint-resolution",
+              "slug": "poor-complaint-resolution",
+              "title": "Poor complaint resolution",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "customer-experience-and-support--customer-retention",
+          "slug": "customer-retention",
+          "name": "Customer Retention",
+          "problems": [
+            {
+              "id": "customer-experience-and-support--customer-retention--high-customer-churn",
+              "slug": "high-customer-churn",
+              "title": "High customer churn",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "customer-experience-and-support--customer-retention--low-customer-retention",
+              "slug": "low-customer-retention",
+              "title": "Low customer retention",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "customer-experience-and-support--customer-retention--no-customer-loyalty-program",
+              "slug": "no-customer-loyalty-program",
+              "title": "No customer loyalty program",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "customer-experience-and-support--helpdesk-and-ticketing",
+          "slug": "helpdesk-and-ticketing",
+          "name": "Helpdesk & Ticketing",
+          "problems": [
+            {
+              "id": "customer-experience-and-support--helpdesk-and-ticketing--no-customer-support-system",
+              "slug": "no-customer-support-system",
+              "title": "No customer support system",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "customer-experience-and-support--helpdesk-and-ticketing--support-team-overloaded",
+              "slug": "support-team-overloaded",
+              "title": "Support team overloaded",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "customer-experience-and-support--helpdesk-and-ticketing--no-automated-customer-support",
+              "slug": "no-automated-customer-support",
+              "title": "No automated customer support",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "customer-experience-and-support--customer-feedback",
+          "slug": "customer-feedback",
+          "name": "Customer Feedback",
+          "problems": [
+            {
+              "id": "customer-experience-and-support--customer-feedback--poor-customer-satisfaction",
+              "slug": "poor-customer-satisfaction",
+              "title": "Poor customer satisfaction",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "customer-experience-and-support--customer-feedback--no-feedback-collection-system",
+              "slug": "no-feedback-collection-system",
+              "title": "No feedback collection system",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "customer-experience-and-support--customer-communication",
+          "slug": "customer-communication",
+          "name": "Customer Communication",
+          "problems": [],
+          "position": 7
+        },
+        {
+          "id": "customer-experience-and-support--customer-analytics",
+          "slug": "customer-analytics",
+          "name": "Customer Analytics",
+          "problems": [],
+          "position": 8
+        }
+      ],
+      "position": 8
+    },
+    {
+      "id": "ai-and-business-automation",
+      "name": "AI & Business Automation",
+      "icon": "bot",
+      "subcategories": [
+        {
+          "id": "ai-and-business-automation--ai-implementation",
+          "slug": "ai-implementation",
+          "name": "AI Implementation",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--ai-implementation--no-ai-implementation-strategy",
+              "slug": "no-ai-implementation-strategy",
+              "title": "No AI implementation strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "ai-and-business-automation--ai-agents",
+          "slug": "ai-agents",
+          "name": "AI Agents",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--ai-agents--manual-appointment-booking",
+              "slug": "manual-appointment-booking",
+              "title": "Manual appointment booking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "ai-and-business-automation--ai-agents--manual-email-processing",
+              "slug": "manual-email-processing",
+              "title": "Manual email processing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "ai-and-business-automation--ai-agents--no-internal-ai-assistant",
+              "slug": "no-internal-ai-assistant",
+              "title": "No internal AI assistant",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "ai-and-business-automation--voice-ai",
+          "slug": "voice-ai",
+          "name": "Voice AI",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--voice-ai--no-ai-receptionist",
+              "slug": "no-ai-receptionist",
+              "title": "No AI receptionist",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "ai-and-business-automation--voice-ai--no-voice-calling-automation",
+              "slug": "no-voice-calling-automation",
+              "title": "No voice calling automation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "ai-and-business-automation--workflow-automation",
+          "slug": "workflow-automation",
+          "name": "Workflow Automation",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--workflow-automation--manual-data-entry",
+              "slug": "manual-data-entry",
+              "title": "Manual data entry",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "ai-and-business-automation--workflow-automation--repetitive-administrative-work",
+              "slug": "repetitive-administrative-work",
+              "title": "Repetitive administrative work",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "ai-and-business-automation--workflow-automation--no-automated-lead-management",
+              "slug": "no-automated-lead-management",
+              "title": "No automated lead management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "ai-and-business-automation--workflow-automation--no-automated-follow-ups",
+              "slug": "no-automated-follow-ups",
+              "title": "No automated follow-ups",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "ai-and-business-automation--workflow-automation--disconnected-automation-systems",
+              "slug": "disconnected-automation-systems",
+              "title": "Disconnected automation systems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "ai-and-business-automation--ai-customer-support",
+          "slug": "ai-customer-support",
+          "name": "AI Customer Support",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--ai-customer-support--no-ai-customer-support",
+              "slug": "no-ai-customer-support",
+              "title": "No AI customer support",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "ai-and-business-automation--ai-business-analytics",
+          "slug": "ai-business-analytics",
+          "name": "AI Business Analytics",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--ai-business-analytics--manual-report-generation",
+              "slug": "manual-report-generation",
+              "title": "Manual report generation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "ai-and-business-automation--ai-business-analytics--no-ai-powered-business-insights",
+              "slug": "no-ai-powered-business-insights",
+              "title": "No AI-powered business insights",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "ai-and-business-automation--document-automation",
+          "slug": "document-automation",
+          "name": "Document Automation",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--document-automation--poor-document-processing",
+              "slug": "poor-document-processing",
+              "title": "Poor document processing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "ai-and-business-automation--ai-content-generation",
+          "slug": "ai-content-generation",
+          "name": "AI Content Generation",
+          "problems": [],
+          "position": 8
+        },
+        {
+          "id": "ai-and-business-automation--intelligent-business-systems",
+          "slug": "intelligent-business-systems",
+          "name": "Intelligent Business Systems",
+          "problems": [
+            {
+              "id": "ai-and-business-automation--intelligent-business-systems--no-company-knowledge-base",
+              "slug": "no-company-knowledge-base",
+              "title": "No company knowledge base",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 9
+    },
+    {
+      "id": "cybersecurity-and-information-security",
+      "name": "Cybersecurity & Information Security",
+      "icon": "shield-check",
+      "subcategories": [
+        {
+          "id": "cybersecurity-and-information-security--security-audits",
+          "slug": "security-audits",
+          "name": "Security Audits",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--security-audits--no-security-assessment",
+              "slug": "no-security-assessment",
+              "title": "No security assessment",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "cybersecurity-and-information-security--vulnerability-assessment",
+          "slug": "vulnerability-assessment",
+          "name": "Vulnerability Assessment",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--vulnerability-assessment--website-security-vulnerabilities",
+              "slug": "website-security-vulnerabilities",
+              "title": "Website security vulnerabilities",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "cybersecurity-and-information-security--penetration-testing",
+          "slug": "penetration-testing",
+          "name": "Penetration Testing",
+          "problems": [],
+          "position": 3
+        },
+        {
+          "id": "cybersecurity-and-information-security--network-security",
+          "slug": "network-security",
+          "name": "Network Security",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--network-security--unsecured-network",
+              "slug": "unsecured-network",
+              "title": "Unsecured network",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "cybersecurity-and-information-security--cloud-security",
+          "slug": "cloud-security",
+          "name": "Cloud Security",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--cloud-security--cloud-security-misconfiguration",
+              "slug": "cloud-security-misconfiguration",
+              "title": "Cloud security misconfiguration",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "cybersecurity-and-information-security--application-security",
+          "slug": "application-security",
+          "name": "Application Security",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--application-security--application-security-issues",
+              "slug": "application-security-issues",
+              "title": "Application security issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "cybersecurity-and-information-security--data-protection",
+          "slug": "data-protection",
+          "name": "Data Protection",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--data-protection--data-leakage-risks",
+              "slug": "data-leakage-risks",
+              "title": "Data leakage risks",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "cybersecurity-and-information-security--data-protection--no-backup-strategy",
+              "slug": "no-backup-strategy",
+              "title": "No backup strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "cybersecurity-and-information-security--identity-and-access-management",
+          "slug": "identity-and-access-management",
+          "name": "Identity & Access Management",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--identity-and-access-management--weak-authentication",
+              "slug": "weak-authentication",
+              "title": "Weak authentication",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "cybersecurity-and-information-security--identity-and-access-management--unauthorized-system-access",
+              "slug": "unauthorized-system-access",
+              "title": "Unauthorized system access",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "cybersecurity-and-information-security--identity-and-access-management--poor-access-control",
+              "slug": "poor-access-control",
+              "title": "Poor access control",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "cybersecurity-and-information-security--security-monitoring",
+          "slug": "security-monitoring",
+          "name": "Security Monitoring",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--security-monitoring--no-incident-response-plan",
+              "slug": "no-incident-response-plan",
+              "title": "No incident response plan",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "cybersecurity-and-information-security--security-monitoring--malware-protection-gaps",
+              "slug": "malware-protection-gaps",
+              "title": "Malware protection gaps",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "cybersecurity-and-information-security--security-monitoring--no-security-monitoring",
+              "slug": "no-security-monitoring",
+              "title": "No security monitoring",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 9
+        },
+        {
+          "id": "cybersecurity-and-information-security--compliance-and-governance",
+          "slug": "compliance-and-governance",
+          "name": "Compliance & Governance",
+          "problems": [
+            {
+              "id": "cybersecurity-and-information-security--compliance-and-governance--employee-security-awareness-gaps",
+              "slug": "employee-security-awareness-gaps",
+              "title": "Employee security awareness gaps",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "cybersecurity-and-information-security--compliance-and-governance--missing-security-policies",
+              "slug": "missing-security-policies",
+              "title": "Missing security policies",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "cybersecurity-and-information-security--compliance-and-governance--compliance-readiness-problems",
+              "slug": "compliance-readiness-problems",
+              "title": "Compliance readiness problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 10
+        }
+      ],
+      "position": 10
+    },
+    {
+      "id": "product-development-and-innovation",
+      "name": "Product Development & Innovation",
+      "icon": "lightbulb",
+      "subcategories": [
+        {
+          "id": "product-development-and-innovation--product-research",
+          "slug": "product-research",
+          "name": "Product Research",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--product-research--product-idea-validation-required",
+              "slug": "product-idea-validation-required",
+              "title": "Product idea validation required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "product-development-and-innovation--product-research--unclear-customer-requirements",
+              "slug": "unclear-customer-requirements",
+              "title": "Unclear customer requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "product-development-and-innovation--product-research--product-market-fit-uncertainty",
+              "slug": "product-market-fit-uncertainty",
+              "title": "Product-market fit uncertainty",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "product-development-and-innovation--product-research--product-development-delays",
+              "slug": "product-development-delays",
+              "title": "Product development delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "product-development-and-innovation--product-strategy",
+          "slug": "product-strategy",
+          "name": "Product Strategy",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--product-strategy--no-product-development-strategy",
+              "slug": "no-product-development-strategy",
+              "title": "No product development strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "product-development-and-innovation--product-strategy--poor-product-differentiation",
+              "slug": "poor-product-differentiation",
+              "title": "Poor product differentiation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "product-development-and-innovation--product-strategy--no-product-roadmap",
+              "slug": "no-product-roadmap",
+              "title": "No product roadmap",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "product-development-and-innovation--mvp-development",
+          "slug": "mvp-development",
+          "name": "MVP Development",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--mvp-development--no-mvp",
+              "slug": "no-mvp",
+              "title": "No MVP",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "product-development-and-innovation--product-design",
+          "slug": "product-design",
+          "name": "Product Design",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--product-design--ui-ux-problems",
+              "slug": "ui-ux-problems",
+              "title": "UI/UX problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "product-development-and-innovation--prototyping",
+          "slug": "prototyping",
+          "name": "Prototyping",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--prototyping--prototype-development-required",
+              "slug": "prototype-development-required",
+              "title": "Prototype development required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "product-development-and-innovation--product-testing",
+          "slug": "product-testing",
+          "name": "Product Testing",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--product-testing--product-testing-required",
+              "slug": "product-testing-required",
+              "title": "Product testing required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "product-development-and-innovation--product-launch",
+          "slug": "product-launch",
+          "name": "Product Launch",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--product-launch--product-launch-strategy-missing",
+              "slug": "product-launch-strategy-missing",
+              "title": "Product launch strategy missing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "product-development-and-innovation--research-and-development",
+          "slug": "research-and-development",
+          "name": "Research & Development",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--research-and-development--high-product-development-cost",
+              "slug": "high-product-development-cost",
+              "title": "High product development cost",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "product-development-and-innovation--research-and-development--innovation-strategy-missing",
+              "slug": "innovation-strategy-missing",
+              "title": "Innovation strategy missing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "product-development-and-innovation--product-analytics",
+          "slug": "product-analytics",
+          "name": "Product Analytics",
+          "problems": [
+            {
+              "id": "product-development-and-innovation--product-analytics--poor-product-performance-tracking",
+              "slug": "poor-product-performance-tracking",
+              "title": "Poor product performance tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 11
+    },
+    {
+      "id": "procurement-inventory-and-supply-chain",
+      "name": "Procurement, Inventory & Supply Chain",
+      "icon": "truck",
+      "subcategories": [
+        {
+          "id": "procurement-inventory-and-supply-chain--procurement-management",
+          "slug": "procurement-management",
+          "name": "Procurement Management",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--procurement-management--high-procurement-costs",
+              "slug": "high-procurement-costs",
+              "title": "High procurement costs",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--procurement-management--purchase-approval-delays",
+              "slug": "purchase-approval-delays",
+              "title": "Purchase approval delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--vendor-management",
+          "slug": "vendor-management",
+          "name": "Vendor Management",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--vendor-management--unreliable-suppliers",
+              "slug": "unreliable-suppliers",
+              "title": "Unreliable suppliers",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--vendor-management--vendor-verification-problems",
+              "slug": "vendor-verification-problems",
+              "title": "Vendor verification problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--vendor-management--poor-vendor-coordination",
+              "slug": "poor-vendor-coordination",
+              "title": "Poor vendor coordination",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--inventory-management",
+          "slug": "inventory-management",
+          "name": "Inventory Management",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--inventory-management--stock-mismatch",
+              "slug": "stock-mismatch",
+              "title": "Stock mismatch",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--inventory-management--overstocking",
+              "slug": "overstocking",
+              "title": "Overstocking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--inventory-management--understocking",
+              "slug": "understocking",
+              "title": "Understocking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--inventory-management--expired-inventory",
+              "slug": "expired-inventory",
+              "title": "Expired inventory",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--inventory-management--no-real-time-inventory-tracking",
+              "slug": "no-real-time-inventory-tracking",
+              "title": "No real-time inventory tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--inventory-management--poor-stock-replenishment",
+              "slug": "poor-stock-replenishment",
+              "title": "Poor stock replenishment",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--warehouse-management",
+          "slug": "warehouse-management",
+          "name": "Warehouse Management",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--warehouse-management--warehouse-inefficiency",
+              "slug": "warehouse-inefficiency",
+              "title": "Warehouse inefficiency",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--logistics",
+          "slug": "logistics",
+          "name": "Logistics",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--logistics--delivery-delays",
+              "slug": "delivery-delays",
+              "title": "Delivery delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--logistics--high-transportation-costs",
+              "slug": "high-transportation-costs",
+              "title": "High transportation costs",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--transportation",
+          "slug": "transportation",
+          "name": "Transportation",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--transportation--poor-fleet-management",
+              "slug": "poor-fleet-management",
+              "title": "Poor fleet management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--distribution-management",
+          "slug": "distribution-management",
+          "name": "Distribution Management",
+          "problems": [],
+          "position": 7
+        },
+        {
+          "id": "procurement-inventory-and-supply-chain--supply-chain-analytics",
+          "slug": "supply-chain-analytics",
+          "name": "Supply Chain Analytics",
+          "problems": [
+            {
+              "id": "procurement-inventory-and-supply-chain--supply-chain-analytics--no-supply-chain-visibility",
+              "slug": "no-supply-chain-visibility",
+              "title": "No supply chain visibility",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "procurement-inventory-and-supply-chain--supply-chain-analytics--demand-forecasting-problems",
+              "slug": "demand-forecasting-problems",
+              "title": "Demand forecasting problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 8
+        }
+      ],
+      "position": 12
+    },
+    {
+      "id": "legal-compliance-and-governance",
+      "name": "Legal, Compliance & Governance",
+      "icon": "scale",
+      "subcategories": [
+        {
+          "id": "legal-compliance-and-governance--business-registration",
+          "slug": "business-registration",
+          "name": "Business Registration",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--business-registration--company-registration-requirements",
+              "slug": "company-registration-requirements",
+              "title": "Company registration requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "legal-compliance-and-governance--corporate-compliance",
+          "slug": "corporate-compliance",
+          "name": "Corporate Compliance",
+          "problems": [],
+          "position": 2
+        },
+        {
+          "id": "legal-compliance-and-governance--contract-management",
+          "slug": "contract-management",
+          "name": "Contract Management",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--contract-management--contract-management-problems",
+              "slug": "contract-management-problems",
+              "title": "Contract management problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "legal-compliance-and-governance--contract-management--employment-agreement-requirements",
+              "slug": "employment-agreement-requirements",
+              "title": "Employment agreement requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "legal-compliance-and-governance--contract-management--vendor-agreement-requirements",
+              "slug": "vendor-agreement-requirements",
+              "title": "Vendor agreement requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "legal-compliance-and-governance--contract-management--nda-documentation",
+              "slug": "nda-documentation",
+              "title": "NDA documentation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "legal-compliance-and-governance--intellectual-property",
+          "slug": "intellectual-property",
+          "name": "Intellectual Property",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--intellectual-property--trademark-registration",
+              "slug": "trademark-registration",
+              "title": "Trademark registration",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "legal-compliance-and-governance--intellectual-property--copyright-protection",
+              "slug": "copyright-protection",
+              "title": "Copyright protection",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "legal-compliance-and-governance--intellectual-property--ip-ownership-disputes",
+              "slug": "ip-ownership-disputes",
+              "title": "IP ownership disputes",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "legal-compliance-and-governance--tax-and-regulatory-compliance",
+          "slug": "tax-and-regulatory-compliance",
+          "name": "Tax & Regulatory Compliance",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--tax-and-regulatory-compliance--gst-compliance",
+              "slug": "gst-compliance",
+              "title": "GST compliance",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "legal-compliance-and-governance--tax-and-regulatory-compliance--labour-law-compliance",
+              "slug": "labour-law-compliance",
+              "title": "Labour law compliance",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "legal-compliance-and-governance--tax-and-regulatory-compliance--regulatory-filing-delays",
+              "slug": "regulatory-filing-delays",
+              "title": "Regulatory filing delays",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "legal-compliance-and-governance--legal-documentation",
+          "slug": "legal-documentation",
+          "name": "Legal Documentation",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--legal-documentation--missing-legal-documentation",
+              "slug": "missing-legal-documentation",
+              "title": "Missing legal documentation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "legal-compliance-and-governance--legal-documentation--missing-internal-policies",
+              "slug": "missing-internal-policies",
+              "title": "Missing internal policies",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "legal-compliance-and-governance--data-privacy",
+          "slug": "data-privacy",
+          "name": "Data Privacy",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--data-privacy--data-privacy-compliance",
+              "slug": "data-privacy-compliance",
+              "title": "Data privacy compliance",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "legal-compliance-and-governance--risk-governance",
+          "slug": "risk-governance",
+          "name": "Risk Governance",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--risk-governance--corporate-governance-gaps",
+              "slug": "corporate-governance-gaps",
+              "title": "Corporate governance gaps",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "legal-compliance-and-governance--audit-management",
+          "slug": "audit-management",
+          "name": "Audit Management",
+          "problems": [
+            {
+              "id": "legal-compliance-and-governance--audit-management--audit-readiness-problems",
+              "slug": "audit-readiness-problems",
+              "title": "Audit readiness problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 13
+    },
+    {
+      "id": "data-analytics-and-business-intelligence",
+      "name": "Data, Analytics & Business Intelligence",
+      "icon": "chart-no-axes-column",
+      "subcategories": [
+        {
+          "id": "data-analytics-and-business-intelligence--data-management",
+          "slug": "data-management",
+          "name": "Data Management",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--data-management--business-data-scattered",
+              "slug": "business-data-scattered",
+              "title": "Business data scattered",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--data-management--inaccurate-business-data",
+              "slug": "inaccurate-business-data",
+              "title": "Inaccurate business data",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--data-management--duplicate-records",
+              "slug": "duplicate-records",
+              "title": "Duplicate records",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--data-management--no-centralized-database",
+              "slug": "no-centralized-database",
+              "title": "No centralized database",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--business-intelligence",
+          "slug": "business-intelligence",
+          "name": "Business Intelligence",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--business-intelligence--no-business-dashboard",
+              "slug": "no-business-dashboard",
+              "title": "No business dashboard",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--data-visualization",
+          "slug": "data-visualization",
+          "name": "Data Visualization",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--data-visualization--poor-data-visualization",
+              "slug": "poor-data-visualization",
+              "title": "Poor data visualization",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--predictive-analytics",
+          "slug": "predictive-analytics",
+          "name": "Predictive Analytics",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--predictive-analytics--poor-sales-analytics",
+              "slug": "poor-sales-analytics",
+              "title": "Poor sales analytics",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--predictive-analytics--no-demand-forecasting",
+              "slug": "no-demand-forecasting",
+              "title": "No demand forecasting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--predictive-analytics--no-predictive-insights",
+              "slug": "no-predictive-insights",
+              "title": "No predictive insights",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--market-research",
+          "slug": "market-research",
+          "name": "Market Research",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--market-research--no-competitor-analysis",
+              "slug": "no-competitor-analysis",
+              "title": "No competitor analysis",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--market-research--no-market-research",
+              "slug": "no-market-research",
+              "title": "No market research",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--competitor-analysis",
+          "slug": "competitor-analysis",
+          "name": "Competitor Analysis",
+          "problems": [],
+          "position": 6
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--reporting-automation",
+          "slug": "reporting-automation",
+          "name": "Reporting Automation",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--reporting-automation--no-real-time-reporting",
+              "slug": "no-real-time-reporting",
+              "title": "No real-time reporting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--reporting-automation--no-kpi-tracking",
+              "slug": "no-kpi-tracking",
+              "title": "No KPI tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "data-analytics-and-business-intelligence--reporting-automation--manual-reporting",
+              "slug": "manual-reporting",
+              "title": "Manual reporting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--customer-analytics",
+          "slug": "customer-analytics",
+          "name": "Customer Analytics",
+          "problems": [
+            {
+              "id": "data-analytics-and-business-intelligence--customer-analytics--poor-customer-analytics",
+              "slug": "poor-customer-analytics",
+              "title": "Poor customer analytics",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "data-analytics-and-business-intelligence--financial-analytics",
+          "slug": "financial-analytics",
+          "name": "Financial Analytics",
+          "problems": [],
+          "position": 9
+        }
+      ],
+      "position": 14
+    },
+    {
+      "id": "design-content-and-creative-services",
+      "name": "Design, Content & Creative Services",
+      "icon": "palette",
+      "subcategories": [
+        {
+          "id": "design-content-and-creative-services--graphic-design",
+          "slug": "graphic-design",
+          "name": "Graphic Design",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--graphic-design--marketing-creative-requirements",
+              "slug": "marketing-creative-requirements",
+              "title": "Marketing creative requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "design-content-and-creative-services--graphic-design--social-media-design-requirements",
+              "slug": "social-media-design-requirements",
+              "title": "Social media design requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "design-content-and-creative-services--graphic-design--brochure-and-catalogue-design",
+              "slug": "brochure-and-catalogue-design",
+              "title": "Brochure and catalogue design",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "design-content-and-creative-services--brand-design",
+          "slug": "brand-design",
+          "name": "Brand Design",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--brand-design--no-professional-brand-identity",
+              "slug": "no-professional-brand-identity",
+              "title": "No professional brand identity",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "design-content-and-creative-services--brand-design--logo-design-required",
+              "slug": "logo-design-required",
+              "title": "Logo design required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "design-content-and-creative-services--brand-design--poor-visual-consistency",
+              "slug": "poor-visual-consistency",
+              "title": "Poor visual consistency",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "design-content-and-creative-services--ui-ux-design",
+          "slug": "ui-ux-design",
+          "name": "UI/UX Design",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--ui-ux-design--website-ui-design-problems",
+              "slug": "website-ui-design-problems",
+              "title": "Website UI design problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "design-content-and-creative-services--ui-ux-design--app-interface-design-problems",
+              "slug": "app-interface-design-problems",
+              "title": "App interface design problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "design-content-and-creative-services--video-production",
+          "slug": "video-production",
+          "name": "Video Production",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--video-production--promotional-video-required",
+              "slug": "promotional-video-required",
+              "title": "Promotional video required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "design-content-and-creative-services--video-production--video-editing-requirements",
+              "slug": "video-editing-requirements",
+              "title": "Video editing requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "design-content-and-creative-services--photography",
+          "slug": "photography",
+          "name": "Photography",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--photography--product-photography-required",
+              "slug": "product-photography-required",
+              "title": "Product photography required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "design-content-and-creative-services--animation",
+          "slug": "animation",
+          "name": "Animation",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--animation--animation-requirements",
+              "slug": "animation-requirements",
+              "title": "Animation requirements",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "design-content-and-creative-services--presentation-design",
+          "slug": "presentation-design",
+          "name": "Presentation Design",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--presentation-design--presentation-design-required",
+              "slug": "presentation-design-required",
+              "title": "Presentation design required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "design-content-and-creative-services--content-production",
+          "slug": "content-production",
+          "name": "Content Production",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--content-production--poor-content-production",
+              "slug": "poor-content-production",
+              "title": "Poor content production",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "design-content-and-creative-services--creative-campaigns",
+          "slug": "creative-campaigns",
+          "name": "Creative Campaigns",
+          "problems": [
+            {
+              "id": "design-content-and-creative-services--creative-campaigns--no-creative-campaign-strategy",
+              "slug": "no-creative-campaign-strategy",
+              "title": "No creative campaign strategy",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            }
+          ],
+          "position": 9
+        }
+      ],
+      "position": 15
+    },
+    {
+      "id": "industry-specific-and-specialized-solutions",
+      "name": "Industry-Specific & Specialized Solutions",
+      "icon": "factory",
+      "subcategories": [
+        {
+          "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses",
+          "slug": "retail-and-local-businesses",
+          "name": "Retail & Local Businesses",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--low-store-footfall",
+              "slug": "low-store-footfall",
+              "title": "Low store footfall",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--poor-local-visibility",
+              "slug": "poor-local-visibility",
+              "title": "Poor local visibility",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--pos-system-required",
+              "slug": "pos-system-required",
+              "title": "POS system required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--billing-automation",
+              "slug": "billing-automation",
+              "title": "Billing automation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--customer-loyalty-management",
+              "slug": "customer-loyalty-management",
+              "title": "Customer loyalty management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--store-inventory-problems",
+              "slug": "store-inventory-problems",
+              "title": "Store inventory problems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--retail-and-local-businesses--online-ordering-required",
+              "slug": "online-ordering-required",
+              "title": "Online ordering required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 1
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--education-and-edtech",
+          "slug": "education-and-edtech",
+          "name": "Education & EdTech",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--admission-management",
+              "slug": "admission-management",
+              "title": "Admission management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--student-management",
+              "slug": "student-management",
+              "title": "Student management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--fee-management",
+              "slug": "fee-management",
+              "title": "Fee management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--faculty-management",
+              "slug": "faculty-management",
+              "title": "Faculty management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--lms-required",
+              "slug": "lms-required",
+              "title": "LMS required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--online-examination",
+              "slug": "online-examination",
+              "title": "Online examination",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--ai-tutor-required",
+              "slug": "ai-tutor-required",
+              "title": "AI tutor required",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--education-and-edtech--student-performance-analytics",
+              "slug": "student-performance-analytics",
+              "title": "Student performance analytics",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 8
+            }
+          ],
+          "position": 2
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics",
+          "slug": "healthcare-and-clinics",
+          "name": "Healthcare & Clinics",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--patient-management",
+              "slug": "patient-management",
+              "title": "Patient management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--appointment-scheduling",
+              "slug": "appointment-scheduling",
+              "title": "Appointment scheduling",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--clinic-management-software",
+              "slug": "clinic-management-software",
+              "title": "Clinic management software",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--medical-inventory",
+              "slug": "medical-inventory",
+              "title": "Medical inventory",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--hospital-management-system",
+              "slug": "hospital-management-system",
+              "title": "Hospital management system",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--patient-communication",
+              "slug": "patient-communication",
+              "title": "Patient communication",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--healthcare-and-clinics--medical-documentation",
+              "slug": "medical-documentation",
+              "title": "Medical documentation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 3
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--real-estate-and-construction",
+          "slug": "real-estate-and-construction",
+          "name": "Real Estate & Construction",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--property-lead-generation",
+              "slug": "property-lead-generation",
+              "title": "Property lead generation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--property-management",
+              "slug": "property-management",
+              "title": "Property management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--site-progress-tracking",
+              "slug": "site-progress-tracking",
+              "title": "Site progress tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--contractor-management",
+              "slug": "contractor-management",
+              "title": "Contractor management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--construction-costing",
+              "slug": "construction-costing",
+              "title": "Construction costing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--property-listing-management",
+              "slug": "property-listing-management",
+              "title": "Property listing management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--real-estate-and-construction--real-estate-crm",
+              "slug": "real-estate-crm",
+              "title": "Real estate CRM",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 4
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial",
+          "slug": "manufacturing-and-industrial",
+          "name": "Manufacturing & Industrial",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--production-management",
+              "slug": "production-management",
+              "title": "Production management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--machine-downtime",
+              "slug": "machine-downtime",
+              "title": "Machine downtime",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--quality-inspection",
+              "slug": "quality-inspection",
+              "title": "Quality inspection",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--industrial-automation",
+              "slug": "industrial-automation",
+              "title": "Industrial automation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--robotics-integration",
+              "slug": "robotics-integration",
+              "title": "Robotics integration",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--iot-monitoring",
+              "slug": "iot-monitoring",
+              "title": "IoT monitoring",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--manufacturing-and-industrial--factory-management-systems",
+              "slug": "factory-management-systems",
+              "title": "Factory management systems",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 5
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants",
+          "slug": "hospitality-and-restaurants",
+          "name": "Hospitality & Restaurants",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--table-reservations",
+              "slug": "table-reservations",
+              "title": "Table reservations",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--order-management",
+              "slug": "order-management",
+              "title": "Order management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--kitchen-inventory",
+              "slug": "kitchen-inventory",
+              "title": "Kitchen inventory",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--hotel-management",
+              "slug": "hotel-management",
+              "title": "Hotel management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--guest-management",
+              "slug": "guest-management",
+              "title": "Guest management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--online-booking",
+              "slug": "online-booking",
+              "title": "Online booking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--hospitality-and-restaurants--restaurant-pos",
+              "slug": "restaurant-pos",
+              "title": "Restaurant POS",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 6
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech",
+          "slug": "agriculture-and-agritech",
+          "name": "Agriculture & Agritech",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech--crop-monitoring",
+              "slug": "crop-monitoring",
+              "title": "Crop monitoring",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech--farm-management",
+              "slug": "farm-management",
+              "title": "Farm management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech--irrigation-automation",
+              "slug": "irrigation-automation",
+              "title": "Irrigation automation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech--agricultural-inventory",
+              "slug": "agricultural-inventory",
+              "title": "Agricultural inventory",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech--supply-chain-issues",
+              "slug": "supply-chain-issues",
+              "title": "Supply chain issues",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agriculture-and-agritech--agricultural-marketplace",
+              "slug": "agricultural-marketplace",
+              "title": "Agricultural marketplace",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            }
+          ],
+          "position": 7
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--automotive",
+          "slug": "automotive",
+          "name": "Automotive",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--automotive--vehicle-inventory",
+              "slug": "vehicle-inventory",
+              "title": "Vehicle inventory",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--automotive--workshop-management",
+              "slug": "workshop-management",
+              "title": "Workshop management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--automotive--service-appointment-management",
+              "slug": "service-appointment-management",
+              "title": "Service appointment management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--automotive--spare-parts-inventory",
+              "slug": "spare-parts-inventory",
+              "title": "Spare parts inventory",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--automotive--fleet-tracking",
+              "slug": "fleet-tracking",
+              "title": "Fleet tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--automotive--dealer-management",
+              "slug": "dealer-management",
+              "title": "Dealer management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            }
+          ],
+          "position": 8
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--banking-and-financial-services",
+          "slug": "banking-and-financial-services",
+          "name": "Banking & Financial Services",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--banking-and-financial-services--customer-onboarding",
+              "slug": "customer-onboarding",
+              "title": "Customer onboarding",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--banking-and-financial-services--kyc-workflow",
+              "slug": "kyc-workflow",
+              "title": "KYC workflow",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--banking-and-financial-services--payment-processing",
+              "slug": "payment-processing",
+              "title": "Payment processing",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--banking-and-financial-services--insurance-claims",
+              "slug": "insurance-claims",
+              "title": "Insurance claims",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--banking-and-financial-services--financial-reporting",
+              "slug": "financial-reporting",
+              "title": "Financial reporting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--banking-and-financial-services--risk-monitoring",
+              "slug": "risk-monitoring",
+              "title": "Risk monitoring",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            }
+          ],
+          "position": 9
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--events-and-entertainment",
+          "slug": "events-and-entertainment",
+          "name": "Events & Entertainment",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--events-and-entertainment--event-registration",
+              "slug": "event-registration",
+              "title": "Event registration",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--events-and-entertainment--ticket-management",
+              "slug": "ticket-management",
+              "title": "Ticket management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--events-and-entertainment--sponsorship-management",
+              "slug": "sponsorship-management",
+              "title": "Sponsorship management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--events-and-entertainment--attendee-management",
+              "slug": "attendee-management",
+              "title": "Attendee management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--events-and-entertainment--event-promotion",
+              "slug": "event-promotion",
+              "title": "Event promotion",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--events-and-entertainment--vendor-coordination",
+              "slug": "vendor-coordination",
+              "title": "Vendor coordination",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            }
+          ],
+          "position": 10
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services",
+          "slug": "agencies-and-professional-services",
+          "name": "Agencies & Professional Services",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--client-onboarding",
+              "slug": "client-onboarding",
+              "title": "Client onboarding",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--project-management",
+              "slug": "project-management",
+              "title": "Project management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--client-reporting",
+              "slug": "client-reporting",
+              "title": "Client reporting",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--team-allocation",
+              "slug": "team-allocation",
+              "title": "Team allocation",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--service-delivery",
+              "slug": "service-delivery",
+              "title": "Service delivery",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--proposal-management",
+              "slug": "proposal-management",
+              "title": "Proposal management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--agencies-and-professional-services--freelancer-coordination",
+              "slug": "freelancer-coordination",
+              "title": "Freelancer coordination",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 7
+            }
+          ],
+          "position": 11
+        },
+        {
+          "id": "industry-specific-and-specialized-solutions--logistics-and-transportation",
+          "slug": "logistics-and-transportation",
+          "name": "Logistics & Transportation",
+          "problems": [
+            {
+              "id": "industry-specific-and-specialized-solutions--logistics-and-transportation--fleet-tracking",
+              "slug": "fleet-tracking",
+              "title": "Fleet tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 1
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--logistics-and-transportation--route-optimization",
+              "slug": "route-optimization",
+              "title": "Route optimization",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 2
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--logistics-and-transportation--delivery-management",
+              "slug": "delivery-management",
+              "title": "Delivery management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 3
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--logistics-and-transportation--warehouse-coordination",
+              "slug": "warehouse-coordination",
+              "title": "Warehouse coordination",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 4
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--logistics-and-transportation--driver-management",
+              "slug": "driver-management",
+              "title": "Driver management",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 5
+            },
+            {
+              "id": "industry-specific-and-specialized-solutions--logistics-and-transportation--shipment-tracking",
+              "slug": "shipment-tracking",
+              "title": "Shipment tracking",
+              "solutionTypes": [
+                "custom_requirement",
+                "find_contributors",
+                "ai_advisor"
+              ],
+              "position": 6
+            }
+          ],
+          "position": 12
+        }
+      ],
+      "position": 16
+    }
+  ],
+  "customOptions": [
+    {
+      "id": "other-custom-business-problem",
+      "title": "Other / Custom Business Problem"
+    },
+    {
+      "id": "describe-your-own-problem",
+      "title": "Describe Your Own Problem"
+    },
+    {
+      "id": "complete-business-solution",
+      "title": "I Need a Complete Business Solution"
+    },
+    {
+      "id": "ai-identify-business-problems",
+      "title": "I Need AI to Identify My Business Problems"
+    },
+    {
+      "id": "custom-software-solution",
+      "title": "I Need a Custom Software Solution"
+    }
+  ]
+}

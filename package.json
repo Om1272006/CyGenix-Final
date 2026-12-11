@@ -7,7 +7,8 @@
     "node": ">=22.13.0"
   },
   "scripts": {
-    "start": "node server.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "check": "node --check server.js && node --check screen-bridge.js && node --check category-catalog.js && node --test test_server.js",
     "test": "node --test test_server.js"
   }
 }

@@ -205,12 +205,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <header class="px-4 sm:px-8 py-4 border-b border-border-beige bg-warm-ivory/90 flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 class="font-display text-display-lg-mobile sm:text-headline-lg text-deep-espresso">Messaging Centre</h1>
-          <p class="font-body text-body-sm text-deep-espresso">Direct conversations with verified businesses across tasks, projects, and contracts.</p>
+          <p class="font-body text-body-sm text-deep-espresso">Private conversations with businesses you have connected with.</p>
         </div>
         <div class="flex items-center gap-2.5">
           <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full bg-success"></span>
-            <span>Real-Time Connected</span>
+            <span>Connected businesses only</span>
           </span>
           <a href="../user-01-dashboard/FreelancerHomeDashboard.html" class="px-3.5 py-1.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">← Back to Feed</a>
         </div>
@@ -225,12 +225,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="p-4 border-b border-border-beige flex flex-col gap-3">
               <div class="relative">
                 <span class="material-symbols-outlined text-[17px] text-muted-brown absolute left-3 top-1/2 -translate-y-1/2">search</span>
-                <input id="u-msg-search" type="search" oninput="filterUserThreads()" placeholder="Search business conversations..." aria-label="Search conversations" class="w-full rounded-full border border-border-beige bg-warm-ivory pl-9 pr-3 py-1.5 font-body text-body-sm text-deep-espresso">
+                <input id="u-msg-search" type="search" placeholder="Search connected businesses..." aria-label="Search connected businesses" class="w-full rounded-full border border-border-beige bg-warm-ivory pl-9 pr-3 py-1.5 font-body text-body-sm text-deep-espresso">
               </div>
               <div class="flex gap-1.5">
-                <button type="button" onclick="filterUserCategory(&#39;all&#39;, this)" class="u-tab px-3 py-1 rounded bg-primary text-on-primary font-label text-label-sm">All (4)</button>
-                <button type="button" onclick="filterUserCategory(&#39;unread&#39;, this)" class="u-tab px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Unread (2)</button>
-                <button type="button" onclick="filterUserCategory(&#39;archived&#39;, this)" class="u-tab px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso">Archived</button>
+                <span id="u-thread-count" class="px-3 py-1 rounded bg-primary text-on-primary font-label text-label-sm">Connected chats</span>
               </div>
             </div>
 
@@ -312,13 +310,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <div class="flex flex-wrap items-center gap-1.5">
                     <h2 id="u-chat-name" class="font-headline text-headline-sm text-deep-espresso">TechNova Solutions</h2>
                     <span id="u-chat-badge" class="px-2 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm inline-flex items-center gap-1">
-                      <span class="material-symbols-outlined text-[13px]">verified</span><span>Verified Business</span>
+                      <span class="material-symbols-outlined text-[13px]">check_circle</span><span>Connected</span>
                     </span>
                   </div>
                   <p id="u-chat-status" class="font-body text-label-sm text-success">Active now · LinkedIn Carousel Banners (65 Credits)</p>
                 </div>
               </div>
-              <a href="../user-01-dashboard/FreelancerHomeDashboard.html#opportunities-feed" class="px-3 py-1.5 rounded bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso">View Opportunity</a>
             </header>
 
             <!-- Chronological Scrollable Message History -->
@@ -359,22 +356,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <!-- Message Input Area -->
             <footer class="p-3 sm:p-4 bg-card-surface border-t border-border-beige flex flex-col gap-2">
               <div class="flex items-center gap-1.5 sm:gap-2">
-                <label class="cursor-pointer w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Attach Image">
-                  <span class="material-symbols-outlined text-[18px]">image</span>
-                  <input type="file" accept="image/*" class="hidden" onchange="attachNotice(&#39;Image selected&#39;)">
-                </label>
-                <label class="cursor-pointer w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Attach File">
+                <label class="cursor-pointer w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Share a file (10 MB max)">
                   <span class="material-symbols-outlined text-[18px]">attach_file</span>
-                  <input type="file" class="hidden" onchange="attachNotice(&#39;Document attached&#39;)">
+                  <input id="u-file-input" type="file" accept=".jpg,.jpeg,.png,.gif,.webp,.pdf,.txt,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.zip,.mp3,.m4a,.mp4,.webm" class="hidden" onchange="sendUserFile(event)">
                 </label>
-                <button type="button" onclick="attachNotice(&#39;Contract brief link inserted&#39;)" class="w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige hover:border-primary flex items-center justify-center text-deep-espresso" title="Share Contract / Milestone">
-                  <span class="material-symbols-outlined text-[18px]">description</span>
+                <button type="button" disabled title="Calls will be available when a calling provider is configured" aria-label="Voice and video calls unavailable" class="w-9 h-9 shrink-0 rounded-full bg-warm-ivory border border-border-beige flex items-center justify-center text-muted-brown opacity-60 cursor-not-allowed">
+                  <span class="material-symbols-outlined text-[18px]">videocam_off</span>
                 </button>
-                <input id="u-chat-input" type="text" placeholder="Write a message to TechNova Solutions..." aria-label="Message input" class="flex-1 min-w-0 rounded-full border border-border-beige bg-warm-ivory px-3.5 sm:px-4 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" onkeydown="if(event.key===&#39;Enter&#39;) sendUserMsg()">
-                <button type="button" onclick="sendUserMsg()" class="shrink-0 px-3.5 sm:px-4 py-2 rounded-full bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5">
-                  <span>Send</span><span class="material-symbols-outlined text-[16px]">send</span>
-                </button>
+                <form id="u-chat-form" class="flex flex-1 min-w-0 items-center gap-2">
+                  <input id="u-chat-input" type="text" placeholder="Select a conversation to message" aria-label="Message input" class="flex-1 min-w-0 rounded-full border border-border-beige bg-warm-ivory px-3.5 sm:px-4 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary" disabled>
+                  <button id="u-send-button" type="submit" class="shrink-0 px-3.5 sm:px-4 py-2 rounded-full bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5 disabled:opacity-50" disabled>
+                    <span>Send</span><span class="material-symbols-outlined text-[16px]">send</span>
+                  </button>
+                </form>
               </div>
+              <p id="u-chat-error" class="hidden font-body text-label-sm text-error" role="alert"></p>
             </footer>
           </section>
         </div>
@@ -383,67 +379,336 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <script>
-    function filterUserCategory(cat, btn) {
-      document.querySelectorAll('.u-tab').forEach(function (b) {
-        b.className = 'u-tab px-3 py-1 rounded bg-warm-ivory border border-border-beige font-label text-label-sm text-deep-espresso';
-      });
-      btn.className = 'u-tab px-3 py-1 rounded bg-primary text-on-primary font-label text-label-sm';
-      var visible = 0;
-      document.querySelectorAll('#u-thread-list .u-thread').forEach(function (t) {
-        var show = cat === 'all' || t.getAttribute('data-cat') === cat;
-        t.classList.toggle('hidden', !show);
-        if (show) visible++;
-      });
-      document.getElementById('u-thread-list').classList.toggle('hidden', visible === 0);
-      var empty = document.getElementById('u-thread-empty');
-      empty.classList.toggle('hidden', visible > 0);
-      empty.classList.toggle('flex', visible === 0);
-    }
+    (() => {
+      const threadList = document.getElementById('u-thread-list');
+      const threadEmpty = document.getElementById('u-thread-empty');
+      const messagesBox = document.getElementById('u-chat-messages');
+      const listPanel = threadList.closest('section');
+      const chatPanel = messagesBox.closest('section');
+      const chatHeader = chatPanel.querySelector('header');
+      const messageInput = document.getElementById('u-chat-input');
+      const sendButton = document.getElementById('u-send-button');
+      const fileInput = document.getElementById('u-file-input');
+      const errorBox = document.getElementById('u-chat-error');
+      const emptyText = threadEmpty.querySelector('p');
+      const emptyDescription = threadEmpty.querySelectorAll('p')[1];
+      const avatar = document.getElementById('u-chat-avatar');
+      const badge = document.getElementById('u-chat-badge');
+      let connections = [];
+      let activeConnection = null;
+      let refreshInProgress = false;
+      let messageLoadToken = 0;
+      let requestedConnectionId = new URLSearchParams(window.location.search).get('connection');
+      const mobileQuery = window.matchMedia('(max-width: 767px)');
+      const mobileBack = document.createElement('button');
+      mobileBack.type = 'button';
+      mobileBack.className = 'hidden md:hidden w-9 h-9 rounded-full border border-border-beige bg-warm-ivory font-label text-label-md text-deep-espresso';
+      mobileBack.setAttribute('aria-label', 'Back to conversations');
+      mobileBack.textContent = '←';
+      chatHeader.prepend(mobileBack);
 
-    function filterUserThreads() {
-      var q = (document.getElementById('u-msg-search').value || '').toLowerCase();
-      var visible = 0;
-      document.querySelectorAll('#u-thread-list .u-thread').forEach(function (t) {
-        var show = !q || t.textContent.toLowerCase().indexOf(q) !== -1;
-        t.classList.toggle('hidden', !show);
-        if (show) visible++;
+      function updateMobilePanels(showChat) {
+        if (mobileQuery.matches) {
+          listPanel.classList.toggle('hidden', showChat);
+          chatPanel.classList.toggle('hidden', !showChat);
+          mobileBack.classList.toggle('hidden', !showChat);
+        } else {
+          listPanel.classList.remove('hidden');
+          chatPanel.classList.remove('hidden');
+          mobileBack.classList.add('hidden');
+        }
+      }
+
+      mobileBack.addEventListener('click', () => updateMobilePanels(false));
+      mobileQuery.addEventListener('change', () => updateMobilePanels(Boolean(activeConnection)));
+
+      threadList.replaceChildren();
+      messagesBox.replaceChildren();
+      document.getElementById('u-chat-name').textContent = 'Select a conversation';
+      document.getElementById('u-chat-status').textContent = '';
+      avatar.classList.add('hidden');
+      badge.classList.add('hidden');
+      messageInput.disabled = true;
+      sendButton.disabled = true;
+      fileInput.disabled = true;
+      const initialMessage = document.createElement('p');
+      initialMessage.className = 'm-auto text-center font-body text-body-sm text-muted-brown';
+      initialMessage.textContent = 'Select a connected business to start messaging.';
+      messagesBox.append(initialMessage);
+      updateMobilePanels(false);
+      threadEmpty.classList.remove('hidden');
+      threadEmpty.classList.add('flex');
+      emptyText.textContent = 'Loading connected conversations…';
+
+      async function request(url, options = {}) {
+        const headers = { ...(options.headers || {}) };
+        if (options.body && !headers['Content-Type']) headers['Content-Type'] = 'application/json';
+        const response = await fetch(url, { credentials: 'same-origin', ...options, headers });
+        let payload = {};
+        try { payload = await response.json(); } catch {}
+        if (!response.ok) throw new Error(payload.error || 'The request could not be completed.');
+        return payload;
+      }
+
+      function showError(message) {
+        errorBox.textContent = message;
+        errorBox.classList.remove('hidden');
+        if (/sign in/i.test(message)) {
+          const link = document.createElement('a');
+          link.href = '/login';
+          link.className = 'ml-2 font-label text-label-sm text-primary underline';
+          link.textContent = 'Sign in';
+          errorBox.append(link);
+        }
+      }
+
+      function clearError() {
+        errorBox.textContent = '';
+        errorBox.classList.add('hidden');
+      }
+
+      function formatDate(value) {
+        const date = new Date(value);
+        if (Number.isNaN(date.getTime())) return '';
+        return new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(date);
+      }
+
+      function createAvatar(name) {
+        const initials = document.createElement('div');
+        initials.className = 'w-11 h-11 rounded-full bg-primary-container text-on-primary-container border border-border-beige flex items-center justify-center font-label text-label-md shrink-0';
+        initials.setAttribute('aria-hidden', 'true');
+        initials.textContent = name.split(/\s+/).slice(0, 2).map((part) => part[0] || '').join('').toUpperCase();
+        return initials;
+      }
+
+      function applySearch() {
+        const query = document.getElementById('u-msg-search').value.trim().toLowerCase();
+        let visible = 0;
+        threadList.querySelectorAll('.u-thread').forEach((thread) => {
+          const matches = !query || thread.textContent.toLowerCase().includes(query);
+          thread.classList.toggle('hidden', !matches);
+          if (matches) visible++;
+        });
+        threadEmpty.classList.toggle('hidden', visible > 0);
+        threadEmpty.classList.toggle('flex', visible === 0);
+        emptyText.textContent = connections.length
+          ? 'No connected conversations match your search.'
+          : 'No connected businesses yet. A conversation appears here after a business connects with you.';
+        emptyDescription.textContent = connections.length
+          ? 'Clear the search or choose a different business.'
+          : 'Only businesses you are connected with appear in this inbox.';
+      }
+
+      function renderConnections() {
+        threadList.replaceChildren();
+        document.getElementById('u-thread-count').textContent = `Connected chats (${connections.length})`;
+        for (const connection of connections) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.dataset.connectionId = connection.id;
+          button.className = 'u-thread w-full text-left p-4 hover:bg-warm-ivory flex items-start gap-3';
+          const details = document.createElement('div');
+          details.className = 'flex-1 min-w-0';
+          const heading = document.createElement('div');
+          heading.className = 'flex items-center justify-between gap-2';
+          const name = document.createElement('span');
+          name.className = 'font-label text-label-md text-deep-espresso truncate';
+          name.textContent = connection.participant_name;
+          const time = document.createElement('span');
+          time.className = 'font-label text-label-sm text-muted-brown shrink-0';
+          time.textContent = formatDate(connection.last_activity);
+          const preview = document.createElement('p');
+          preview.className = 'font-body text-body-sm text-muted-brown truncate mt-1';
+          preview.textContent = connection.last_message || (connection.last_attachment
+            ? `Shared file: ${connection.last_attachment}`
+            : 'No messages yet. Say hello!');
+          heading.append(name, time);
+          details.append(heading, preview);
+          button.append(createAvatar(connection.participant_name), details);
+          button.addEventListener('click', () => selectConnection(connection.id));
+          threadList.append(button);
+        }
+        applySearch();
+      }
+
+      function renderMessages(messages) {
+        messagesBox.replaceChildren();
+        if (!messages.length) {
+          const empty = document.createElement('p');
+          empty.className = 'm-auto text-center font-body text-body-sm text-muted-brown';
+          empty.textContent = 'This is the beginning of your conversation. Send a message or share a file.';
+          messagesBox.append(empty);
+          return;
+        }
+        for (const message of messages) {
+          const wrap = document.createElement('div');
+          wrap.className = message.is_mine
+            ? 'max-w-md self-end flex flex-col items-end gap-1'
+            : 'max-w-md self-start flex flex-col gap-1';
+          const bubble = document.createElement('div');
+          bubble.className = message.is_mine
+            ? 'p-3.5 rounded-md bg-antique-bronze/30 border border-antique-bronze text-deep-espresso font-body text-body-sm whitespace-pre-wrap break-words'
+            : 'p-3.5 rounded-md bg-soft-beige border border-border-beige text-deep-espresso font-body text-body-sm whitespace-pre-wrap break-words';
+          if (message.content) bubble.textContent = message.content;
+          if (message.attachment_url) {
+            const fileLink = document.createElement('a');
+            fileLink.href = message.attachment_url;
+            fileLink.className = 'block mt-1 text-primary underline break-all';
+            fileLink.textContent = `Download ${message.attachment_name}`;
+            bubble.append(fileLink);
+          }
+          const time = document.createElement('span');
+          time.className = 'font-label text-label-sm text-muted-brown tabular-nums';
+          time.textContent = `${message.sender_name} · ${formatDate(message.created_at)}`;
+          wrap.append(bubble, time);
+          messagesBox.append(wrap);
+        }
+        messagesBox.scrollTop = messagesBox.scrollHeight;
+      }
+
+      async function selectConnection(id) {
+        activeConnection = connections.find((connection) => connection.id === id) || null;
+        if (!activeConnection) return;
+        const selectedConnectionId = activeConnection.id;
+        const loadToken = ++messageLoadToken;
+        updateMobilePanels(true);
+        clearError();
+        document.querySelectorAll('#u-thread-list .u-thread').forEach((thread) => {
+          thread.classList.toggle('bg-soft-beige/70', thread.dataset.connectionId === id);
+        });
+        document.getElementById('u-chat-name').textContent = activeConnection.participant_name;
+        document.getElementById('u-chat-status').textContent = 'Private conversation';
+        avatar.classList.add('hidden');
+        badge.classList.remove('hidden');
+        messageInput.placeholder = `Message ${activeConnection.participant_name}…`;
+        messageInput.disabled = false;
+        sendButton.disabled = false;
+        fileInput.disabled = false;
+        try {
+          const { messages } = await request(`/api/connections/${selectedConnectionId}/messages`);
+          if (loadToken === messageLoadToken && activeConnection?.id === selectedConnectionId) renderMessages(messages);
+        } catch (error) {
+          showError(error.message);
+        }
+      }
+
+      async function loadConnections() {
+        const requestedId = requestedConnectionId;
+        requestedConnectionId = null;
+        const { connections: result } = await request('/api/connections');
+        connections = result;
+        renderConnections();
+        if (requestedId && connections.some((connection) => connection.id === requestedId)) {
+          await selectConnection(requestedId);
+        } else if (activeConnection && connections.some((connection) => connection.id === activeConnection.id)) {
+          await selectConnection(activeConnection.id);
+        } else {
+          activeConnection = null;
+          messageLoadToken++;
+          messagesBox.replaceChildren(initialMessage);
+          messageInput.disabled = true;
+          sendButton.disabled = true;
+          fileInput.disabled = true;
+          badge.classList.add('hidden');
+          updateMobilePanels(false);
+        }
+      }
+
+      document.getElementById('u-msg-search').addEventListener('input', applySearch);
+      document.getElementById('u-chat-form').addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const content = messageInput.value.trim();
+        if (!activeConnection || !content) return;
+        const connectionId = activeConnection.id;
+        clearError();
+        sendButton.disabled = true;
+        try {
+          await request(`/api/connections/${connectionId}/messages`, {
+            method: 'POST',
+            body: JSON.stringify({ content })
+          });
+          messageInput.value = '';
+          if (activeConnection?.id === connectionId) await selectConnection(connectionId);
+          await loadConnections();
+        } catch (error) {
+          showError(error.message);
+        } finally {
+          sendButton.disabled = !activeConnection;
+        }
       });
-      document.getElementById('u-thread-list').classList.toggle('hidden', visible === 0);
-      var empty = document.getElementById('u-thread-empty');
-      empty.classList.toggle('hidden', visible > 0);
-      empty.classList.toggle('flex', visible === 0);
-    }
 
-    function selectUserThread(id, name, verified, status, avatar, btn) {
-      document.getElementById('u-chat-name').textContent = name;
-      document.getElementById('u-chat-status').textContent = status;
-      document.getElementById('u-chat-badge').classList.toggle('hidden', !verified);
-      if (avatar) document.getElementById('u-chat-avatar').src = avatar;
-      document.querySelectorAll('#u-thread-list .u-thread').forEach(function (t) {
-        t.classList.remove('bg-soft-beige/70');
+      window.sendUserFile = async function sendUserFile(event) {
+        const file = event.target.files?.[0];
+        event.target.value = '';
+        if (!file || !activeConnection) return;
+        const connectionId = activeConnection.id;
+        if (file.size > 10 * 1024 * 1024) {
+          showError('Files must be 10 MB or smaller.');
+          return;
+        }
+        const extensionTypes = {
+          jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', gif: 'image/gif',
+          webp: 'image/webp', pdf: 'application/pdf', txt: 'text/plain',
+          doc: 'application/msword',
+          docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+          xls: 'application/vnd.ms-excel',
+          xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+          ppt: 'application/vnd.ms-powerpoint',
+          pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+          zip: 'application/zip',
+          mp3: 'audio/mpeg',
+          m4a: 'audio/mp4',
+          mp4: 'video/mp4',
+          webm: 'video/webm'
+        };
+        const extension = file.name.split('.').pop().toLowerCase();
+        const mediaType = file.type || extensionTypes[extension];
+        if (!mediaType) {
+          showError('This file type is not supported.');
+          return;
+        }
+        clearError();
+        try {
+          const encoded = await new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.onload = () => resolve(String(reader.result).split(',')[1] || '');
+            reader.onerror = () => reject(new Error('The selected file could not be read.'));
+            reader.readAsDataURL(file);
+          });
+          await request(`/api/connections/${connectionId}/files`, {
+            method: 'POST',
+            body: JSON.stringify({ file_name: file.name, media_type: mediaType, data: encoded })
+          });
+          if (activeConnection?.id === connectionId) await selectConnection(connectionId);
+          await loadConnections();
+        } catch (error) {
+          showError(error.message);
+        }
+      };
+
+      loadConnections().catch((error) => {
+        emptyText.textContent = error.message;
+        emptyDescription.textContent = '';
+        if (/sign in/i.test(error.message)) {
+          const link = document.createElement('a');
+          link.href = '/login';
+          link.className = 'mt-2 font-label text-label-sm text-primary underline';
+          link.textContent = 'Sign in';
+          threadEmpty.append(link);
+        }
       });
-      btn.classList.add('bg-soft-beige/70');
-    }
-
-    function sendUserMsg() {
-      var inp = document.getElementById('u-chat-input');
-      var txt = (inp.value || '').trim();
-      if (!txt) return;
-      var box = document.getElementById('u-chat-messages');
-      var wrap = document.createElement('div');
-      wrap.className = 'max-w-md self-end flex flex-col items-end gap-1';
-      wrap.innerHTML = '<div class="p-3.5 rounded-md bg-antique-bronze/30 border border-antique-bronze text-deep-espresso font-body text-body-sm"></div><span class="font-label text-label-sm text-muted-brown tabular-nums">Just now · Sent</span>';
-      wrap.querySelector('div').textContent = txt;
-      box.appendChild(wrap);
-      inp.value = '';
-      box.scrollTop = box.scrollHeight;
-    }
-
-    function attachNotice(msg) {
-      var inp = document.getElementById('u-chat-input');
-      inp.value = (inp.value ? inp.value + ' ' : '') + '[' + msg + ']';
-      inp.focus();
-    }
+      window.setInterval(async () => {
+        if (document.visibilityState !== 'visible' || refreshInProgress) return;
+        refreshInProgress = true;
+        try {
+          await loadConnections();
+        } catch (error) {
+          showError(error.message);
+        } finally {
+          refreshInProgress = false;
+        }
+      }, 10000);
+    })();
   </script>
 
 

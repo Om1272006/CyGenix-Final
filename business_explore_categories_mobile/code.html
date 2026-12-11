@@ -155,7 +155,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <section class="space-y-2">
       <span class="text-[11px] font-semibold uppercase tracking-widest text-primary">Solutions Catalogue</span>
       <h1 class="font-display font-bold text-3xl text-deep-espresso leading-tight">Explore Categories</h1>
-      <p class="text-sm text-deep-espresso/85 leading-relaxed">Select a business domain to browse vetted automation templates and specialists.</p>
+      <p class="text-sm text-deep-espresso/85 leading-relaxed">Browse categories, choose the problems you want to solve, and continue to a solution workflow.</p>
     </section>
 
     <!-- Search + AI Advisor Shortcut -->
@@ -174,8 +174,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- 2-Column Compact Category Grid -->
     <section class="space-y-3">
       <div class="flex items-center justify-between">
-        <h2 class="font-display font-bold text-xl text-deep-espresso">7 Business Domains</h2>
-        <span id="cat-count" class="text-xs font-medium text-deep-espresso/75">112 templates</span>
+        <h2 class="font-display font-bold text-xl text-deep-espresso">Business Categories</h2>
+        <span id="cat-count" class="text-xs font-medium text-deep-espresso/75">Loading...</span>
       </div>
 
       <div id="category-grid" class="grid grid-cols-2 gap-3">
@@ -290,6 +290,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.getElementById('cat-count').textContent = visible + ' domain' + (visible === 1 ? '' : 's');
     }
   </script>
+  <script src="/category-catalog.js?v=2"></script>
 
 
 </body></html>

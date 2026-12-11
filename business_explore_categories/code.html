@@ -240,7 +240,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="flex flex-col gap-1.5 max-w-2xl">
           <span class="font-label text-label-sm text-deep-espresso">Solution Discovery · Step 1 of 3</span>
           <h1 class="font-display text-display-lg-mobile sm:text-display-lg text-deep-espresso">Explore Business Categories</h1>
-          <p class="font-body text-body-md text-deep-espresso">Select a business domain below to inspect specific operational problems and browse ready-to-activate CyGenix templates.</p>
+          <p class="font-body text-body-md text-deep-espresso">Browse business categories, select the problems you want to solve, and choose a next step.</p>
         </div>
         <a href="../biz-02-ai-analysis/AIProblemAnalysis.html" class="px-4 py-2.5 rounded bg-card-surface border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso inline-flex items-center gap-2">
           <span class="material-symbols-outlined text-[17px] text-primary">psychology</span>
@@ -250,7 +250,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- 7 Business Domains Grid (Minimal Icons + Label Beneath) -->
       <section aria-label="Business Domains" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
-        <a href="../biz-03b-subcategories/SubcategoryListing.html?cat=sales" class="domain-card bg-card-surface border border-border-beige hover:border-primary rounded-md p-7 flex flex-col items-center text-center gap-3.5 shadow-sm transition-colors">
+        <a href="/business_subcategory_listing/?cat=sales-and-revenue" class="domain-card bg-card-surface border border-border-beige hover:border-primary rounded-md p-7 flex flex-col items-center text-center gap-3.5 shadow-sm transition-colors">
           <span class="w-12 h-12 rounded-md bg-warm-ivory border border-border-beige flex items-center justify-center text-primary">
             <span class="material-symbols-outlined text-[24px]">trending_up</span>
           </span>
@@ -331,6 +331,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
     }
   </script>
+  <script src="/category-catalog.js?v=2"></script>
 
 
 </body></html>

@@ -299,7 +299,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h1 class="font-headline text-headline-sm text-deep-espresso">AI Business Advisor</h1>
               <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
                 <span class="w-1.5 h-1.5 rounded-full bg-success"></span>
-                <span>AI Online</span>
+                <span>Llama 3.1 AI · Cloudflare</span>
               </span>
             </div>
             <p class="font-body text-body-sm text-muted-brown">Your intelligent partner for smarter business decisions.</p>
@@ -313,7 +313,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </button>
           <button type="button" onclick="toggleHistory()" class="px-4 py-2 rounded bg-warm-ivory border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm inline-flex items-center gap-1.5 transition-colors">
             <span class="material-symbols-outlined text-[16px]">history</span>
-            <span>Chat History</span>
+            <span>Example Prompts</span>
           </button>
         </div>
       </section>
@@ -390,8 +390,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="flex items-start gap-3 max-w-md bg-warm-ivory border border-border-beige rounded-md px-4 py-3">
               <span class="material-symbols-outlined text-[18px] text-primary">psychology</span>
               <div class="flex flex-col gap-1">
-                <span class="font-label text-label-sm text-deep-espresso">Analyzing business metrics &amp; CyGenix solutions…</span>
-                <span class="font-body text-label-sm text-muted-brown">Evaluating root causes, financial impact, and verified templates</span>
+                <span class="font-label text-label-sm text-deep-espresso">CyGenix AI is preparing a response…</span>
+                <span class="font-body text-label-sm text-muted-brown">Please wait while the AI advisor responds.</span>
               </div>
             </div>
           </div>
@@ -444,19 +444,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <!-- Composer Box -->
             <div class="bg-card-surface border border-border-beige rounded-xl p-2.5 flex items-end gap-2 shadow-sm">
               <input id="file-picker" type="file" class="hidden" onchange="handleAttach(this)">
-              <button type="button" onclick="document.getElementById(&#39;file-picker&#39;).click()" aria-label="Attach document, image, or report" title="Attach document, image, or report" class="p-2 rounded-lg text-deep-espresso hover:bg-soft-beige transition-colors shrink-0">
+              <button type="button" disabled aria-label="File uploads are not available yet" title="File uploads are not available yet" class="p-2 rounded-lg text-muted-brown opacity-50 cursor-not-allowed shrink-0">
                 <span class="material-symbols-outlined text-[20px]">attach_file</span>
               </button>
 
-              <textarea id="chat-input" rows="1" onkeydown="handleKey(event)" placeholder="Describe your business problem or ask anything..." aria-label="Describe your business problem or ask anything" class="flex-1 bg-transparent border-0 resize-none py-2 px-1 font-body text-body-md text-deep-espresso placeholder:text-muted-brown focus:outline-none focus:ring-0 focus-visible:ring-2 focus-visible:ring-primary rounded"></textarea>
+              <textarea id="chat-input" rows="1" maxlength="4000" onkeydown="handleKey(event)" placeholder="Describe your business problem or ask anything..." aria-label="Describe your business problem or ask anything" class="flex-1 bg-transparent border-0 resize-none py-2 px-1 font-body text-body-md text-deep-espresso placeholder:text-muted-brown focus:outline-none focus:ring-0 focus-visible:ring-2 focus-visible:ring-primary rounded"></textarea>
 
-              <button type="button" onclick="startVoiceRecording()" aria-label="Start voice input" title="Voice input" class="p-2 rounded-lg text-deep-espresso hover:bg-soft-beige transition-colors shrink-0">
+              <button type="button" disabled aria-label="Voice input is not available yet" title="Voice input is not available yet" class="p-2 rounded-lg text-muted-brown opacity-50 cursor-not-allowed shrink-0">
                 <span class="material-symbols-outlined text-[20px]">mic</span>
               </button>
 
-              <button type="button" onclick="openVoiceMode()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-warm-ivory border border-border-beige hover:border-primary font-label text-label-sm text-deep-espresso shrink-0">
+              <button type="button" disabled title="Voice mode is not available yet" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-warm-ivory border border-border-beige font-label text-label-sm text-muted-brown opacity-50 cursor-not-allowed shrink-0">
                 <span class="material-symbols-outlined text-[17px] text-primary">graphic_eq</span>
-                <span>Voice Mode</span>
+                <span>Voice unavailable</span>
               </button>
 
               <button type="button" onclick="sendUserMessage()" aria-label="Send message" class="px-4 py-2 rounded-lg bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm inline-flex items-center gap-1.5 shrink-0 transition-colors">
@@ -470,14 +470,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </main>
   </div>
 
-  <!-- Collapsible Conversation History Slide-Over Drawer -->
+  <!-- Example prompt drawer -->
   <div id="history-panel" class="hidden fixed inset-0 z-50 bg-deep-espresso/40 flex justify-end" role="dialog" aria-modal="true" aria-labelledby="hist-title">
     <div class="w-full max-w-md bg-card-surface min-h-[1024px] border-l border-border-beige p-6 flex flex-col justify-between gap-5 overflow-y-auto" data-stitch-vh="min-h-[1024px]===min-h-screen">
       <div class="flex flex-col gap-4">
         <div class="flex items-center justify-between gap-2">
           <div>
             <span class="font-label text-label-sm text-muted-brown">AI Business Advisor</span>
-            <h2 id="hist-title" class="font-headline text-headline-sm text-deep-espresso">Conversation History</h2>
+            <h2 id="hist-title" class="font-headline text-headline-sm text-deep-espresso">Example Prompts</h2>
           </div>
           <button type="button" onclick="toggleHistory()" aria-label="Close conversation history" class="p-1.5 rounded border border-border-beige text-deep-espresso hover:bg-soft-beige">
             <span class="material-symbols-outlined text-[18px]">close</span>
@@ -485,54 +485,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="flex gap-2">
-          <input id="hist-search" type="search" oninput="filterHistory(this.value)" placeholder="Search conversations..." aria-label="Search conversations" class="flex-1 rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <input id="hist-search" type="search" oninput="filterExamplePrompts(this.value)" placeholder="Search example prompts..." aria-label="Search example prompts" class="flex-1 rounded border border-border-beige bg-warm-ivory px-3 py-2 font-body text-body-sm text-deep-espresso focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
           <button type="button" onclick="startNewChat(); toggleHistory();" class="px-3.5 py-2 rounded bg-primary text-on-primary font-label text-label-sm shrink-0">+ New</button>
         </div>
 
         <div id="history-list" class="flex flex-col gap-2.5">
-          <div class="hist-item p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-start justify-between gap-2">
-            <button type="button" onclick="loadSavedConversation(&#39;conversion&#39;); toggleHistory();" class="text-left flex-1 min-w-0">
+          <div class="example-prompt p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary">
+            <button type="button" onclick="runExamplePrompt(&#39;conversion&#39;); toggleHistory();" class="text-left w-full">
               <p class="font-label text-label-md text-deep-espresso truncate">Website Visitors Not Purchasing</p>
-              <p class="font-body text-label-sm text-muted-brown">Updated 14 mins ago · Conversion Audit</p>
+              <p class="font-body text-label-sm text-muted-brown">Example prompt · Conversion</p>
             </button>
-            <div class="flex items-center gap-1 shrink-0">
-              <button type="button" onclick="archiveItem(this)" aria-label="Archive conversation" title="Archive" class="p-1 rounded hover:bg-soft-beige text-muted-brown">
-                <span class="material-symbols-outlined text-[16px]">archive</span>
-              </button>
-              <button type="button" onclick="deleteItem(this)" aria-label="Delete conversation" title="Delete" class="p-1 rounded hover:bg-error-container text-error">
-                <span class="material-symbols-outlined text-[16px]">delete</span>
-              </button>
-            </div>
           </div>
 
-          <div class="hist-item p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-start justify-between gap-2">
-            <button type="button" onclick="loadSavedConversation(&#39;sales&#39;); toggleHistory();" class="text-left flex-1 min-w-0">
-              <p class="font-label text-label-md text-deep-espresso truncate">Q3 Sales Decline &amp; Dealer Churn</p>
-              <p class="font-body text-label-sm text-muted-brown">Updated yesterday · Revenue Analysis</p>
+          <div class="example-prompt p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary">
+            <button type="button" onclick="runExamplePrompt(&#39;sales&#39;); toggleHistory();" class="text-left w-full">
+              <p class="font-label text-label-md text-deep-espresso truncate">Sales have declined</p>
+              <p class="font-body text-label-sm text-muted-brown">Example prompt · Sales</p>
             </button>
-            <div class="flex items-center gap-1 shrink-0">
-              <button type="button" onclick="archiveItem(this)" aria-label="Archive conversation" title="Archive" class="p-1 rounded hover:bg-soft-beige text-muted-brown">
-                <span class="material-symbols-outlined text-[16px]">archive</span>
-              </button>
-              <button type="button" onclick="deleteItem(this)" aria-label="Delete conversation" title="Delete" class="p-1 rounded hover:bg-error-container text-error">
-                <span class="material-symbols-outlined text-[16px]">delete</span>
-              </button>
-            </div>
           </div>
 
-          <div class="hist-item p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary flex items-start justify-between gap-2">
-            <button type="button" onclick="loadSavedConversation(&#39;operations&#39;); toggleHistory();" class="text-left flex-1 min-w-0">
-              <p class="font-label text-label-md text-deep-espresso truncate">Daily Dispatch &amp; Tally Sync Bottleneck</p>
-              <p class="font-body text-label-sm text-muted-brown">Updated 3 days ago · Operations</p>
+          <div class="example-prompt p-3.5 rounded bg-warm-ivory border border-border-beige hover:border-primary">
+            <button type="button" onclick="runExamplePrompt(&#39;operations&#39;); toggleHistory();" class="text-left w-full">
+              <p class="font-label text-label-md text-deep-espresso truncate">Find an operations bottleneck</p>
+              <p class="font-body text-label-sm text-muted-brown">Example prompt · Operations</p>
             </button>
-            <div class="flex items-center gap-1 shrink-0">
-              <button type="button" onclick="archiveItem(this)" aria-label="Archive conversation" title="Archive" class="p-1 rounded hover:bg-soft-beige text-muted-brown">
-                <span class="material-symbols-outlined text-[16px]">archive</span>
-              </button>
-              <button type="button" onclick="deleteItem(this)" aria-label="Delete conversation" title="Delete" class="p-1 rounded hover:bg-error-container text-error">
-                <span class="material-symbols-outlined text-[16px]">delete</span>
-              </button>
-            </div>
           </div>
         </div>
       </div>
@@ -735,137 +711,140 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.getElementById('history-panel').classList.toggle('hidden');
     }
 
-    function filterHistory(q) {
+    function filterExamplePrompts(q) {
       const term = q.toLowerCase();
-      document.querySelectorAll('.hist-item').forEach(item => {
+      document.querySelectorAll('.example-prompt').forEach(item => {
         item.classList.toggle('hidden', !item.textContent.toLowerCase().includes(term));
       });
     }
 
-    function archiveItem(btn) {
-      const row = btn.closest('.hist-item');
-      row.classList.add('opacity-60');
-    }
-
-    function deleteItem(btn) {
-      btn.closest('.hist-item').remove();
-    }
+    let activeAIConversation = [];
+    let aiReplyPending = false;
+    const starterQuestions = {
+      conversion: 'My website visitors are not purchasing. What information should I review to understand why?',
+      sales: 'My sales are declining. What information should I review to find the cause?',
+      marketing: 'How can I generate more qualified leads for my business?',
+      operations: 'How can I identify and improve an operational bottleneck?',
+      growth: 'What should I review before planning the next stage of business growth?'
+    };
 
     function startNewChat() {
-      document.getElementById('chat-thread').innerHTML = '';
+      if (aiReplyPending) return;
+      activeAIConversation = [];
+      document.getElementById('chat-thread').replaceChildren();
       document.getElementById('chat-thread').classList.add('hidden');
       document.getElementById('ai-thinking').classList.add('hidden');
       document.getElementById('welcome-state').classList.remove('hidden');
       document.getElementById('chat-input').value = '';
+      clearAttachment();
     }
 
-    function renderConversation(data) {
+    function appendConversationMessage(role, text) {
+      const row = document.createElement('div');
+      row.className = role === 'user' ? 'flex justify-end' : 'flex items-start gap-3';
+      if (role === 'assistant') {
+        const icon = document.createElement('div');
+        icon.className = 'w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0 mt-1';
+        const iconText = document.createElement('span');
+        iconText.className = 'material-symbols-outlined text-[17px]';
+        iconText.textContent = 'psychology';
+        icon.append(iconText);
+        row.append(icon);
+      }
+
+      const bubble = document.createElement(role === 'assistant' ? 'article' : 'div');
+      bubble.className = role === 'user'
+        ? 'bg-deep-espresso text-warm-ivory rounded-md px-4 py-3 max-w-xl shadow-sm'
+        : 'flex-1 bg-warm-ivory border border-border-beige rounded-md p-5 sm:p-6';
+      const paragraph = document.createElement('p');
+      paragraph.className = role === 'user'
+        ? 'font-body text-body-md text-warm-ivory'
+        : 'font-body text-body-md text-deep-espresso';
+      paragraph.textContent = text;
+      paragraph.style.whiteSpace = 'pre-wrap';
+      bubble.append(paragraph);
+      row.append(bubble);
+      const thread = document.getElementById('chat-thread');
+      thread.append(row);
+      row.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function renderConversation(userText, assistantText) {
       document.getElementById('welcome-state').classList.add('hidden');
       const thread = document.getElementById('chat-thread');
       thread.classList.remove('hidden');
       thread.classList.add('flex');
-
-      const userHtml = `
-        <div class="flex justify-end">
-          <div class="bg-deep-espresso text-warm-ivory rounded-md px-4 py-3 max-w-xl shadow-sm">
-            <p class="font-body text-body-md">${data.userText}</p>
-          </div>
-        </div>`;
-
-      const reasonsHtml = data.reasons.map(r => `<li>${r}</li>`).join('');
-      const actionsHtml = data.actions.map(a => `<li>${a}</li>`).join('');
-      const tableRowsHtml = data.impactRows.map(row => `
-        <tr class="border-t border-border-beige">
-          <td class="py-2 pr-3 font-label text-label-sm text-deep-espresso">${row[0]}</td>
-          <td class="py-2 pr-3 font-metric text-body-sm text-deep-espresso tabular-nums">${row[1]}</td>
-          <td class="py-2 font-body text-body-sm text-muted-brown">${row[2]}</td>
-        </tr>`).join('');
-
-      const solutionsHtml = data.solutions.map(s => `
-        <div class="bg-warm-ivory border border-border-beige rounded-md p-4 flex flex-col justify-between gap-3">
-          <div class="flex flex-col gap-1">
-            <span class="font-label text-label-sm text-primary">${s.type}</span>
-            <h4 class="font-headline text-title-md text-deep-espresso">${s.name}</h4>
-            <p class="font-body text-body-sm text-muted-brown">${s.desc}</p>
-          </div>
-          <div class="flex flex-wrap gap-2 pt-2 border-t border-border-beige">
-            <a href="../biz-04-template-activation/TemplateActivation.html" class="flex-1 px-3 py-2 rounded bg-primary hover:bg-primary-hover text-on-primary font-label text-label-sm text-center">View Solution</a>
-            <a href="../biz-06-post-requirement/PostRequirement.html" class="flex-1 px-3 py-2 rounded bg-card-surface border border-border-beige hover:border-primary text-deep-espresso font-label text-label-sm text-center">Custom Made</a>
-          </div>
-        </div>`).join('');
-
-      const aiHtml = `
-        <div class="flex items-start gap-3">
-          <div class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center shrink-0 mt-1">
-            <span class="material-symbols-outlined text-[17px]">psychology</span>
-          </div>
-          <article class="flex-1 bg-warm-ivory border border-border-beige rounded-md p-5 sm:p-6 flex flex-col gap-4">
-            <div>
-              <span class="font-label text-label-sm text-primary">Problem Identified</span>
-              <p class="font-body text-body-md text-deep-espresso mt-1">${data.problem}</p>
-            </div>
-
-            <div>
-              <span class="font-label text-label-sm text-deep-espresso">Possible Reasons</span>
-              <ul class="list-disc pl-5 font-body text-body-sm text-deep-espresso space-y-1 mt-1">${reasonsHtml}</ul>
-            </div>
-
-            <div class="bg-card-surface border border-border-beige rounded p-4">
-              <span class="font-label text-label-sm text-deep-espresso">Business Impact</span>
-              <table class="w-full text-left mt-2">
-                <thead>
-                  <tr class="font-label text-label-sm text-muted-brown">
-                    <th class="pb-1.5 pr-3">Metric</th>
-                    <th class="pb-1.5 pr-3">Current / Target</th>
-                    <th class="pb-1.5">Outlook</th>
-                  </tr>
-                </thead>
-                <tbody>${tableRowsHtml}</tbody>
-              </table>
-            </div>
-
-            <div>
-              <span class="font-label text-label-sm text-deep-espresso">Recommended Actions</span>
-              <ul class="list-disc pl-5 font-body text-body-sm text-deep-espresso space-y-1 mt-1">${actionsHtml}</ul>
-            </div>
-
-            <div class="pt-2 border-t border-border-beige flex flex-col gap-3">
-              <span class="font-label text-label-sm text-deep-espresso">Available CyGenix Solutions</span>
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">${solutionsHtml}</div>
-            </div>
-          </article>
-        </div>`;
-
-      thread.innerHTML += userHtml + aiHtml;
+      appendConversationMessage('user', userText);
+      appendConversationMessage('assistant', assistantText);
     }
 
-    function launchPrompt(key) {
+    function showAIRequestError(message) {
       document.getElementById('welcome-state').classList.add('hidden');
-      document.getElementById('ai-thinking').classList.remove('hidden');
-      setTimeout(() => {
-        document.getElementById('ai-thinking').classList.add('hidden');
-        renderConversation(responses[key] || responses.conversion);
-      }, 350);
+      const thread = document.getElementById('chat-thread');
+      thread.classList.remove('hidden');
+      thread.classList.add('flex');
+      const error = document.createElement('p');
+      error.className = 'max-w-4xl mx-auto w-full rounded-md border border-error bg-error-container px-4 py-3 font-body text-body-sm text-error';
+      error.textContent = `AI could not respond: ${message}`;
+      thread.append(error);
     }
 
-    function loadSavedConversation(key) {
-      document.getElementById('chat-thread').innerHTML = '';
-      renderConversation(responses[key] || responses.conversion);
+    async function sendAIMessage(text) {
+      if (aiReplyPending) return;
+      const normalizedText = text.trim();
+      if (!normalizedText) return;
+      if (document.getElementById('file-picker')?.files?.length) {
+        showAIRequestError('Document uploads are not supported yet. Paste the relevant text into your message instead.');
+        return;
+      }
+
+      const messages = [...activeAIConversation.slice(-10), { role: 'user', content: normalizedText }];
+      const input = document.getElementById('chat-input');
+      const sendButton = document.querySelector('button[onclick="sendUserMessage()"]');
+      const thinking = document.getElementById('ai-thinking');
+      aiReplyPending = true;
+      input.disabled = true;
+      if (sendButton) sendButton.disabled = true;
+      thinking.classList.remove('hidden');
+      try {
+        const result = await apiRequest('/api/ai/chat', { messages });
+        if (typeof result.reply !== 'string' || !result.reply.trim()) {
+          throw new Error('The AI service returned no answer.');
+        }
+        activeAIConversation = [...messages, { role: 'assistant', content: result.reply }].slice(-12);
+        renderConversation(normalizedText, result.reply);
+      } catch (error) {
+        showAIRequestError(error.message || 'The AI request could not be completed.');
+      } finally {
+        aiReplyPending = false;
+        input.disabled = false;
+        if (sendButton) sendButton.disabled = false;
+        thinking.classList.add('hidden');
+        input.focus();
+      }
+    }
+
+    function launchPrompt(key, promptText) {
+      const text = promptText || starterQuestions[key] || 'How can CyGenix help with my project?';
+      void sendAIMessage(text);
+    }
+
+    function runExamplePrompt(key) {
+      startNewChat();
+      void sendAIMessage(starterQuestions[key] || 'Help me understand how to use CyGenix for my project.');
     }
 
     function sendUserMessage() {
       const input = document.getElementById('chat-input');
       const text = input.value.trim();
-      if (!text) return;
+      if (!text || aiReplyPending) return;
+      if (document.getElementById('file-picker')?.files?.length) {
+        showAIRequestError('Document uploads are not supported yet. Paste the relevant text into your message instead.');
+        return;
+      }
       input.value = '';
       clearAttachment();
-      document.getElementById('welcome-state').classList.add('hidden');
-      document.getElementById('ai-thinking').classList.remove('hidden');
-      setTimeout(() => {
-        document.getElementById('ai-thinking').classList.add('hidden');
-        const custom = { ...responses.conversion, userText: text };
-        renderConversation(custom);
-      }, 350);
+      void sendAIMessage(text);
     }
 
     function handleKey(e) {
@@ -883,6 +862,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     function clearAttachment() {
       document.getElementById('attachment-bar').classList.add('hidden');
+      document.getElementById('file-picker').value = '';
     }
 
     function startVoiceRecording() {
