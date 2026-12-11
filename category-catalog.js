@@ -216,8 +216,22 @@
   }
 
   function customRequestCard(category, subcategory) {
-    const card = element("article", "sub-card flex flex-col justify-between gap-5 rounded-xl border border-dashed border-primary/50 bg-warm-ivory p-5");
+    const card = element("article", "sub-card flex cursor-pointer flex-col justify-between gap-5 rounded-xl border border-dashed border-primary/50 bg-warm-ivory p-5 transition-colors hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary");
+    card.tabIndex = 0;
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-haspopup", "dialog");
+    card.dataset.openContributorChoice = "true";
+    card.dataset.choiceCategory = category.id;
+    card.dataset.choiceCategoryName = category.name;
+    card.dataset.choiceSubcategory = subcategory.id;
+    card.dataset.choiceSubcategoryName = subcategory.name;
     card.dataset.search = "custom solution custom request different problem";
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        card.click();
+      }
+    });
     card.append(element("p", "font-label text-label-sm uppercase tracking-wide text-primary", "CUSTOM REQUEST"));
     card.append(element("h2", "font-headline text-title-md text-deep-espresso", "Need a custom-made solution?"));
     card.append(element(
@@ -225,17 +239,11 @@
       "font-body text-body-sm text-muted-brown",
       "Describe your unique challenge and connect with the right people to build a solution for your business."
     ));
-    const request = element(
-      "a",
-      "inline-flex w-fit items-center gap-2 rounded bg-primary px-4 py-2.5 font-label text-label-sm text-on-primary hover:bg-primary-hover",
-      "Post a requirement →"
-    );
-    request.href = urlFor(paths.requirement, {
-      category: category.id,
-      category_name: category.name,
-      subcategory: subcategory.id
-    });
-    card.append(request);
+    card.append(element(
+      "span",
+      "inline-flex w-fit items-center gap-2 rounded bg-primary px-4 py-2.5 font-label text-label-sm text-on-primary",
+      "Choose how to continue →"
+    ));
     return card;
   }
 

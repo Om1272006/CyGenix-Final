@@ -351,7 +351,10 @@ function openContributorChoiceDialog(trigger) {
   const content = document.createElement("div");
   content.className = "p-5 sm:p-7";
   dialog.append(content);
-  renderContributorChoices(content);
+  ["choiceCategory", "choiceCategoryName", "choiceSubcategory", "choiceSubcategoryName"].forEach((key) => {
+    if (trigger?.dataset[key]) dialog.dataset[key] = trigger.dataset[key];
+  });
+  renderContributorChoices(content, dialog);
   if (!document.getElementById("cygenix-contributor-dialog-style")) {
     const style = document.createElement("style");
     style.id = "cygenix-contributor-dialog-style";
@@ -380,10 +383,16 @@ function openContributorChoiceDialog(trigger) {
       openContributorPicker(dialog);
     } else if (button.hasAttribute("data-choice-requirement")) {
       dialog.close();
-      goTo(isMobileScreen() ? "/business_post_requirement_mobile/" : "/business_post_requirement/");
+      const params = new URLSearchParams();
+      if (dialog.dataset.choiceCategory) params.set("category", dialog.dataset.choiceCategory);
+      if (dialog.dataset.choiceCategoryName) params.set("category_name", dialog.dataset.choiceCategoryName);
+      if (dialog.dataset.choiceSubcategory) params.set("subcategory", dialog.dataset.choiceSubcategory);
+      if (dialog.dataset.choiceSubcategoryName) params.set("subcategory_name", dialog.dataset.choiceSubcategoryName);
+      const query = params.toString();
+      goTo(`${isMobileScreen() ? "/business_post_requirement_mobile/" : "/business_post_requirement/"}${query ? `?${query}` : ""}`);
     } else if (button.hasAttribute("data-choice-back")) {
       dialog.dataset.step = "options";
-      renderContributorChoices(content);
+      renderContributorChoices(content, dialog);
     } else if (button.hasAttribute("data-profile-back")) {
       openContributorPicker(dialog);
     }
@@ -393,7 +402,7 @@ function openContributorChoiceDialog(trigger) {
   dialog.querySelector("[data-choice-connect]").focus();
 }
 
-function renderContributorChoices(content) {
+function renderContributorChoices(content, dialog) {
   content.innerHTML = `
     <header class="flex items-start justify-between gap-4 mb-5">
       <div>
@@ -402,7 +411,7 @@ function renderContributorChoices(content) {
       </div>
       <button type="button" data-choice-close aria-label="Close" class="w-9 h-9 shrink-0 rounded-full border border-border-beige text-deep-espresso hover:bg-warm-ivory">✕</button>
     </header>
-    <p class="font-body text-body-sm text-muted-brown mb-5">Choose a verified contributor for a direct chat, or post a requirement for broader proposals.</p>
+    <p id="cygenix-contributor-context" class="font-body text-body-sm text-muted-brown mb-5"></p>
     <div class="grid gap-3 sm:grid-cols-2">
       <button type="button" data-choice-connect class="rounded-lg border border-border-beige bg-warm-ivory p-4 text-left hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
         <span class="material-symbols-outlined text-primary">person_search</span>
@@ -415,6 +424,11 @@ function renderContributorChoices(content) {
         <span class="block font-body text-body-sm text-muted-brown mt-1">Describe the work and receive applications from contributors.</span>
       </button>
     </div>`;
+  const context = [dialog?.dataset.choiceSubcategoryName, dialog?.dataset.choiceCategoryName].filter(Boolean).join(" · ");
+  const intro = content.querySelector("#cygenix-contributor-context");
+  intro.textContent = context
+    ? `For ${context}, choose a verified contributor for a direct chat or post a requirement for broader proposals.`
+    : "Choose a verified contributor for a direct chat, or post a requirement for broader proposals.";
 }
 
 async function connectToContributor(dialog, contributorId, button, status) {
@@ -1083,6 +1097,41 @@ window.handleLogin = async function handleLogin(event) {
   }
 };
 
+function applyRequirementContextFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const categoryName = params.get("category_name")?.trim();
+  const subcategoryName = params.get("subcategory_name")?.trim();
+  if (!categoryName || !subcategoryName) return;
+
+  const title = document.getElementById("req-title");
+  if (title) {
+    title.value = `Custom solution for ${subcategoryName}`;
+    title.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+
+  const category = document.getElementById("req-category");
+  if (category) {
+    let option = [...category.options].find((item) =>
+      item.textContent.trim().toLocaleLowerCase() === categoryName.toLocaleLowerCase()
+    );
+    if (!option) {
+      option = document.createElement("option");
+      option.value = categoryName;
+      option.textContent = categoryName;
+      category.add(option);
+    }
+    category.value = option.value;
+    category.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+
+  const problem = document.getElementById("req-problem") || document.getElementById("req-desc");
+  if (problem) {
+    problem.value = `Category: ${categoryName}\nSubcategory: ${subcategoryName}\n\nDescribe the specific business challenge and the solution you need.`;
+  }
+  const deliverables = document.getElementById("req-deliverables");
+  if (deliverables) deliverables.value = "List the outcomes, key features, and acceptance criteria you need.";
+}
+
 window.publishRequirement = async function publishRequirement() {
   const title = document.getElementById("req-title")?.value.trim() || "";
   const problem = document.getElementById("req-problem")?.value.trim() || "";
@@ -1109,6 +1158,7 @@ window.publishRequirement = async function publishRequirement() {
   }
 };
 
+applyRequirementContextFromUrl();
 if (window.self === window.top) mountCyGenixAIChat();
 updateNavigation();
 applyRequirementStatusFromUrl();
@@ -1116,6 +1166,15 @@ applyContributorProfileFromUrl();
 addAuthenticatedSignOut().catch((error) => console.error("Could not add the account sign-out action.", error));
 
 document.addEventListener("click", async (event) => {
+  const choiceCard = event.target instanceof Element
+    ? event.target.closest("[data-open-contributor-choice]")
+    : null;
+  if (choiceCard) {
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    openContributorChoiceDialog(choiceCard);
+    return;
+  }
   const target = event.target instanceof Element ? event.target.closest("a, button") : null;
   if (!target) return;
   if (activeContributorDialog && target.closest("#cygenix-contributor-dialog")) return;
